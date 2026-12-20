@@ -1,0 +1,171 @@
+{
+  "id": "cet6-2022-12-set1-passage-2",
+  "source_type": "real",
+  "content_origin": "real_exam",
+  "title": "Passage Two · Email and Leadership",
+  "subtitle": "2022 年 12 月六级第一套 · Section B 听力篇章",
+  "tag": "真题收录",
+  "level": "CET-6",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "section": "B",
+  "section_label": "Section B 听力篇章",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "管理者如何摆脱邮件干扰",
+  "scene": "职场说明",
+  "accent": "美音 · 真题原声",
+  "difficulty": "真题",
+  "duration": 206.565,
+  "audio_file": "assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-passage-2.m4a",
+  "audio_url": "/assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-passage-2.m4a",
+  "paper_id": "cet6-2022-12-set1",
+  "year": 2022,
+  "month": 12,
+  "set": 1,
+  "transcript": [
+    "For many managers and people who work in leadership positions, dealing with emails is a dilemma.",
+    "It's likely the unpredictable, uncontrollable and ongoing nature of day-to-day email in terms of volume, importance and urgency contributes to their levels of anxiety and to diminished leadership skills.",
+    "That's because it's not unusual for many leaders to prioritize email management over people management.",
+    "An obsession with managing their inbox prevents them from dealing with their employees.",
+    "As a result, they ignore the issues that might only be mild problems at first, until unfortunately, they inevitably transform into a major problem or crisis by virtue of neglect.",
+    "As leaders, they are expected to motivate and inspire their team in pursuit of longer term strategic goals and also, less ambitiously but more practically, to monitor their daily output, to set clear expectations, and to give regular feedback.",
+    "When presented with a choice between the appeal of their inbox and other more important activities, many sacrifice the latter.",
+    "Daily email demands have a negative impact on their goal progress.",
+    "This is because leaders must divert resources from other tasks to check, filter and respond to emails.",
+    "The solution is cultivating self-control which is like a muscle—it can be strengthened or improved over time through exercise.",
+    "Some suggestions include making space in your diary for the only periods during which you'll be checking emails, setting a timer for yourself so you don't become distracted by your inbox for too long, turning off email alerts so you're not interrupted by them."
+  ],
+  "sentence_timings": [
+    {
+      "start": 2.66,
+      "end": 9.59
+    },
+    {
+      "start": 9.69,
+      "end": 25.75
+    },
+    {
+      "start": 25.85,
+      "end": 33.46
+    },
+    {
+      "start": 33.56,
+      "end": 39.18
+    },
+    {
+      "start": 39.28,
+      "end": 53.27
+    },
+    {
+      "start": 53.37,
+      "end": 73.69
+    },
+    {
+      "start": 73.79,
+      "end": 82.35
+    },
+    {
+      "start": 82.45,
+      "end": 87.62
+    },
+    {
+      "start": 87.72,
+      "end": 96.02
+    },
+    {
+      "start": 96.12,
+      "end": 106.04
+    },
+    {
+      "start": 106.14,
+      "end": 126.57
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet6-2022-12-set1-passage-2-q12",
+      "number": 12,
+      "type": "细节理解",
+      "stem": "What does the speaker say is a common problem with managers?",
+      "options": [
+        "Placing their own interests over their staff's.",
+        "Being overwhelmed by their daily routines.",
+        "Lacking the ability to relate to their staff.",
+        "Spending too much time handling email."
+      ],
+      "answer": 3,
+      "evidence": 3,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-passage-2-q13",
+      "number": 13,
+      "type": "细节理解",
+      "stem": "What may happen when managers ignore minor problems?",
+      "options": [
+        "Their leadership may be challenged.",
+        "Their companies may go bankrupt.",
+        "Unexpected events may occur.",
+        "Major problems may result."
+      ],
+      "answer": 3,
+      "evidence": 4,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-passage-2-q14",
+      "number": 14,
+      "type": "细节理解",
+      "stem": "What are leaders expected to do in pursuing their strategic goals?",
+      "options": [
+        "Keep an eye on their employees.",
+        "Motivate and inspire their team.",
+        "Sacrifice some of the immediate goals.",
+        "Have greater ambition in overall planning."
+      ],
+      "answer": 1,
+      "evidence": 5,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-passage-2-q15",
+      "number": 15,
+      "type": "方式细节",
+      "stem": "How can a manager best avoid being distracted by email?",
+      "options": [
+        "Cultivate self-control.",
+        "Filter their email boxes.",
+        "Respond only after work.",
+        "Check only when necessary."
+      ],
+      "answer": 0,
+      "evidence": 9,
+      "points": 7.1,
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "dilemma",
+      "ipa": "/dɪˈlemə/",
+      "meaning": "n. 困境",
+      "sentenceIndex": 0
+    },
+    {
+      "word": "prioritize",
+      "ipa": "/praɪˈɔːrətaɪz/",
+      "meaning": "v. 优先处理",
+      "sentenceIndex": 2
+    },
+    {
+      "word": "cultivate",
+      "ipa": "/ˈkʌltɪveɪt/",
+      "meaning": "v. 培养",
+      "sentenceIndex": 9
+    }
+  ]
+}

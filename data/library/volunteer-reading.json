@@ -1,0 +1,1552 @@
+{
+  "id": "volunteer-reading",
+  "title": "Library Volunteer Program · 校园通知",
+  "subtitle": "图书馆儿童阅读志愿者招募",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "category": "短篇通知",
+  "duration": 24.385,
+  "audio_url": "/assets/library/volunteer-reading.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "The city library is looking for volunteers to help children with weekend reading.",
+      "start": 0.0,
+      "end": 4.34,
+      "ipa": "/ðə ˈsɪti ˈlaɪbreri ɪz ˈlʊkɪŋ fər ˌvɑlənˈtɪrz tə hɛlp ˈtʃɪldrən wɪð ˈwiːkend ˈriːdɪŋ./",
+      "syllables": [
+        "The",
+        "ci·ty",
+        "li·bra·ry",
+        "is",
+        "loo·king",
+        "for",
+        "vo·lun·teers",
+        "to",
+        "help",
+        "chil·dren",
+        "with",
+        "week·end",
+        "rea·ding"
+      ],
+      "stress": [
+        "ci·ty",
+        "li·bra·ry",
+        "loo·king",
+        "vo·lun·teers",
+        "chil·dren",
+        "week·end",
+        "rea·ding"
+      ],
+      "soundPoints": [
+        "looking for 中 for 弱读为 /fər/。",
+        "volunteers 的重音在 teers 上，不能把三个音节平均读。",
+        "weekend reading 的两个重拍落在 week 和 rea 上。"
+      ],
+      "contrast": {
+        "heard": "/ˈlʊkɪŋ fɔːr ˌvɑlənˈtɪrz/",
+        "actual": "/ˈlʊkɪŋ fər ˌvɑlənˈtɪrz/"
+      },
+      "vocab": [
+        {
+          "word": "volunteer",
+          "ipa": "/ˌvɑlənˈtɪr/",
+          "meaning": "n. 志愿者"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "v1",
+          "uid": "volunteer-0:v1",
+          "after": "looking",
+          "afterIndex": 4,
+          "title": "looking + for",
+          "type": "功能词弱读",
+          "desc": "looking 后面的 for 在自然语速中弱化为 /fər/。",
+          "sound": "/ˈlʊkɪŋ fɔːr/ → /ˈlʊkɪŋ fər/"
+        }
+      ],
+      "words": [
+        {
+          "word": "The",
+          "normalized": "the",
+          "start": 0.0,
+          "end": 0.18,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "city",
+          "normalized": "city",
+          "start": 0.18,
+          "end": 0.42,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "library",
+          "normalized": "library",
+          "start": 0.42,
+          "end": 0.76,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 0.76,
+          "end": 1.26,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "looking",
+          "normalized": "looking",
+          "start": 1.26,
+          "end": 1.52,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 1.52,
+          "end": 1.84,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "volunteers",
+          "normalized": "volunteers",
+          "start": 1.84,
+          "end": 2.12,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 2.12,
+          "end": 2.68,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "help",
+          "normalized": "help",
+          "start": 2.68,
+          "end": 2.9,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "children",
+          "normalized": "children",
+          "start": 2.9,
+          "end": 3.3,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "with",
+          "normalized": "with",
+          "start": 3.3,
+          "end": 3.62,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "weekend",
+          "normalized": "weekend",
+          "start": 3.62,
+          "end": 3.84,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "reading",
+          "normalized": "reading",
+          "start": 3.84,
+          "end": 4.34,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "I'd love to join, but I have a part-time job on Saturday mornings.",
+      "start": 5.72,
+      "end": 9.86,
+      "ipa": "/aɪd lʌv tə dʒɔɪn, bʌt aɪ hæv ə ˈpɑːrt taɪm dʒɑb ɑn ˈsætərdeɪ ˈmɔːrnɪŋz./",
+      "syllables": [
+        "I'd",
+        "love",
+        "to",
+        "join",
+        "but",
+        "I",
+        "have",
+        "a",
+        "part-time",
+        "job",
+        "on",
+        "Sat·ur·day",
+        "mor·nings"
+      ],
+      "stress": [
+        "love",
+        "join",
+        "part-time",
+        "job",
+        "Sat·ur·day",
+        "mor·nings"
+      ],
+      "soundPoints": [
+        "love to 中 to 弱读成 /tə/。",
+        "part-time job 的三个重拍紧凑，part 的 /t/ 很轻。",
+        "job on 中词尾 /b/ 与 on 连读，听起来接近 /dʒɑ·bɑn/。"
+      ],
+      "contrast": {
+        "heard": "/lʌv tuː dʒɔɪn ... dʒɑb ɑn/",
+        "actual": "/lʌv tə dʒɔɪn ... dʒɑ·bɑn/"
+      },
+      "vocab": [
+        {
+          "word": "part-time",
+          "ipa": "/ˌpɑːrt ˈtaɪm/",
+          "meaning": "adj. 兼职的"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "v2",
+          "uid": "volunteer-1:v2",
+          "after": "job",
+          "afterIndex": 9,
+          "title": "job + on",
+          "type": "辅音+元音连读",
+          "desc": "job 的词尾 /b/ 与 on 的开头元音连读。",
+          "sound": "/dʒɑb ɑn/ → /dʒɑ·bɑn/"
+        }
+      ],
+      "words": [
+        {
+          "word": "I'd",
+          "normalized": "i'd",
+          "start": 5.72,
+          "end": 6.0,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "love",
+          "normalized": "love",
+          "start": 6.0,
+          "end": 6.14,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 6.14,
+          "end": 6.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "join",
+          "normalized": "join",
+          "start": 6.34,
+          "end": 6.64,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "but",
+          "normalized": "but",
+          "start": 7.28,
+          "end": 7.42,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I",
+          "normalized": "i",
+          "start": 7.42,
+          "end": 7.58,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "have",
+          "normalized": "have",
+          "start": 7.58,
+          "end": 7.76,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 7.76,
+          "end": 7.88,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "part",
+          "normalized": "part",
+          "start": 7.88,
+          "end": 8.08,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "time",
+          "normalized": "time",
+          "start": 8.08,
+          "end": 8.4,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "job",
+          "normalized": "job",
+          "start": 8.4,
+          "end": 8.76,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "on",
+          "normalized": "on",
+          "start": 8.76,
+          "end": 9.0,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "Saturday",
+          "normalized": "saturday",
+          "start": 9.0,
+          "end": 9.36,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "mornings",
+          "normalized": "mornings",
+          "start": 9.36,
+          "end": 9.86,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "No problem. The program also runs on Sunday afternoons, and training is provided.",
+      "start": 11.06,
+      "end": 17.68,
+      "ipa": "/noʊ ˈprɑbləm. ðə ˈproʊɡræm ˈɔːlsoʊ rʌnz ɑn ˈsʌndeɪ ˌæftərˈnuːnz, ænd ˈtreɪnɪŋ ɪz prəˈvaɪdɪd./",
+      "syllables": [
+        "No",
+        "prob·lem",
+        "The",
+        "pro·gram",
+        "al·so",
+        "runs",
+        "on",
+        "Sun·day",
+        "af·ter·noons",
+        "and",
+        "trai·ning",
+        "is",
+        "pro·vi·ded"
+      ],
+      "stress": [
+        "prob·lem",
+        "pro·gram",
+        "al·so",
+        "Sun·day",
+        "af·ter·noons",
+        "trai·ning",
+        "pro·vi·ded"
+      ],
+      "soundPoints": [
+        "runs on 中 /z/ 接到 on 的元音。",
+        "afternoons and 中 /z/ 与 and 的 /æ/ 连读。",
+        "training is 中 /ŋ/ 与 is 连在一起。"
+      ],
+      "contrast": {
+        "heard": "/rʌnz ɑn ... ˌæftərˈnuːnz ænd ... ˈtreɪnɪŋ ɪz/",
+        "actual": "/rʌn·zɑn ... ˌæftərˈnuːn·zænd ... ˈtreɪ·nɪ·ŋɪz/"
+      },
+      "vocab": [
+        {
+          "word": "provided",
+          "ipa": "/prəˈvaɪdɪd/",
+          "meaning": "v. 提供；供给"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "v3",
+          "uid": "volunteer-2:v3",
+          "after": "runs",
+          "afterIndex": 5,
+          "title": "runs + on",
+          "type": "辅音+元音连读",
+          "desc": "runs 的词尾 /z/ 接到 on 的开头元音。",
+          "sound": "/rʌnz ɑn/ → /rʌn·zɑn/"
+        },
+        {
+          "id": "v4",
+          "uid": "volunteer-2:v4",
+          "after": "afternoons",
+          "afterIndex": 8,
+          "title": "afternoons + and",
+          "type": "辅音+元音连读",
+          "desc": "afternoons 的词尾 /z/ 与 and 连在一起。",
+          "sound": "/ˌæftərˈnuːnz ænd/ → /...nuːn·zænd/"
+        },
+        {
+          "id": "v5",
+          "uid": "volunteer-2:v5",
+          "after": "training",
+          "afterIndex": 10,
+          "title": "training + is",
+          "type": "辅音+元音连读",
+          "desc": "training 的词尾 /ŋ/ 与 is 的开头元音相连。",
+          "sound": "/ˈtreɪnɪŋ ɪz/ → /ˈtreɪ·nɪ·ŋɪz/"
+        }
+      ],
+      "words": [
+        {
+          "word": "No",
+          "normalized": "no",
+          "start": 11.06,
+          "end": 11.7,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "problem",
+          "normalized": "problem",
+          "start": 11.7,
+          "end": 12.08,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "The",
+          "normalized": "the",
+          "start": 13.08,
+          "end": 13.46,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "program",
+          "normalized": "program",
+          "start": 13.46,
+          "end": 13.82,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "also",
+          "normalized": "also",
+          "start": 13.82,
+          "end": 14.16,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "runs",
+          "normalized": "runs",
+          "start": 14.16,
+          "end": 14.62,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "on",
+          "normalized": "on",
+          "start": 14.62,
+          "end": 14.86,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "Sunday",
+          "normalized": "sunday",
+          "start": 14.86,
+          "end": 15.3,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "afternoons",
+          "normalized": "afternoons",
+          "start": 15.3,
+          "end": 16.18,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 16.56,
+          "end": 16.78,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "training",
+          "normalized": "training",
+          "start": 16.78,
+          "end": 17.0,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 17.0,
+          "end": 17.34,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "provided",
+          "normalized": "provided",
+          "start": 17.34,
+          "end": 17.68,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "That works for me. I'll fill out the form online tonight.",
+      "start": 19.26,
+      "end": 23.1,
+      "ipa": "/ðæt wɜːrks fər mi. aɪl fɪl aʊt ðə fɔːrm ˈɑnlaɪn təˈnaɪt./",
+      "syllables": [
+        "That",
+        "works",
+        "for",
+        "me",
+        "I'll",
+        "fill",
+        "out",
+        "the",
+        "form",
+        "on·line",
+        "to·night"
+      ],
+      "stress": [
+        "works",
+        "fill",
+        "form",
+        "on·line",
+        "to·night"
+      ],
+      "soundPoints": [
+        "works for 中 for 弱读为 /fər/。",
+        "fill out 中 /l/ 与 out 的开头元音连读。",
+        "form online 中 /m/ 与 online 连读，听起来接近 /fɔːr mɑnlaɪn/。"
+      ],
+      "contrast": {
+        "heard": "/wɜːrks fɔːr mi ... fɪl aʊt ðə fɔːrm ɑnlaɪn/",
+        "actual": "/wɜːrks fər mi ... fɪ·laʊt ðə fɔːr·mɑnlaɪn/"
+      },
+      "vocab": [
+        {
+          "word": "fill out",
+          "ipa": "/fɪl aʊt/",
+          "meaning": "phr. 填写表格"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "v6",
+          "uid": "volunteer-3:v6",
+          "after": "works",
+          "afterIndex": 1,
+          "title": "works + for",
+          "type": "功能词弱读",
+          "desc": "works for me 中的 for 弱化，语流更快、更短。",
+          "sound": "/wɜːrks fɔːr/ → /wɜːrks fər/"
+        },
+        {
+          "id": "v7",
+          "uid": "volunteer-3:v7",
+          "after": "fill",
+          "afterIndex": 5,
+          "title": "fill + out",
+          "type": "辅音+元音连读",
+          "desc": "fill 的词尾 /l/ 与 out 的开头元音连读。",
+          "sound": "/fɪl aʊt/ → /fɪ·laʊt/"
+        },
+        {
+          "id": "v8",
+          "uid": "volunteer-3:v8",
+          "after": "form",
+          "afterIndex": 8,
+          "title": "form + online",
+          "type": "辅音+元音连读",
+          "desc": "form 的词尾 /m/ 与 online 的开头元音相接。",
+          "sound": "/fɔːrm ˈɑnlaɪn/ → /fɔːr·mɑnlaɪn/"
+        }
+      ],
+      "words": [
+        {
+          "word": "That",
+          "normalized": "that",
+          "start": 19.26,
+          "end": 19.46,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "works",
+          "normalized": "works",
+          "start": 19.46,
+          "end": 19.68,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 19.68,
+          "end": 20.02,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "me",
+          "normalized": "me",
+          "start": 20.02,
+          "end": 20.24,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I'll",
+          "normalized": "i'll",
+          "start": 21.18,
+          "end": 21.48,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "fill",
+          "normalized": "fill",
+          "start": 21.48,
+          "end": 21.66,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "out",
+          "normalized": "out",
+          "start": 21.66,
+          "end": 21.92,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 21.92,
+          "end": 22.1,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "form",
+          "normalized": "form",
+          "start": 22.1,
+          "end": 22.34,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "online",
+          "normalized": "online",
+          "start": 22.34,
+          "end": 22.6,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "tonight",
+          "normalized": "tonight",
+          "start": 22.6,
+          "end": 23.1,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "volunteer-q1",
+      "type": "目的细节",
+      "stem": "Why is the city library looking for volunteers?",
+      "options": [
+        "To help children with weekend reading",
+        "To organize a book sale",
+        "To teach English classes",
+        "To clean the study rooms"
+      ],
+      "answer": 0,
+      "evidence": 0,
+      "explanation": "help children with weekend reading 直接说明招募志愿者的目的。",
+      "replacements": [
+        {
+          "from": "recruit reading helpers",
+          "to": "looking for volunteers",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "looking for",
+        "to",
+        "help"
+      ],
+      "traps": []
+    },
+    {
+      "id": "volunteer-q2",
+      "type": "时间细节",
+      "stem": "When can the woman volunteer?",
+      "options": [
+        "On Saturday mornings",
+        "On Friday evenings",
+        "On Sunday afternoons",
+        "On Monday after school"
+      ],
+      "answer": 2,
+      "evidence": 2,
+      "explanation": "Saturday mornings 有兼职冲突；program also runs on Sunday afternoons 解决了时间问题。",
+      "replacements": [
+        {
+          "from": "available on Sunday afternoons",
+          "to": "the program also runs on Sunday afternoons",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "but",
+        "also",
+        "and"
+      ],
+      "traps": []
+    },
+    {
+      "id": "volunteer-q3",
+      "type": "行动推断",
+      "stem": "What will the woman do tonight?",
+      "options": [
+        "Call the library",
+        "Fill out the form online",
+        "Attend the training",
+        "Ask a friend for help"
+      ],
+      "answer": 1,
+      "evidence": 3,
+      "explanation": "I'll fill out the form online tonight 表明她今晚会在网上填表。",
+      "replacements": [
+        {
+          "from": "apply online tonight",
+          "to": "fill out the form online tonight",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "I'll",
+        "fill out",
+        "tonight"
+      ],
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "volunteer",
+      "word": "volunteer",
+      "ipa": "/ˌvɑlənˈtɪr/",
+      "meaning": "n. 志愿者",
+      "sentenceIndex": 0,
+      "reason": "本套核心词 · 自动收录"
+    },
+    {
+      "id": "part-time",
+      "word": "part-time",
+      "ipa": "/ˌpɑːrt ˈtaɪm/",
+      "meaning": "adj. 兼职的",
+      "sentenceIndex": 1,
+      "reason": "本套高频词 · 自动收录"
+    },
+    {
+      "id": "provided",
+      "word": "provided",
+      "ipa": "/prəˈvaɪdɪd/",
+      "meaning": "v. 提供；供给",
+      "sentenceIndex": 2,
+      "reason": "本套被动表达 · 自动收录"
+    }
+  ],
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "group_type": "短篇通知",
+  "topic": "志愿者招募",
+  "scene": "校园通知",
+  "accent": "美音 · 合成演示",
+  "difficulty": "基础",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "words": [
+    {
+      "word": "The",
+      "normalized": "the",
+      "start": 0.0,
+      "end": 0.18,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "city",
+      "normalized": "city",
+      "start": 0.18,
+      "end": 0.42,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "library",
+      "normalized": "library",
+      "start": 0.42,
+      "end": 0.76,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 0.76,
+      "end": 1.26,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "looking",
+      "normalized": "looking",
+      "start": 1.26,
+      "end": 1.52,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 1.52,
+      "end": 1.84,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "volunteers",
+      "normalized": "volunteers",
+      "start": 1.84,
+      "end": 2.12,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 2.12,
+      "end": 2.68,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "help",
+      "normalized": "help",
+      "start": 2.68,
+      "end": 2.9,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "children",
+      "normalized": "children",
+      "start": 2.9,
+      "end": 3.3,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "with",
+      "normalized": "with",
+      "start": 3.3,
+      "end": 3.62,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "weekend",
+      "normalized": "weekend",
+      "start": 3.62,
+      "end": 3.84,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "reading",
+      "normalized": "reading",
+      "start": 3.84,
+      "end": 4.34,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I'd",
+      "normalized": "i'd",
+      "start": 5.72,
+      "end": 6.0,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "love",
+      "normalized": "love",
+      "start": 6.0,
+      "end": 6.14,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 6.14,
+      "end": 6.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "join",
+      "normalized": "join",
+      "start": 6.34,
+      "end": 6.64,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "but",
+      "normalized": "but",
+      "start": 7.28,
+      "end": 7.42,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I",
+      "normalized": "i",
+      "start": 7.42,
+      "end": 7.58,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "have",
+      "normalized": "have",
+      "start": 7.58,
+      "end": 7.76,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 7.76,
+      "end": 7.88,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "part",
+      "normalized": "part",
+      "start": 7.88,
+      "end": 8.08,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "time",
+      "normalized": "time",
+      "start": 8.08,
+      "end": 8.4,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "job",
+      "normalized": "job",
+      "start": 8.4,
+      "end": 8.76,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "on",
+      "normalized": "on",
+      "start": 8.76,
+      "end": 9.0,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Saturday",
+      "normalized": "saturday",
+      "start": 9.0,
+      "end": 9.36,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "mornings",
+      "normalized": "mornings",
+      "start": 9.36,
+      "end": 9.86,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "No",
+      "normalized": "no",
+      "start": 11.06,
+      "end": 11.7,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "problem",
+      "normalized": "problem",
+      "start": 11.7,
+      "end": 12.08,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "The",
+      "normalized": "the",
+      "start": 13.08,
+      "end": 13.46,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "program",
+      "normalized": "program",
+      "start": 13.46,
+      "end": 13.82,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "also",
+      "normalized": "also",
+      "start": 13.82,
+      "end": 14.16,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "runs",
+      "normalized": "runs",
+      "start": 14.16,
+      "end": 14.62,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "on",
+      "normalized": "on",
+      "start": 14.62,
+      "end": 14.86,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Sunday",
+      "normalized": "sunday",
+      "start": 14.86,
+      "end": 15.3,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "afternoons",
+      "normalized": "afternoons",
+      "start": 15.3,
+      "end": 16.18,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 16.56,
+      "end": 16.78,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "training",
+      "normalized": "training",
+      "start": 16.78,
+      "end": 17.0,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 17.0,
+      "end": 17.34,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "provided",
+      "normalized": "provided",
+      "start": 17.34,
+      "end": 17.68,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "That",
+      "normalized": "that",
+      "start": 19.26,
+      "end": 19.46,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "works",
+      "normalized": "works",
+      "start": 19.46,
+      "end": 19.68,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 19.68,
+      "end": 20.02,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "me",
+      "normalized": "me",
+      "start": 20.02,
+      "end": 20.24,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I'll",
+      "normalized": "i'll",
+      "start": 21.18,
+      "end": 21.48,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "fill",
+      "normalized": "fill",
+      "start": 21.48,
+      "end": 21.66,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "out",
+      "normalized": "out",
+      "start": 21.66,
+      "end": 21.92,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 21.92,
+      "end": 22.1,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "form",
+      "normalized": "form",
+      "start": 22.1,
+      "end": 22.34,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "online",
+      "normalized": "online",
+      "start": 22.34,
+      "end": 22.6,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "tonight",
+      "normalized": "tonight",
+      "start": 22.6,
+      "end": 23.1,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 51,
+        "anchored_count": 51,
+        "interpolated_count": 0,
+        "updated_at": "2026-12-20T10:41:02Z"
+      }
+    }
+  }
+}

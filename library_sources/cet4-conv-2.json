@@ -1,0 +1,197 @@
+{
+  "id": "cet4-conv-2",
+  "title": "Conversation Two · 校园食物浪费报告",
+  "subtitle": "2025 年 12 月四级第一套 · Section B 长对话",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "B",
+  "section_label": "Section B 长对话",
+  "category": "长对话",
+  "group_type": "长对话",
+  "topic": "校园食物浪费调查",
+  "scene": "学术任务对话",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 45.07,
+  "audio_file": "assets/papers/cet4-2025-12-set1/cet4-conv-2.wav",
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-conv-2.wav",
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "preserve_enrichment": true,
+  "transcript": [
+    "Have you finished the report on campus food waste for Professor Lee?",
+    "Almost. I'm having trouble finding up-to-date figures for this year.",
+    "The dining hall manager gave me last month's numbers yesterday. They show that food waste dropped by fifteen percent after the new small-plate system started.",
+    "That's exactly what I need. Could you send me a copy before noon?",
+    "Sure. I'll email it to you after my nine o'clock class. Should we also interview students about the new portions?",
+    "Yes, let's prepare five questions this evening and collect answers near the dining hall tomorrow."
+  ],
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 4.805
+    },
+    {
+      "start": 5.145,
+      "end": 10.955
+    },
+    {
+      "start": 11.295,
+      "end": 22.08
+    },
+    {
+      "start": 22.42,
+      "end": 27.99
+    },
+    {
+      "start": 28.33,
+      "end": 37.91
+    },
+    {
+      "start": 38.25,
+      "end": 45.07
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q12",
+      "number": 12,
+      "type": "问题细节",
+      "stem": "What problem is the woman having with her report?",
+      "options": [
+        "She lost her research notes",
+        "She cannot find up-to-date figures",
+        "She missed Professor Lee's class",
+        "She forgot the interview questions"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "I'm having trouble finding up-to-date figures 直接说明她缺少最新数据。",
+      "replacements": [],
+      "signals": [
+        "having trouble",
+        "up-to-date figures"
+      ],
+      "traps": [
+        "原词陷阱",
+        "范围扩大"
+      ],
+      "option_analysis": [
+        "笔记丢失未提",
+        "正确：找不到最新数据",
+        "课程未提",
+        "问题被偷换"
+      ]
+    },
+    {
+      "id": "cet4-q13",
+      "number": 13,
+      "type": "原因细节",
+      "stem": "What caused food waste to drop?",
+      "options": [
+        "Longer dining hall hours",
+        "More students cooking themselves",
+        "The new small-plate system",
+        "A change in how waste was reported"
+      ],
+      "answer": 2,
+      "evidence": 2,
+      "points": 7.1,
+      "explanation": "after the new small-plate system started 是浪费下降十五个百分点的原因。",
+      "replacements": [],
+      "signals": [
+        "after",
+        "dropped by"
+      ],
+      "traps": [
+        "因果倒置",
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "营业时间未提",
+        "学生做饭未提",
+        "正确：新的小餐盘制度",
+        "统计方式变化未提"
+      ]
+    },
+    {
+      "id": "cet4-q14",
+      "number": 14,
+      "type": "时间细节",
+      "stem": "When will the man send the woman a copy?",
+      "options": [
+        "Before noon",
+        "During lunch",
+        "After his nine o'clock class",
+        "Tomorrow evening"
+      ],
+      "answer": 2,
+      "evidence": 4,
+      "points": 7.1,
+      "explanation": "男士说会在九点的课结束后发邮件。",
+      "replacements": [],
+      "signals": [
+        "after",
+        "email"
+      ],
+      "traps": [
+        "数字偷换",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "女士希望中午前，但男士实际安排不同",
+        "午餐时间未提",
+        "正确：九点课程结束后",
+        "明晚是收集问卷之后"
+      ]
+    },
+    {
+      "id": "cet4-q15",
+      "number": 15,
+      "type": "行动计划",
+      "stem": "What do the speakers plan to do tomorrow?",
+      "options": [
+        "Meet Professor Lee",
+        "Interview the dining hall manager",
+        "Prepare five questions",
+        "Collect student answers near the dining hall"
+      ],
+      "answer": 3,
+      "evidence": 5,
+      "points": 7.1,
+      "explanation": "对话结尾计划今晚准备问题、明天在食堂附近收集答案。",
+      "replacements": [],
+      "signals": [
+        "let's",
+        "tomorrow"
+      ],
+      "traps": [
+        "数字偷换",
+        "行动错位"
+      ],
+      "option_analysis": [
+        "教授不在明日安排",
+        "采访经理是昨天已发生",
+        "准备问题安排在今晚",
+        "正确：明天在食堂附近收集答案"
+      ]
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "portion",
+      "word": "portion",
+      "ipa": "/ˈpɔːrʃən/",
+      "meaning": "n. 一份；份额",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "content_origin": "original",
+  "source_type": "mock"
+}

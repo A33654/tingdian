@@ -1,0 +1,1363 @@
+{
+  "id": "cet4-news-2",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "title": "News Report Two · 学生研发太阳能净水装置",
+  "subtitle": "2025 年 12 月四级第一套 · Section A 短篇新闻",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "A",
+  "section_label": "Section A 短篇新闻",
+  "category": "短篇新闻",
+  "group_type": "短篇新闻",
+  "topic": "科技创新",
+  "scene": "校园科研新闻",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 17.35,
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-news-2.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "A group of university students has developed a solar-powered device that can turn seawater into safe drinking water.",
+      "start": 0.0,
+      "end": 6.8,
+      "ipa": "/ə ˈɡrup ˈʌv ˌjun·əv·ˈɝs·ət·i ˈstud·ənts ˈhæz dɪv·ˈɛl·əpt ə ˈsoʊl·ɚ ˈpaʊ·ɚd dɪv·ˈaɪs ˈðæt ˈkæn ˈtɝn ˈsiw·ˌɑt·ɚ ˈɪn·tu ˈseɪf ˈdrɪŋ·kɪŋ ˈwɔt·ɚ/",
+      "syllables": [
+        "ə",
+        "ˈɡrup",
+        "ˈʌv",
+        "ˌjun·əv·ˈɝs·ət·i",
+        "ˈstud·ənts",
+        "ˈhæz",
+        "dɪv·ˈɛl·əpt",
+        "ə",
+        "ˈsoʊl·ɚ",
+        "ˈpaʊ·ɚd",
+        "dɪv·ˈaɪs",
+        "ˈðæt",
+        "ˈkæn",
+        "ˈtɝn",
+        "ˈsiw·ˌɑt·ɚ",
+        "ˈɪn·tu",
+        "ˈseɪf",
+        "ˈdrɪŋ·kɪŋ",
+        "ˈwɔt·ɚ"
+      ],
+      "stress": [
+        "ˈɡrup",
+        "ˈʌv",
+        "ˌjun·əv·ˈɝs·ət·i",
+        "ˈstud·ənts",
+        "ˈhæz",
+        "dɪv·ˈɛl·əpt",
+        "ˈsoʊl·ɚ",
+        "ˈpaʊ·ɚd",
+        "dɪv·ˈaɪs",
+        "ˈðæt",
+        "ˈkæn",
+        "ˈtɝn",
+        "ˈsiw·ˌɑt·ɚ",
+        "ˈɪn·tu",
+        "ˈseɪf",
+        "ˈdrɪŋ·kɪŋ",
+        "ˈwɔt·ɚ"
+      ],
+      "soundPoints": [
+        "group + of：group 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。 group / of → 词尾辅音滑动到下一词",
+        "developed + a：developed 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 developed / a → 词尾辅音滑动到下一词",
+        "device + that：that 是常见功能词，在自然语流里通常轻读，元音中心化。 that 弱化为 /ə/ 或 /ɪ/",
+        "seawater + into：seawater 的词尾辅音接到 into 的开头元音上，两个词之间不留停顿。 seawater / into → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ə ɡrup ʌv jun·əv·ɝs·ət·i stud·ənts hæz dɪv·ɛl·əpt ə soʊl·ɚ paʊ·ɚd dɪv·aɪs ðæt kæn tɝn siw·ɑt·ɚ ɪn·tu seɪf drɪŋ·kɪŋ wɔt·ɚ/",
+        "actual": "/ə ɡrup‿ʌv jun·əv·ɝs·ət·i stud·ənts hæz dɪv·ɛl·əpt‿ə soʊl·ɚ paʊ·ɚd‿dɪv·aɪs ðæt kæn tɝn‿siw·ɑt·ɚ ɪn·tu seɪf drɪŋ·kɪŋ wɔt·ɚ/"
+      },
+      "annotations": [
+        {
+          "title": "group + of",
+          "type": "辅音+元音连读",
+          "desc": "group 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。",
+          "sound": "group / of → 词尾辅音滑动到下一词",
+          "id": "cet4-news-2-a0",
+          "uid": "cet4-news-2:0:0",
+          "after": "group",
+          "afterIndex": 1
+        },
+        {
+          "title": "developed + a",
+          "type": "辅音+元音连读",
+          "desc": "developed 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "developed / a → 词尾辅音滑动到下一词",
+          "id": "cet4-news-2-a1",
+          "uid": "cet4-news-2:0:1",
+          "after": "developed",
+          "afterIndex": 6
+        },
+        {
+          "title": "device + that",
+          "type": "功能词弱读",
+          "desc": "that 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "that 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-news-2-a2",
+          "uid": "cet4-news-2:0:2",
+          "after": "device",
+          "afterIndex": 9
+        },
+        {
+          "title": "seawater + into",
+          "type": "辅音+元音连读",
+          "desc": "seawater 的词尾辅音接到 into 的开头元音上，两个词之间不留停顿。",
+          "sound": "seawater / into → 词尾辅音滑动到下一词",
+          "id": "cet4-news-2-a3",
+          "uid": "cet4-news-2:0:3",
+          "after": "seawater",
+          "afterIndex": 13
+        }
+      ],
+      "vocab": [
+        {
+          "word": "seawater",
+          "ipa": "/ˈsiːwɔːtər/",
+          "meaning": "n. 海水"
+        }
+      ],
+      "words": [
+        {
+          "word": "A",
+          "normalized": "a",
+          "start": 0.0,
+          "end": 0.18,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "group",
+          "normalized": "group",
+          "start": 0.18,
+          "end": 0.44,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "of",
+          "normalized": "of",
+          "start": 0.44,
+          "end": 0.66,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "university",
+          "normalized": "university",
+          "start": 0.66,
+          "end": 1.08,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "students",
+          "normalized": "students",
+          "start": 1.08,
+          "end": 1.78,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "has",
+          "normalized": "has",
+          "start": 1.78,
+          "end": 2.04,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "developed",
+          "normalized": "developed",
+          "start": 2.04,
+          "end": 2.34,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 2.34,
+          "end": 2.66,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "solar",
+          "normalized": "solar",
+          "start": 2.66,
+          "end": 2.92,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "powered",
+          "normalized": "powered",
+          "start": 2.92,
+          "end": 3.44,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "device",
+          "normalized": "device",
+          "start": 3.44,
+          "end": 3.76,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 3.76,
+          "end": 4.1,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "can",
+          "normalized": "can",
+          "start": 4.1,
+          "end": 4.3,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "turn",
+          "normalized": "turn",
+          "start": 4.3,
+          "end": 4.64,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "seawater",
+          "normalized": "seawater",
+          "start": 4.64,
+          "end": 5.28,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "into",
+          "normalized": "into",
+          "start": 5.28,
+          "end": 5.54,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "safe",
+          "normalized": "safe",
+          "start": 5.54,
+          "end": 5.9,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "drinking",
+          "normalized": "drinking",
+          "start": 5.9,
+          "end": 6.26,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "water",
+          "normalized": "water",
+          "start": 6.26,
+          "end": 6.8,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "The team says the device can produce enough clean water for a family of four each day, and its production cost is lower than earlier models.",
+      "start": 7.92,
+      "end": 16.1,
+      "ipa": "/ðə ˈtim ˈsɛz ðə dɪv·ˈaɪs ˈkæn prəd·ˈus ɪn·ˈʌf ˈklin ˈwɔt·ɚ ˈfɔr ə ˈfæm·əl·i ˈʌv ˈfɔr ˈitʃ ˈdeɪ ənd ˈɪts prəd·ˈʌk·ʃən ˈkɑst ˈɪz ˈloʊ·ɚ ˈðæn ˈɝl·i·ɚ ˈmɑd·əlz/",
+      "syllables": [
+        "ðə",
+        "ˈtim",
+        "ˈsɛz",
+        "ðə",
+        "dɪv·ˈaɪs",
+        "ˈkæn",
+        "prəd·ˈus",
+        "ɪn·ˈʌf",
+        "ˈklin",
+        "ˈwɔt·ɚ",
+        "ˈfɔr",
+        "ə",
+        "ˈfæm·əl·i",
+        "ˈʌv",
+        "ˈfɔr",
+        "ˈitʃ",
+        "ˈdeɪ",
+        "ənd",
+        "ˈɪts",
+        "prəd·ˈʌk·ʃən",
+        "ˈkɑst",
+        "ˈɪz",
+        "ˈloʊ·ɚ",
+        "ˈðæn",
+        "ˈɝl·i·ɚ",
+        "ˈmɑd·əlz"
+      ],
+      "stress": [
+        "ˈtim",
+        "ˈsɛz",
+        "dɪv·ˈaɪs",
+        "ˈkæn",
+        "prəd·ˈus",
+        "ɪn·ˈʌf",
+        "ˈklin",
+        "ˈwɔt·ɚ",
+        "ˈfɔr",
+        "ˈfæm·əl·i",
+        "ˈʌv",
+        "ˈfɔr",
+        "ˈitʃ",
+        "ˈdeɪ",
+        "ˈɪts",
+        "prəd·ˈʌk·ʃən",
+        "ˈkɑst",
+        "ˈɪz",
+        "ˈloʊ·ɚ",
+        "ˈðæn",
+        "ˈɝl·i·ɚ",
+        "ˈmɑd·əlz"
+      ],
+      "soundPoints": [
+        "says + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "device + can：can 是常见功能词，在自然语流里通常轻读，元音中心化。 can 弱化为 /ə/ 或 /ɪ/",
+        "water + for：for 是常见功能词，在自然语流里通常轻读，元音中心化。 for 弱化为 /ə/ 或 /ɪ/",
+        "family + of：family 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。 family / of → 词尾辅音滑动到下一词",
+        "four + each：four 的词尾辅音接到 each 的开头元音上，两个词之间不留停顿。 four / each → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ðə tim sɛz ðə dɪv·aɪs kæn prəd·us ɪn·ʌf klin wɔt·ɚ fɔr ə fæm·əl·i ʌv fɔr itʃ deɪ ənd ɪts prəd·ʌk·ʃən kɑst ɪz loʊ·ɚ ðæn ɝl·i·ɚ mɑd·əlz/",
+        "actual": "/ðə tim sɛz‿ðə dɪv·aɪs‿kæn prəd·us ɪn·ʌf klin wɔt·ɚ‿fɔr ə fæm·əl·i‿ʌv fɔr‿itʃ deɪ ənd ɪts prəd·ʌk·ʃən kɑst ɪz loʊ·ɚ ðæn ɝl·i·ɚ mɑd·əlz/"
+      },
+      "annotations": [
+        {
+          "title": "says + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-news-2-a0",
+          "uid": "cet4-news-2:1:0",
+          "after": "says",
+          "afterIndex": 2
+        },
+        {
+          "title": "device + can",
+          "type": "功能词弱读",
+          "desc": "can 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "can 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-news-2-a1",
+          "uid": "cet4-news-2:1:1",
+          "after": "device",
+          "afterIndex": 4
+        },
+        {
+          "title": "water + for",
+          "type": "功能词弱读",
+          "desc": "for 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "for 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-news-2-a2",
+          "uid": "cet4-news-2:1:2",
+          "after": "water",
+          "afterIndex": 9
+        },
+        {
+          "title": "family + of",
+          "type": "辅音+元音连读",
+          "desc": "family 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。",
+          "sound": "family / of → 词尾辅音滑动到下一词",
+          "id": "cet4-news-2-a3",
+          "uid": "cet4-news-2:1:3",
+          "after": "family",
+          "afterIndex": 12
+        },
+        {
+          "title": "four + each",
+          "type": "辅音+元音连读",
+          "desc": "four 的词尾辅音接到 each 的开头元音上，两个词之间不留停顿。",
+          "sound": "four / each → 词尾辅音滑动到下一词",
+          "id": "cet4-news-2-a4",
+          "uid": "cet4-news-2:1:4",
+          "after": "four",
+          "afterIndex": 14
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "The",
+          "normalized": "the",
+          "start": 7.92,
+          "end": 8.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "team",
+          "normalized": "team",
+          "start": 8.34,
+          "end": 8.56,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "says",
+          "normalized": "says",
+          "start": 8.56,
+          "end": 8.94,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 8.94,
+          "end": 9.14,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "device",
+          "normalized": "device",
+          "start": 9.14,
+          "end": 9.38,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "can",
+          "normalized": "can",
+          "start": 9.38,
+          "end": 9.74,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "produce",
+          "normalized": "produce",
+          "start": 9.74,
+          "end": 10.12,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "enough",
+          "normalized": "enough",
+          "start": 10.12,
+          "end": 10.44,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "clean",
+          "normalized": "clean",
+          "start": 10.44,
+          "end": 10.76,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "water",
+          "normalized": "water",
+          "start": 10.76,
+          "end": 11.16,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 11.16,
+          "end": 11.42,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 11.42,
+          "end": 11.56,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "family",
+          "normalized": "family",
+          "start": 11.56,
+          "end": 11.88,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "of",
+          "normalized": "of",
+          "start": 11.88,
+          "end": 12.08,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "four",
+          "normalized": "four",
+          "start": 12.08,
+          "end": 12.32,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "each",
+          "normalized": "each",
+          "start": 12.32,
+          "end": 12.6,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "day",
+          "normalized": "day",
+          "start": 12.6,
+          "end": 12.86,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 13.28,
+          "end": 13.52,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "its",
+          "normalized": "its",
+          "start": 13.52,
+          "end": 13.68,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "production",
+          "normalized": "production",
+          "start": 13.68,
+          "end": 13.92,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "cost",
+          "normalized": "cost",
+          "start": 13.92,
+          "end": 14.56,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 14.56,
+          "end": 14.82,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "lower",
+          "normalized": "lower",
+          "start": 14.82,
+          "end": 15.08,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "than",
+          "normalized": "than",
+          "start": 15.08,
+          "end": 15.36,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "earlier",
+          "normalized": "earlier",
+          "start": 15.36,
+          "end": 15.68,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "models",
+          "normalized": "models",
+          "start": 15.68,
+          "end": 16.1,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q3",
+      "number": 3,
+      "type": "功能细节",
+      "question_type": "功能细节",
+      "stem": "What can the students' device do?",
+      "options": [
+        "Cool seawater for city buildings",
+        "Turn seawater into safe drinking water",
+        "Collect solar energy for electric cars",
+        "Clean polluted air in factories"
+      ],
+      "answer": 1,
+      "evidence": 0,
+      "points": 7.1,
+      "explanation": "solar-powered device 的能力是 turn seawater into safe drinking water。",
+      "replacements": [],
+      "signals": [
+        "solar-powered",
+        "turn ... into"
+      ],
+      "traps": [
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "偷换用途",
+        "正确：海水转化为安全饮用水",
+        "solar 只说明能源来源",
+        "无中生有"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q4",
+      "number": 4,
+      "type": "比较细节",
+      "question_type": "比较细节",
+      "stem": "What did the team say about the device?",
+      "options": [
+        "It is cheaper than earlier models",
+        "It can supply a whole village every hour",
+        "It works without sunlight",
+        "It is already sold around the world"
+      ],
+      "answer": 0,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "lower than earlier models 对应 cheaper than earlier models。",
+      "replacements": [],
+      "signals": [
+        "lower than",
+        "earlier models"
+      ],
+      "traps": [
+        "范围扩大",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "正确：成本低于早期型号",
+        "家庭被扩大为整个村庄",
+        "原文未提及无需阳光",
+        "完成进度被夸大"
+      ],
+      "enrichment_provider": "curated"
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "seawater",
+      "word": "seawater",
+      "ipa": "/ˈsiːwɔːtər/",
+      "meaning": "n. 海水",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "words": [
+    {
+      "word": "A",
+      "normalized": "a",
+      "start": 0.0,
+      "end": 0.18,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "group",
+      "normalized": "group",
+      "start": 0.18,
+      "end": 0.44,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "of",
+      "normalized": "of",
+      "start": 0.44,
+      "end": 0.66,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "university",
+      "normalized": "university",
+      "start": 0.66,
+      "end": 1.08,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "students",
+      "normalized": "students",
+      "start": 1.08,
+      "end": 1.78,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "has",
+      "normalized": "has",
+      "start": 1.78,
+      "end": 2.04,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "developed",
+      "normalized": "developed",
+      "start": 2.04,
+      "end": 2.34,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 2.34,
+      "end": 2.66,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "solar",
+      "normalized": "solar",
+      "start": 2.66,
+      "end": 2.92,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "powered",
+      "normalized": "powered",
+      "start": 2.92,
+      "end": 3.44,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "device",
+      "normalized": "device",
+      "start": 3.44,
+      "end": 3.76,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 3.76,
+      "end": 4.1,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "can",
+      "normalized": "can",
+      "start": 4.1,
+      "end": 4.3,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "turn",
+      "normalized": "turn",
+      "start": 4.3,
+      "end": 4.64,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "seawater",
+      "normalized": "seawater",
+      "start": 4.64,
+      "end": 5.28,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "into",
+      "normalized": "into",
+      "start": 5.28,
+      "end": 5.54,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "safe",
+      "normalized": "safe",
+      "start": 5.54,
+      "end": 5.9,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "drinking",
+      "normalized": "drinking",
+      "start": 5.9,
+      "end": 6.26,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "water",
+      "normalized": "water",
+      "start": 6.26,
+      "end": 6.8,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "The",
+      "normalized": "the",
+      "start": 7.92,
+      "end": 8.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "team",
+      "normalized": "team",
+      "start": 8.34,
+      "end": 8.56,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "says",
+      "normalized": "says",
+      "start": 8.56,
+      "end": 8.94,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 8.94,
+      "end": 9.14,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "device",
+      "normalized": "device",
+      "start": 9.14,
+      "end": 9.38,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "can",
+      "normalized": "can",
+      "start": 9.38,
+      "end": 9.74,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "produce",
+      "normalized": "produce",
+      "start": 9.74,
+      "end": 10.12,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "enough",
+      "normalized": "enough",
+      "start": 10.12,
+      "end": 10.44,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "clean",
+      "normalized": "clean",
+      "start": 10.44,
+      "end": 10.76,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "water",
+      "normalized": "water",
+      "start": 10.76,
+      "end": 11.16,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 11.16,
+      "end": 11.42,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 11.42,
+      "end": 11.56,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "family",
+      "normalized": "family",
+      "start": 11.56,
+      "end": 11.88,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "of",
+      "normalized": "of",
+      "start": 11.88,
+      "end": 12.08,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "four",
+      "normalized": "four",
+      "start": 12.08,
+      "end": 12.32,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "each",
+      "normalized": "each",
+      "start": 12.32,
+      "end": 12.6,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "day",
+      "normalized": "day",
+      "start": 12.6,
+      "end": 12.86,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 13.28,
+      "end": 13.52,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "its",
+      "normalized": "its",
+      "start": 13.52,
+      "end": 13.68,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "production",
+      "normalized": "production",
+      "start": 13.68,
+      "end": 13.92,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "cost",
+      "normalized": "cost",
+      "start": 13.92,
+      "end": 14.56,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 14.56,
+      "end": 14.82,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "lower",
+      "normalized": "lower",
+      "start": 14.82,
+      "end": 15.08,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "than",
+      "normalized": "than",
+      "start": 15.08,
+      "end": 15.36,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "earlier",
+      "normalized": "earlier",
+      "start": 15.36,
+      "end": 15.68,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "models",
+      "normalized": "models",
+      "start": 15.68,
+      "end": 16.1,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "status": "ready",
+    "version": 2,
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 45,
+        "anchored_count": 45,
+        "interpolated_count": 0,
+        "updated_at": "2026-12-20T10:39:26Z"
+      },
+      "phonetics": {
+        "status": "ready",
+        "provider": "cmudict+rule",
+        "coverage_percent": 100,
+        "known_words": 45,
+        "total_words": 45,
+        "updated_at": "2026-12-19T12:55:30Z"
+      },
+      "enrichment": {
+        "status": "ready",
+        "provider": "curated",
+        "question_count": 2,
+        "updated_at": "2026-12-19T12:55:30Z"
+      }
+    },
+    "warnings": [],
+    "completed_at": "2026-12-19T12:55:30Z",
+    "builder": "scripts/build_library.py"
+  }
+}

@@ -1,0 +1,2070 @@
+{
+  "id": "museum-night-tour",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "title": "Museum Night Tours · 城市通知",
+  "subtitle": "博物馆夜间特别参观与公益艺术课",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "category": "短篇新闻",
+  "group_type": "短篇通知",
+  "topic": "文化场馆公益活动",
+  "scene": "城市通知",
+  "accent": "美音 · 合成演示",
+  "difficulty": "基础",
+  "duration": 28.11,
+  "audio_url": "/assets/library/originals/museum-night-tour.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "The city museum will open its doors for three special night tours this month.",
+      "start": 0.0,
+      "end": 4.08,
+      "ipa": "/ðə ˈsɪt·i mjuz·ˈi·əm ˈwɪl ˈoʊp·ən ˈɪts ˈdɔrz ˈfɔr ˈθri ˈspɛʃ·əl ˈnaɪt ˈtʊrz ˈðɪs ˈmʌnθ/",
+      "syllables": [
+        "ðə",
+        "ˈsɪt·i",
+        "mjuz·ˈi·əm",
+        "ˈwɪl",
+        "ˈoʊp·ən",
+        "ˈɪts",
+        "ˈdɔrz",
+        "ˈfɔr",
+        "ˈθri",
+        "ˈspɛʃ·əl",
+        "ˈnaɪt",
+        "ˈtʊrz",
+        "ˈðɪs",
+        "ˈmʌnθ"
+      ],
+      "stress": [
+        "ˈsɪt·i",
+        "mjuz·ˈi·əm",
+        "ˈwɪl",
+        "ˈoʊp·ən",
+        "ˈɪts",
+        "ˈdɔrz",
+        "ˈfɔr",
+        "ˈθri",
+        "ˈspɛʃ·əl",
+        "ˈnaɪt",
+        "ˈtʊrz",
+        "ˈðɪs",
+        "ˈmʌnθ"
+      ],
+      "soundPoints": [
+        "will + open：will 的词尾辅音接到 open 的开头元音上，两个词之间不留停顿。 will / open → 词尾辅音滑动到下一词",
+        "doors + for：for 是常见功能词，在自然语流里通常轻读，元音中心化。 for 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/ðə sɪt·i mjuz·i·əm wɪl oʊp·ən ɪts dɔrz fɔr θri spɛʃ·əl naɪt tʊrz ðɪs mʌnθ/",
+        "actual": "/ðə sɪt·i mjuz·i·əm wɪl‿oʊp·ən ɪts dɔrz‿fɔr θri spɛʃ·əl naɪt tʊrz ðɪs mʌnθ/"
+      },
+      "annotations": [
+        {
+          "title": "will + open",
+          "type": "辅音+元音连读",
+          "desc": "will 的词尾辅音接到 open 的开头元音上，两个词之间不留停顿。",
+          "sound": "will / open → 词尾辅音滑动到下一词",
+          "id": "museum-night-tour-a0",
+          "uid": "museum-night-tour:0:0",
+          "after": "will",
+          "afterIndex": 3
+        },
+        {
+          "title": "doors + for",
+          "type": "功能词弱读",
+          "desc": "for 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "for 弱化为 /ə/ 或 /ɪ/",
+          "id": "museum-night-tour-a1",
+          "uid": "museum-night-tour:0:1",
+          "after": "doors",
+          "afterIndex": 6
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "The",
+          "normalized": "the",
+          "start": 0.0,
+          "end": 0.18,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "city",
+          "normalized": "city",
+          "start": 0.18,
+          "end": 0.38,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "museum",
+          "normalized": "museum",
+          "start": 0.38,
+          "end": 0.72,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "will",
+          "normalized": "will",
+          "start": 0.72,
+          "end": 1.14,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "open",
+          "normalized": "open",
+          "start": 1.14,
+          "end": 1.44,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "its",
+          "normalized": "its",
+          "start": 1.44,
+          "end": 1.66,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "doors",
+          "normalized": "doors",
+          "start": 1.66,
+          "end": 1.88,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 1.88,
+          "end": 2.2,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "three",
+          "normalized": "three",
+          "start": 2.2,
+          "end": 2.44,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "special",
+          "normalized": "special",
+          "start": 2.44,
+          "end": 2.88,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "night",
+          "normalized": "night",
+          "start": 2.88,
+          "end": 3.18,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "tours",
+          "normalized": "tours",
+          "start": 3.18,
+          "end": 3.46,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "this",
+          "normalized": "this",
+          "start": 3.46,
+          "end": 3.74,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "month",
+          "normalized": "month",
+          "start": 3.74,
+          "end": 4.08,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "Visitors will be able to see a newly restored collection of ancient maps and join short talks by museum historians.",
+      "start": 5.4,
+      "end": 12.06,
+      "ipa": "/ˈvɪz·ɪt·ɚz ˈwɪl ˈbi ˈeɪb·əl ˈtu ˈsi ə ˈnul·i rɪs·ˈtɔrd kəl·ˈɛk·ʃən ˈʌv ˈeɪn·tʃənt ˈmæps ənd ˈdʒɔɪn ˈʃɔrt ˈtɔks ˈbaɪ mjuz·ˈi·əm hɪs·ˈtɔr·i·ənz/",
+      "syllables": [
+        "ˈvɪz·ɪt·ɚz",
+        "ˈwɪl",
+        "ˈbi",
+        "ˈeɪb·əl",
+        "ˈtu",
+        "ˈsi",
+        "ə",
+        "ˈnul·i",
+        "rɪs·ˈtɔrd",
+        "kəl·ˈɛk·ʃən",
+        "ˈʌv",
+        "ˈeɪn·tʃənt",
+        "ˈmæps",
+        "ənd",
+        "ˈdʒɔɪn",
+        "ˈʃɔrt",
+        "ˈtɔks",
+        "ˈbaɪ",
+        "mjuz·ˈi·əm",
+        "hɪs·ˈtɔr·i·ənz"
+      ],
+      "stress": [
+        "ˈvɪz·ɪt·ɚz",
+        "ˈwɪl",
+        "ˈbi",
+        "ˈeɪb·əl",
+        "ˈtu",
+        "ˈsi",
+        "ˈnul·i",
+        "rɪs·ˈtɔrd",
+        "kəl·ˈɛk·ʃən",
+        "ˈʌv",
+        "ˈeɪn·tʃənt",
+        "ˈmæps",
+        "ˈdʒɔɪn",
+        "ˈʃɔrt",
+        "ˈtɔks",
+        "ˈbaɪ",
+        "mjuz·ˈi·əm",
+        "hɪs·ˈtɔr·i·ənz"
+      ],
+      "soundPoints": [
+        "able + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "see + a：a 是常见功能词，在自然语流里通常轻读，元音中心化。 a 弱化为 /ə/ 或 /ɪ/",
+        "collection + of：collection 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。 collection / of → 词尾辅音滑动到下一词",
+        "maps + and：maps 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。 maps / and → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/vɪz·ɪt·ɚz wɪl bi eɪb·əl tu si ə nul·i rɪs·tɔrd kəl·ɛk·ʃən ʌv eɪn·tʃənt mæps ənd dʒɔɪn ʃɔrt tɔks baɪ mjuz·i·əm hɪs·tɔr·i·ənz/",
+        "actual": "/vɪz·ɪt·ɚz wɪl bi eɪb·əl‿tu si‿ə nul·i rɪs·tɔrd kəl·ɛk·ʃən‿ʌv eɪn·tʃənt mæps‿ənd dʒɔɪn ʃɔrt tɔks baɪ mjuz·i·əm hɪs·tɔr·i·ənz/"
+      },
+      "annotations": [
+        {
+          "title": "able + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "museum-night-tour-a0",
+          "uid": "museum-night-tour:1:0",
+          "after": "able",
+          "afterIndex": 3
+        },
+        {
+          "title": "see + a",
+          "type": "功能词弱读",
+          "desc": "a 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "a 弱化为 /ə/ 或 /ɪ/",
+          "id": "museum-night-tour-a1",
+          "uid": "museum-night-tour:1:1",
+          "after": "see",
+          "afterIndex": 5
+        },
+        {
+          "title": "collection + of",
+          "type": "辅音+元音连读",
+          "desc": "collection 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。",
+          "sound": "collection / of → 词尾辅音滑动到下一词",
+          "id": "museum-night-tour-a2",
+          "uid": "museum-night-tour:1:2",
+          "after": "collection",
+          "afterIndex": 9
+        },
+        {
+          "title": "maps + and",
+          "type": "辅音+元音连读",
+          "desc": "maps 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。",
+          "sound": "maps / and → 词尾辅音滑动到下一词",
+          "id": "museum-night-tour-a3",
+          "uid": "museum-night-tour:1:3",
+          "after": "maps",
+          "afterIndex": 12
+        }
+      ],
+      "vocab": [
+        {
+          "word": "restore",
+          "ipa": "/rɪˈstɔːr/",
+          "meaning": "v. 修复；恢复"
+        }
+      ],
+      "words": [
+        {
+          "word": "Visitors",
+          "normalized": "visitors",
+          "start": 5.4,
+          "end": 5.82,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "will",
+          "normalized": "will",
+          "start": 5.82,
+          "end": 6.24,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "be",
+          "normalized": "be",
+          "start": 6.24,
+          "end": 6.38,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "able",
+          "normalized": "able",
+          "start": 6.38,
+          "end": 6.68,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 6.68,
+          "end": 6.86,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "see",
+          "normalized": "see",
+          "start": 6.86,
+          "end": 7.06,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 7.06,
+          "end": 7.2,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "newly",
+          "normalized": "newly",
+          "start": 7.2,
+          "end": 7.36,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "restored",
+          "normalized": "restored",
+          "start": 7.36,
+          "end": 7.86,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "collection",
+          "normalized": "collection",
+          "start": 7.86,
+          "end": 8.22,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "of",
+          "normalized": "of",
+          "start": 8.22,
+          "end": 8.7,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "ancient",
+          "normalized": "ancient",
+          "start": 8.7,
+          "end": 8.96,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "maps",
+          "normalized": "maps",
+          "start": 8.96,
+          "end": 9.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 9.34,
+          "end": 9.68,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "join",
+          "normalized": "join",
+          "start": 9.68,
+          "end": 9.9,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "short",
+          "normalized": "short",
+          "start": 9.9,
+          "end": 10.26,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "talks",
+          "normalized": "talks",
+          "start": 10.26,
+          "end": 10.66,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "by",
+          "normalized": "by",
+          "start": 10.66,
+          "end": 11.0,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "museum",
+          "normalized": "museum",
+          "start": 11.0,
+          "end": 11.3,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "historians",
+          "normalized": "historians",
+          "start": 11.3,
+          "end": 12.06,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "Tickets cost ten dollars, and all money from the tours will support free art classes for local children.",
+      "start": 13.28,
+      "end": 19.66,
+      "ipa": "/ˈtɪk·əts ˈkɑst ˈtɛn ˈdɑl·ɚz ənd ˈɔl ˈmʌn·i ˈfrʌm ðə ˈtʊrz ˈwɪl səp·ˈɔrt ˈfri ˈɑrt ˈklæs·əz ˈfɔr ˈloʊk·əl ˈtʃɪld·rən/",
+      "syllables": [
+        "ˈtɪk·əts",
+        "ˈkɑst",
+        "ˈtɛn",
+        "ˈdɑl·ɚz",
+        "ənd",
+        "ˈɔl",
+        "ˈmʌn·i",
+        "ˈfrʌm",
+        "ðə",
+        "ˈtʊrz",
+        "ˈwɪl",
+        "səp·ˈɔrt",
+        "ˈfri",
+        "ˈɑrt",
+        "ˈklæs·əz",
+        "ˈfɔr",
+        "ˈloʊk·əl",
+        "ˈtʃɪld·rən"
+      ],
+      "stress": [
+        "ˈtɪk·əts",
+        "ˈkɑst",
+        "ˈtɛn",
+        "ˈdɑl·ɚz",
+        "ˈɔl",
+        "ˈmʌn·i",
+        "ˈfrʌm",
+        "ˈtʊrz",
+        "ˈwɪl",
+        "səp·ˈɔrt",
+        "ˈfri",
+        "ˈɑrt",
+        "ˈklæs·əz",
+        "ˈfɔr",
+        "ˈloʊk·əl",
+        "ˈtʃɪld·rən"
+      ],
+      "soundPoints": [
+        "dollars + and：dollars 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。 dollars / and → 词尾辅音滑动到下一词",
+        "money + from：from 是常见功能词，在自然语流里通常轻读，元音中心化。 from 弱化为 /ə/ 或 /ɪ/",
+        "classes + for：for 是常见功能词，在自然语流里通常轻读，元音中心化。 for 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/tɪk·əts kɑst tɛn dɑl·ɚz ənd ɔl mʌn·i frʌm ðə tʊrz wɪl səp·ɔrt fri ɑrt klæs·əz fɔr loʊk·əl tʃɪld·rən/",
+        "actual": "/tɪk·əts kɑst tɛn dɑl·ɚz‿ənd ɔl mʌn·i‿frʌm ðə tʊrz wɪl səp·ɔrt fri ɑrt klæs·əz‿fɔr loʊk·əl tʃɪld·rən/"
+      },
+      "annotations": [
+        {
+          "title": "dollars + and",
+          "type": "辅音+元音连读",
+          "desc": "dollars 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。",
+          "sound": "dollars / and → 词尾辅音滑动到下一词",
+          "id": "museum-night-tour-a0",
+          "uid": "museum-night-tour:2:0",
+          "after": "dollars",
+          "afterIndex": 3
+        },
+        {
+          "title": "money + from",
+          "type": "功能词弱读",
+          "desc": "from 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "from 弱化为 /ə/ 或 /ɪ/",
+          "id": "museum-night-tour-a1",
+          "uid": "museum-night-tour:2:1",
+          "after": "money",
+          "afterIndex": 6
+        },
+        {
+          "title": "classes + for",
+          "type": "功能词弱读",
+          "desc": "for 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "for 弱化为 /ə/ 或 /ɪ/",
+          "id": "museum-night-tour-a2",
+          "uid": "museum-night-tour:2:2",
+          "after": "classes",
+          "afterIndex": 14
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Tickets",
+          "normalized": "tickets",
+          "start": 13.28,
+          "end": 13.92,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "cost",
+          "normalized": "cost",
+          "start": 13.92,
+          "end": 14.32,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "ten",
+          "normalized": "ten",
+          "start": 14.32,
+          "end": 14.34,
+          "sentence_index": 2,
+          "source": "asr-interpolated",
+          "matched": false,
+          "exact_match": false,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "dollars",
+          "normalized": "dollars",
+          "start": 14.32,
+          "end": 14.72,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": false,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 15.48,
+          "end": 15.84,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "all",
+          "normalized": "all",
+          "start": 15.84,
+          "end": 16.04,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "money",
+          "normalized": "money",
+          "start": 16.04,
+          "end": 16.24,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "from",
+          "normalized": "from",
+          "start": 16.24,
+          "end": 16.56,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 16.56,
+          "end": 16.72,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "tours",
+          "normalized": "tours",
+          "start": 16.72,
+          "end": 16.9,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "will",
+          "normalized": "will",
+          "start": 16.9,
+          "end": 17.22,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "support",
+          "normalized": "support",
+          "start": 17.22,
+          "end": 17.62,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "free",
+          "normalized": "free",
+          "start": 17.62,
+          "end": 17.9,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "art",
+          "normalized": "art",
+          "start": 17.9,
+          "end": 18.12,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "classes",
+          "normalized": "classes",
+          "start": 18.12,
+          "end": 18.56,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 18.56,
+          "end": 18.88,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "local",
+          "normalized": "local",
+          "start": 18.88,
+          "end": 19.06,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "children",
+          "normalized": "children",
+          "start": 19.06,
+          "end": 19.66,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "Because each tour is limited to sixty people, visitors are encouraged to book online in advance.",
+      "start": 20.72,
+      "end": 26.94,
+      "ipa": "/bɪk·ˈɔz ˈitʃ ˈtʊr ˈɪz ˈlɪm·ət·əd ˈtu ˈsɪks·ti ˈpip·əl ˈvɪz·ɪt·ɚz ˈɑr ɛn·ˈkɝ·ɪdʒd ˈtu ˈbʊk ˈɔn·ˌlaɪn ɪn əd·ˈvæns/",
+      "syllables": [
+        "bɪk·ˈɔz",
+        "ˈitʃ",
+        "ˈtʊr",
+        "ˈɪz",
+        "ˈlɪm·ət·əd",
+        "ˈtu",
+        "ˈsɪks·ti",
+        "ˈpip·əl",
+        "ˈvɪz·ɪt·ɚz",
+        "ˈɑr",
+        "ɛn·ˈkɝ·ɪdʒd",
+        "ˈtu",
+        "ˈbʊk",
+        "ˈɔn·ˌlaɪn",
+        "ɪn",
+        "əd·ˈvæns"
+      ],
+      "stress": [
+        "bɪk·ˈɔz",
+        "ˈitʃ",
+        "ˈtʊr",
+        "ˈɪz",
+        "ˈlɪm·ət·əd",
+        "ˈtu",
+        "ˈsɪks·ti",
+        "ˈpip·əl",
+        "ˈvɪz·ɪt·ɚz",
+        "ˈɑr",
+        "ɛn·ˈkɝ·ɪdʒd",
+        "ˈtu",
+        "ˈbʊk",
+        "ˈɔn·ˌlaɪn",
+        "əd·ˈvæns"
+      ],
+      "soundPoints": [
+        "tour + is：tour 的词尾辅音接到 is 的开头元音上，两个词之间不留停顿。 tour / is → 词尾辅音滑动到下一词",
+        "limited + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "visitors + are：visitors 的词尾辅音接到 are 的开头元音上，两个词之间不留停顿。 visitors / are → 词尾辅音滑动到下一词",
+        "encouraged + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "book + online：book 的词尾辅音接到 online 的开头元音上，两个词之间不留停顿。 book / online → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/bɪk·ɔz itʃ tʊr ɪz lɪm·ət·əd tu sɪks·ti pip·əl vɪz·ɪt·ɚz ɑr ɛn·kɝ·ɪdʒd tu bʊk ɔn·laɪn ɪn əd·væns/",
+        "actual": "/bɪk·ɔz itʃ tʊr‿ɪz lɪm·ət·əd‿tu sɪks·ti pip·əl vɪz·ɪt·ɚz‿ɑr ɛn·kɝ·ɪdʒd‿tu bʊk‿ɔn·laɪn ɪn əd·væns/"
+      },
+      "annotations": [
+        {
+          "title": "tour + is",
+          "type": "辅音+元音连读",
+          "desc": "tour 的词尾辅音接到 is 的开头元音上，两个词之间不留停顿。",
+          "sound": "tour / is → 词尾辅音滑动到下一词",
+          "id": "museum-night-tour-a0",
+          "uid": "museum-night-tour:3:0",
+          "after": "tour",
+          "afterIndex": 2
+        },
+        {
+          "title": "limited + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "museum-night-tour-a1",
+          "uid": "museum-night-tour:3:1",
+          "after": "limited",
+          "afterIndex": 4
+        },
+        {
+          "title": "visitors + are",
+          "type": "辅音+元音连读",
+          "desc": "visitors 的词尾辅音接到 are 的开头元音上，两个词之间不留停顿。",
+          "sound": "visitors / are → 词尾辅音滑动到下一词",
+          "id": "museum-night-tour-a2",
+          "uid": "museum-night-tour:3:2",
+          "after": "visitors",
+          "afterIndex": 8
+        },
+        {
+          "title": "encouraged + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "museum-night-tour-a3",
+          "uid": "museum-night-tour:3:3",
+          "after": "encouraged",
+          "afterIndex": 10
+        },
+        {
+          "title": "book + online",
+          "type": "辅音+元音连读",
+          "desc": "book 的词尾辅音接到 online 的开头元音上，两个词之间不留停顿。",
+          "sound": "book / online → 词尾辅音滑动到下一词",
+          "id": "museum-night-tour-a4",
+          "uid": "museum-night-tour:3:4",
+          "after": "book",
+          "afterIndex": 12
+        }
+      ],
+      "vocab": [
+        {
+          "word": "advance",
+          "ipa": "/ədˈvæns/",
+          "meaning": "n. 提前"
+        }
+      ],
+      "words": [
+        {
+          "word": "Because",
+          "normalized": "because",
+          "start": 20.72,
+          "end": 21.46,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "each",
+          "normalized": "each",
+          "start": 21.46,
+          "end": 21.74,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "tour",
+          "normalized": "tour",
+          "start": 21.74,
+          "end": 22.1,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 22.1,
+          "end": 22.34,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "limited",
+          "normalized": "limited",
+          "start": 22.34,
+          "end": 22.62,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 22.62,
+          "end": 22.92,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "sixty",
+          "normalized": "sixty",
+          "start": 22.92,
+          "end": 23.26,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": false,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "people",
+          "normalized": "people",
+          "start": 23.26,
+          "end": 23.82,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "visitors",
+          "normalized": "visitors",
+          "start": 24.2,
+          "end": 24.58,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "are",
+          "normalized": "are",
+          "start": 24.58,
+          "end": 25.0,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "encouraged",
+          "normalized": "encouraged",
+          "start": 25.0,
+          "end": 25.28,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 25.28,
+          "end": 25.74,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "book",
+          "normalized": "book",
+          "start": 25.74,
+          "end": 25.9,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "online",
+          "normalized": "online",
+          "start": 25.9,
+          "end": 26.14,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "in",
+          "normalized": "in",
+          "start": 26.14,
+          "end": 26.56,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "advance",
+          "normalized": "advance",
+          "start": 26.56,
+          "end": 26.94,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "museum-night-tour-q1",
+      "number": 1,
+      "type": "细节理解",
+      "question_type": "细节理解",
+      "stem": "What can visitors see during the night tours?",
+      "options": [
+        "Newly painted portraits",
+        "A restored collection of ancient maps",
+        "Historical bicycles",
+        "Modern science models"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "依据句 S02 指出：Visitors will be able to see a newly restored collection of ancient maps and join short talks by museum historians。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "A restored collection of ancient maps",
+          "to": "Visitors will be able to see a newly restored collection of ancient maps and join short talks by museum historians",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [],
+      "traps": [
+        "原词陷阱",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "原文出现 newly 等原词，但该选项没有回答问题或偷换了逻辑。",
+        "正确：与依据句 S02 的同义或概括表达一致。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    },
+    {
+      "id": "museum-night-tour-q2",
+      "number": 2,
+      "type": "目的细节",
+      "question_type": "目的细节",
+      "stem": "What will the ticket money support?",
+      "options": [
+        "Repairs to the museum building",
+        "Free art classes for local children",
+        "A new museum restaurant",
+        "The city bus service"
+      ],
+      "answer": 1,
+      "evidence": 2,
+      "points": 7.1,
+      "explanation": "依据句 S03 指出：and all money from the tours will support free art classes for local children。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "Free art classes for local children",
+          "to": "and all money from the tours will support free art classes for local children",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [],
+      "traps": [
+        "无中生有"
+      ],
+      "option_analysis": [
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "正确：与依据句 S03 的同义或概括表达一致。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    },
+    {
+      "id": "museum-night-tour-q3",
+      "number": 3,
+      "type": "原因细节",
+      "question_type": "原因细节",
+      "stem": "Why are visitors encouraged to book early?",
+      "options": [
+        "The price will rise next week",
+        "Each tour is limited to sixty people",
+        "Historians will speak only once",
+        "The museum closes at noon"
+      ],
+      "answer": 1,
+      "evidence": 3,
+      "points": 7.1,
+      "explanation": "依据句 S04 指出：Because each tour is limited to sixty people。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "Each tour is limited to sixty people",
+          "to": "Because each tour is limited to sixty people",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "because"
+      ],
+      "traps": [
+        "无中生有",
+        "因果倒置"
+      ],
+      "option_analysis": [
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "正确：与依据句 S04 的同义或概括表达一致。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "restore",
+      "word": "restore",
+      "ipa": "/rɪˈstɔːr/",
+      "meaning": "v. 修复；恢复",
+      "sentenceIndex": 1,
+      "reason": "系统原创材料 · 自动收录"
+    },
+    {
+      "id": "advance",
+      "word": "advance",
+      "ipa": "/ədˈvæns/",
+      "meaning": "n. 提前",
+      "sentenceIndex": 3,
+      "reason": "系统原创材料 · 自动收录"
+    }
+  ],
+  "words": [
+    {
+      "word": "The",
+      "normalized": "the",
+      "start": 0.0,
+      "end": 0.18,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "city",
+      "normalized": "city",
+      "start": 0.18,
+      "end": 0.38,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "museum",
+      "normalized": "museum",
+      "start": 0.38,
+      "end": 0.72,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "will",
+      "normalized": "will",
+      "start": 0.72,
+      "end": 1.14,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "open",
+      "normalized": "open",
+      "start": 1.14,
+      "end": 1.44,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "its",
+      "normalized": "its",
+      "start": 1.44,
+      "end": 1.66,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "doors",
+      "normalized": "doors",
+      "start": 1.66,
+      "end": 1.88,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 1.88,
+      "end": 2.2,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "three",
+      "normalized": "three",
+      "start": 2.2,
+      "end": 2.44,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "special",
+      "normalized": "special",
+      "start": 2.44,
+      "end": 2.88,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "night",
+      "normalized": "night",
+      "start": 2.88,
+      "end": 3.18,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "tours",
+      "normalized": "tours",
+      "start": 3.18,
+      "end": 3.46,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "this",
+      "normalized": "this",
+      "start": 3.46,
+      "end": 3.74,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "month",
+      "normalized": "month",
+      "start": 3.74,
+      "end": 4.08,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Visitors",
+      "normalized": "visitors",
+      "start": 5.4,
+      "end": 5.82,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "will",
+      "normalized": "will",
+      "start": 5.82,
+      "end": 6.24,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "be",
+      "normalized": "be",
+      "start": 6.24,
+      "end": 6.38,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "able",
+      "normalized": "able",
+      "start": 6.38,
+      "end": 6.68,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 6.68,
+      "end": 6.86,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "see",
+      "normalized": "see",
+      "start": 6.86,
+      "end": 7.06,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 7.06,
+      "end": 7.2,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "newly",
+      "normalized": "newly",
+      "start": 7.2,
+      "end": 7.36,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "restored",
+      "normalized": "restored",
+      "start": 7.36,
+      "end": 7.86,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "collection",
+      "normalized": "collection",
+      "start": 7.86,
+      "end": 8.22,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "of",
+      "normalized": "of",
+      "start": 8.22,
+      "end": 8.7,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "ancient",
+      "normalized": "ancient",
+      "start": 8.7,
+      "end": 8.96,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "maps",
+      "normalized": "maps",
+      "start": 8.96,
+      "end": 9.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 9.34,
+      "end": 9.68,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "join",
+      "normalized": "join",
+      "start": 9.68,
+      "end": 9.9,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "short",
+      "normalized": "short",
+      "start": 9.9,
+      "end": 10.26,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "talks",
+      "normalized": "talks",
+      "start": 10.26,
+      "end": 10.66,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "by",
+      "normalized": "by",
+      "start": 10.66,
+      "end": 11.0,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "museum",
+      "normalized": "museum",
+      "start": 11.0,
+      "end": 11.3,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "historians",
+      "normalized": "historians",
+      "start": 11.3,
+      "end": 12.06,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Tickets",
+      "normalized": "tickets",
+      "start": 13.28,
+      "end": 13.92,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "cost",
+      "normalized": "cost",
+      "start": 13.92,
+      "end": 14.32,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "ten",
+      "normalized": "ten",
+      "start": 14.32,
+      "end": 14.34,
+      "sentence_index": 2,
+      "source": "asr-interpolated",
+      "matched": false,
+      "exact_match": false,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "dollars",
+      "normalized": "dollars",
+      "start": 14.32,
+      "end": 14.72,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": false,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 15.48,
+      "end": 15.84,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "all",
+      "normalized": "all",
+      "start": 15.84,
+      "end": 16.04,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "money",
+      "normalized": "money",
+      "start": 16.04,
+      "end": 16.24,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "from",
+      "normalized": "from",
+      "start": 16.24,
+      "end": 16.56,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 16.56,
+      "end": 16.72,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "tours",
+      "normalized": "tours",
+      "start": 16.72,
+      "end": 16.9,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "will",
+      "normalized": "will",
+      "start": 16.9,
+      "end": 17.22,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "support",
+      "normalized": "support",
+      "start": 17.22,
+      "end": 17.62,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "free",
+      "normalized": "free",
+      "start": 17.62,
+      "end": 17.9,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "art",
+      "normalized": "art",
+      "start": 17.9,
+      "end": 18.12,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "classes",
+      "normalized": "classes",
+      "start": 18.12,
+      "end": 18.56,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 18.56,
+      "end": 18.88,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "local",
+      "normalized": "local",
+      "start": 18.88,
+      "end": 19.06,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "children",
+      "normalized": "children",
+      "start": 19.06,
+      "end": 19.66,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Because",
+      "normalized": "because",
+      "start": 20.72,
+      "end": 21.46,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "each",
+      "normalized": "each",
+      "start": 21.46,
+      "end": 21.74,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "tour",
+      "normalized": "tour",
+      "start": 21.74,
+      "end": 22.1,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 22.1,
+      "end": 22.34,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "limited",
+      "normalized": "limited",
+      "start": 22.34,
+      "end": 22.62,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 22.62,
+      "end": 22.92,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "sixty",
+      "normalized": "sixty",
+      "start": 22.92,
+      "end": 23.26,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": false,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "people",
+      "normalized": "people",
+      "start": 23.26,
+      "end": 23.82,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "visitors",
+      "normalized": "visitors",
+      "start": 24.2,
+      "end": 24.58,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "are",
+      "normalized": "are",
+      "start": 24.58,
+      "end": 25.0,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "encouraged",
+      "normalized": "encouraged",
+      "start": 25.0,
+      "end": 25.28,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 25.28,
+      "end": 25.74,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "book",
+      "normalized": "book",
+      "start": 25.74,
+      "end": 25.9,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "online",
+      "normalized": "online",
+      "start": 25.9,
+      "end": 26.14,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "in",
+      "normalized": "in",
+      "start": 26.14,
+      "end": 26.56,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "advance",
+      "normalized": "advance",
+      "start": 26.56,
+      "end": 26.94,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "status": "ready",
+    "version": 2,
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 68,
+        "anchored_count": 67,
+        "interpolated_count": 1,
+        "updated_at": "2026-12-20T10:40:58Z"
+      },
+      "phonetics": {
+        "status": "ready",
+        "provider": "cmudict+rule",
+        "coverage_percent": 100,
+        "known_words": 68,
+        "total_words": 68,
+        "updated_at": "2026-12-19T12:55:30Z"
+      },
+      "enrichment": {
+        "status": "ready",
+        "provider": "rules",
+        "question_count": 3,
+        "updated_at": "2026-12-19T12:55:30Z"
+      }
+    },
+    "warnings": [],
+    "completed_at": "2026-12-19T12:55:30Z",
+    "builder": "scripts/build_library.py"
+  }
+}

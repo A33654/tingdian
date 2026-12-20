@@ -1,0 +1,1518 @@
+{
+  "id": "career-workshop",
+  "title": "Career Center Workshop · 校园对话",
+  "subtitle": "职业中心工作坊与简历修改",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "category": "职业规划",
+  "duration": 21.845,
+  "audio_url": "/assets/library/career-workshop.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "Have you signed up for the career workshop this Friday?",
+      "start": 0.0,
+      "end": 2.94,
+      "ipa": "/hæv ju saɪnd ʌp fər ðə kəˈrɪr ˈwɜːrkʃɑp ðɪs ˈfraɪdeɪ?/",
+      "syllables": [
+        "Have",
+        "you",
+        "signed",
+        "up",
+        "for",
+        "the",
+        "ca·reer",
+        "work·shop",
+        "this",
+        "Fri·day"
+      ],
+      "stress": [
+        "ca·reer",
+        "work·shop",
+        "Fri·day"
+      ],
+      "soundPoints": [
+        "signed up 中 signed 的 /d/ 直接接到 up 的开头元音。",
+        "for 弱读成 /fər/，不要停在完整的 /fɔːr/ 上。",
+        "career workshop 的两个重音分别在 reer 和 work 上。"
+      ],
+      "contrast": {
+        "heard": "/saɪnd ʌp fɔːr ðə/",
+        "actual": "/saɪn·dʌp fər ðə/"
+      },
+      "vocab": [],
+      "annotations": [
+        {
+          "id": "c1",
+          "uid": "career-0:c1",
+          "after": "signed",
+          "afterIndex": 2,
+          "title": "signed + up",
+          "type": "辅音+元音连读",
+          "desc": "signed 的词尾 /d/ 直接接到 up 的开头元音，两个词连在一起。",
+          "sound": "/saɪnd ʌp/ → /saɪn·dʌp/"
+        },
+        {
+          "id": "c2",
+          "uid": "career-0:c2",
+          "after": "up",
+          "afterIndex": 3,
+          "title": "up + for",
+          "type": "功能词弱读",
+          "desc": "for 在这里承担连接作用，元音弱化为 /ər/。",
+          "sound": "/ʌp fɔːr/ → /ʌp fər/"
+        }
+      ],
+      "words": [
+        {
+          "word": "Have",
+          "normalized": "have",
+          "start": 0.0,
+          "end": 0.28,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "you",
+          "normalized": "you",
+          "start": 0.28,
+          "end": 0.44,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "signed",
+          "normalized": "signed",
+          "start": 0.44,
+          "end": 0.72,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "up",
+          "normalized": "up",
+          "start": 0.72,
+          "end": 1.0,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 1.0,
+          "end": 1.24,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 1.24,
+          "end": 1.34,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "career",
+          "normalized": "career",
+          "start": 1.34,
+          "end": 1.54,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "workshop",
+          "normalized": "workshop",
+          "start": 1.54,
+          "end": 2.0,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "this",
+          "normalized": "this",
+          "start": 2.0,
+          "end": 2.5,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "Friday",
+          "normalized": "friday",
+          "start": 2.5,
+          "end": 2.94,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "Not yet. I'm worried that my resume is too short for an internship.",
+      "start": 4.04,
+      "end": 9.14,
+      "ipa": "/nɑt jɛt. aɪm ˈwɜːrid ðæt maɪ ˈrɛzjumeɪ ɪz tu ʃɔːrt fər ən ˈɪntɜːrnʃɪp./",
+      "syllables": [
+        "Not",
+        "yet",
+        "I'm",
+        "wor·ried",
+        "that",
+        "my",
+        "re·su·me",
+        "is",
+        "too",
+        "short",
+        "for",
+        "an",
+        "in·tern·ship"
+      ],
+      "stress": [
+        "wor·ried",
+        "re·su·me",
+        "short",
+        "in·tern·ship"
+      ],
+      "soundPoints": [
+        "resume 以 /eɪ/ 结尾，与 is 相接时带出轻微过渡。",
+        "for an 借助 /r/ 连读，听起来接近 /fərən/。",
+        "an internship 的 /n/ 直接接到 /ɪ/，不要逐词断开。"
+      ],
+      "contrast": {
+        "heard": "/ˈrɛzjumeɪ ɪz ... fɔːr æn ˈɪntɜːrnʃɪp/",
+        "actual": "/ˈrɛzju·meɪ·ɪz ... fə·rən ˈɪntɜːrnʃɪp/"
+      },
+      "vocab": [
+        {
+          "word": "resume",
+          "ipa": "/ˈrɛzjumeɪ/",
+          "meaning": "n. 简历"
+        },
+        {
+          "word": "internship",
+          "ipa": "/ˈɪntɜːrnʃɪp/",
+          "meaning": "n. 实习"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c3",
+          "uid": "career-1:c3",
+          "after": "resume",
+          "afterIndex": 6,
+          "title": "resume + is",
+          "type": "元音+元音过渡",
+          "desc": "resume 的末尾 /eɪ/ 向 is 过渡时很轻，两个词不会清晰分开。",
+          "sound": "/ˈrɛzjumeɪ ɪz/ → 中间带轻微 /j/ 过渡"
+        },
+        {
+          "id": "c4",
+          "uid": "career-1:c4",
+          "after": "for",
+          "afterIndex": 10,
+          "title": "for + an",
+          "type": "功能词弱读",
+          "desc": "for 弱化为 /fər/，末尾 /r/ 与 an 连读。",
+          "sound": "/fɔːr æn/ → /fə·rən/"
+        },
+        {
+          "id": "c5",
+          "uid": "career-1:c5",
+          "after": "an",
+          "afterIndex": 11,
+          "title": "an + internship",
+          "type": "辅音+元音连读",
+          "desc": "an 的词尾 /n/ 接到 internship 的开头元音上。",
+          "sound": "/ən ˈɪntɜːrnʃɪp/ → /ə·nɪntɜːrnʃɪp/"
+        }
+      ],
+      "words": [
+        {
+          "word": "Not",
+          "normalized": "not",
+          "start": 4.04,
+          "end": 4.64,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "yet",
+          "normalized": "yet",
+          "start": 4.64,
+          "end": 4.9,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I'm",
+          "normalized": "i'm",
+          "start": 5.86,
+          "end": 6.26,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "worried",
+          "normalized": "worried",
+          "start": 6.26,
+          "end": 6.46,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 6.46,
+          "end": 6.74,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "my",
+          "normalized": "my",
+          "start": 6.74,
+          "end": 6.94,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "resume",
+          "normalized": "resume",
+          "start": 6.94,
+          "end": 7.18,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 7.18,
+          "end": 7.64,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "too",
+          "normalized": "too",
+          "start": 7.64,
+          "end": 7.84,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "short",
+          "normalized": "short",
+          "start": 7.84,
+          "end": 8.18,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 8.18,
+          "end": 8.46,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "an",
+          "normalized": "an",
+          "start": 8.46,
+          "end": 8.6,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "internship",
+          "normalized": "internship",
+          "start": 8.6,
+          "end": 9.14,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "Actually, the center offers a one-on-one review and helps you rewrite your experience.",
+      "start": 10.42,
+      "end": 15.62,
+      "ipa": "/ˈæktʃuəli, ðə ˈsɛntər ˈɔːfərz ə ˌwʌn ɑn ˈwʌn rɪˈvju ænd hɛlps ju ˌriˈraɪt jʊr ɪkˈspɪriəns./",
+      "syllables": [
+        "Ac·tu·al·ly",
+        "the",
+        "cen·ter",
+        "of·fers",
+        "a",
+        "one-on-one",
+        "re·view",
+        "and",
+        "helps",
+        "you",
+        "re·write",
+        "your",
+        "ex·pe·ri·ence"
+      ],
+      "stress": [
+        "Ac·tu·al·ly",
+        "cen·ter",
+        "of·fers",
+        "one-on-one",
+        "re·view",
+        "re·write",
+        "ex·pe·ri·ence"
+      ],
+      "soundPoints": [
+        "center offers 中 /r/ 与后面的元音连读。",
+        "offers a 中词尾 /z/ 直接滑向 a。",
+        "your experience 借助 /r/ 连读，听起来接近 /jʊ·rɪkˈspɪriəns/。"
+      ],
+      "contrast": {
+        "heard": "/ˈsɛntər ˈɔːfərz ə ... jʊr ɪkˈspɪriəns/",
+        "actual": "/ˈsɛn·tə·rɔːfə·rəz ə ... jʊ·rɪkˈspɪriəns/"
+      },
+      "vocab": [
+        {
+          "word": "one-on-one",
+          "ipa": "/ˌwʌn ɑn ˈwʌn/",
+          "meaning": "adj. 一对一的"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c6",
+          "uid": "career-2:c6",
+          "after": "center",
+          "afterIndex": 2,
+          "title": "center + offers",
+          "type": "辅音+元音连读",
+          "desc": "center 的词尾 /r/ 与 offers 的开头元音相接。",
+          "sound": "/ˈsɛntər ˈɔːfərz/ → /ˈsɛn·tə·rɔːfərz/"
+        },
+        {
+          "id": "c7",
+          "uid": "career-2:c7",
+          "after": "offers",
+          "afterIndex": 3,
+          "title": "offers + a",
+          "type": "辅音+元音连读",
+          "desc": "offers 的词尾 /z/ 直接滑向 a，形成连续语流。",
+          "sound": "/ˈɔːfərz ə/ → /ˈɔːfə·rəz ə/"
+        },
+        {
+          "id": "c8",
+          "uid": "career-2:c8",
+          "after": "your",
+          "afterIndex": 11,
+          "title": "your + experience",
+          "type": "辅音+元音连读",
+          "desc": "your 的末尾 /r/ 与 experience 的开头元音连读。",
+          "sound": "/jʊr ɪkˈspɪriəns/ → /jʊ·rɪkˈspɪriəns/"
+        }
+      ],
+      "words": [
+        {
+          "word": "Actually",
+          "normalized": "actually",
+          "start": 10.42,
+          "end": 11.02,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 11.64,
+          "end": 11.82,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "center",
+          "normalized": "center",
+          "start": 11.82,
+          "end": 12.1,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "offers",
+          "normalized": "offers",
+          "start": 12.1,
+          "end": 12.5,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 12.5,
+          "end": 12.72,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "one",
+          "normalized": "one",
+          "start": 12.72,
+          "end": 12.9,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "on",
+          "normalized": "on",
+          "start": 12.9,
+          "end": 13.06,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "one",
+          "normalized": "one",
+          "start": 13.06,
+          "end": 13.26,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "review",
+          "normalized": "review",
+          "start": 13.26,
+          "end": 13.56,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 13.56,
+          "end": 13.86,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "helps",
+          "normalized": "helps",
+          "start": 13.86,
+          "end": 14.14,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "you",
+          "normalized": "you",
+          "start": 14.14,
+          "end": 14.36,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "rewrite",
+          "normalized": "rewrite",
+          "start": 14.36,
+          "end": 14.58,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "your",
+          "normalized": "your",
+          "start": 14.58,
+          "end": 14.94,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "experience",
+          "normalized": "experience",
+          "start": 14.94,
+          "end": 15.62,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "Why don't we register together after class and bring our resumes?",
+      "start": 16.72,
+      "end": 20.44,
+      "ipa": "/waɪ doʊnt wi ˈrɛdʒɪstər təˈɡɛðər ˈæftər klæs ænd brɪŋ aʊər ˈrɛzjumeɪz?/",
+      "syllables": [
+        "Why",
+        "don't",
+        "we",
+        "re·gis·ter",
+        "to·ge·ther",
+        "af·ter",
+        "class",
+        "and",
+        "bring",
+        "our",
+        "re·su·mes"
+      ],
+      "stress": [
+        "re·gis·ter",
+        "to·ge·ther",
+        "af·ter",
+        "bring",
+        "re·su·mes"
+      ],
+      "soundPoints": [
+        "class and 中 /s/ 接到 and 的 /æ/。",
+        "bring our 中 /ŋ/ 直接连接到 our 的开头元音。",
+        "resumes 的末尾 /z/ 很轻，容易漏听。"
+      ],
+      "contrast": {
+        "heard": "/klæs ænd brɪŋ aʊər ˈrɛzjumeɪz/",
+        "actual": "/klæ·sænd brɪ·ŋaʊər ˈrɛzjumeɪz/"
+      },
+      "vocab": [
+        {
+          "word": "register",
+          "ipa": "/ˈrɛdʒɪstər/",
+          "meaning": "v. 报名；登记"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c9",
+          "uid": "career-3:c9",
+          "after": "class",
+          "afterIndex": 6,
+          "title": "class + and",
+          "type": "辅音+元音连读",
+          "desc": "class 的词尾 /s/ 接到 and 的开头元音。",
+          "sound": "/klæs ænd/ → /klæ·sænd/"
+        },
+        {
+          "id": "c10",
+          "uid": "career-3:c10",
+          "after": "bring",
+          "afterIndex": 8,
+          "title": "bring + our",
+          "type": "辅音+元音连读",
+          "desc": "bring 的词尾 /ŋ/ 与 our 的 /aʊ/ 连读。",
+          "sound": "/brɪŋ aʊər/ → /brɪ·ŋaʊər/"
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "normalized": "why",
+          "start": 16.72,
+          "end": 17.32,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "don't",
+          "normalized": "don't",
+          "start": 17.32,
+          "end": 17.68,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "we",
+          "normalized": "we",
+          "start": 17.68,
+          "end": 17.8,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "register",
+          "normalized": "register",
+          "start": 17.8,
+          "end": 18.1,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "together",
+          "normalized": "together",
+          "start": 18.1,
+          "end": 18.6,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "after",
+          "normalized": "after",
+          "start": 18.6,
+          "end": 19.04,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "class",
+          "normalized": "class",
+          "start": 19.04,
+          "end": 19.38,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 19.38,
+          "end": 19.7,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "bring",
+          "normalized": "bring",
+          "start": 19.7,
+          "end": 19.92,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "our",
+          "normalized": "our",
+          "start": 19.92,
+          "end": 20.14,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "resumes",
+          "normalized": "resumes",
+          "start": 20.14,
+          "end": 20.44,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "career-q1",
+      "type": "原因细节",
+      "stem": "Why hasn't the man signed up for the workshop?",
+      "options": [
+        "He has a class on Friday",
+        "His resume is too short",
+        "He lost the registration form",
+        "He dislikes the workshop speaker"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "explanation": "too short for an internship 说明他担心简历内容不够，与工作坊的时间无关。",
+      "replacements": [
+        {
+          "from": "not enough experience for an internship",
+          "to": "my resume is too short",
+          "kind": "正反表达"
+        }
+      ],
+      "signals": [
+        "not yet",
+        "worried",
+        "too"
+      ],
+      "traps": []
+    },
+    {
+      "id": "career-q2",
+      "type": "细节理解",
+      "stem": "What does the career center offer?",
+      "options": [
+        "Free interview clothing",
+        "A list of part-time jobs",
+        "One-on-one resume review",
+        "A weekend social event"
+      ],
+      "answer": 2,
+      "evidence": 2,
+      "explanation": "offers a one-on-one review 直接对应一对一的简历检查与修改。",
+      "replacements": [
+        {
+          "from": "personal help with a resume",
+          "to": "a one-on-one review",
+          "kind": "概括替换"
+        }
+      ],
+      "signals": [
+        "actually",
+        "offers",
+        "and"
+      ],
+      "traps": []
+    },
+    {
+      "id": "career-q3",
+      "type": "行动推断",
+      "stem": "What does the woman suggest they do after class?",
+      "options": [
+        "Ask a professor for help",
+        "Rewrite the workshop notice",
+        "Register together and bring their resumes",
+        "Look for an internship online"
+      ],
+      "answer": 2,
+      "evidence": 3,
+      "explanation": "Why don't we... 提出建议，register together 和 bring our resumes 是两个连续行动。",
+      "replacements": [
+        {
+          "from": "sign up together and take resumes",
+          "to": "register together and bring our resumes",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "why don't we",
+        "after",
+        "bring"
+      ],
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "resume",
+      "word": "resume",
+      "ipa": "/ˈrɛzjumeɪ/",
+      "meaning": "n. 简历",
+      "sentenceIndex": 1,
+      "reason": "本套核心词 · 自动收录"
+    },
+    {
+      "id": "internship",
+      "word": "internship",
+      "ipa": "/ˈɪntɜːrnʃɪp/",
+      "meaning": "n. 实习",
+      "sentenceIndex": 1,
+      "reason": "本套核心词 · 自动收录"
+    },
+    {
+      "id": "one-on-one",
+      "word": "one-on-one",
+      "ipa": "/ˌwʌn ɑn ˈwʌn/",
+      "meaning": "adj. 一对一的",
+      "sentenceIndex": 2,
+      "reason": "本套口语词 · 自动收录"
+    }
+  ],
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "group_type": "长对话",
+  "topic": "职业规划与简历",
+  "scene": "校园咨询",
+  "accent": "美音 · 合成演示",
+  "difficulty": "基础",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "words": [
+    {
+      "word": "Have",
+      "normalized": "have",
+      "start": 0.0,
+      "end": 0.28,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "you",
+      "normalized": "you",
+      "start": 0.28,
+      "end": 0.44,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "signed",
+      "normalized": "signed",
+      "start": 0.44,
+      "end": 0.72,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "up",
+      "normalized": "up",
+      "start": 0.72,
+      "end": 1.0,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 1.0,
+      "end": 1.24,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 1.24,
+      "end": 1.34,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "career",
+      "normalized": "career",
+      "start": 1.34,
+      "end": 1.54,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "workshop",
+      "normalized": "workshop",
+      "start": 1.54,
+      "end": 2.0,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "this",
+      "normalized": "this",
+      "start": 2.0,
+      "end": 2.5,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Friday",
+      "normalized": "friday",
+      "start": 2.5,
+      "end": 2.94,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Not",
+      "normalized": "not",
+      "start": 4.04,
+      "end": 4.64,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "yet",
+      "normalized": "yet",
+      "start": 4.64,
+      "end": 4.9,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I'm",
+      "normalized": "i'm",
+      "start": 5.86,
+      "end": 6.26,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "worried",
+      "normalized": "worried",
+      "start": 6.26,
+      "end": 6.46,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 6.46,
+      "end": 6.74,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "my",
+      "normalized": "my",
+      "start": 6.74,
+      "end": 6.94,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "resume",
+      "normalized": "resume",
+      "start": 6.94,
+      "end": 7.18,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 7.18,
+      "end": 7.64,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "too",
+      "normalized": "too",
+      "start": 7.64,
+      "end": 7.84,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "short",
+      "normalized": "short",
+      "start": 7.84,
+      "end": 8.18,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 8.18,
+      "end": 8.46,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "an",
+      "normalized": "an",
+      "start": 8.46,
+      "end": 8.6,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "internship",
+      "normalized": "internship",
+      "start": 8.6,
+      "end": 9.14,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Actually",
+      "normalized": "actually",
+      "start": 10.42,
+      "end": 11.02,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 11.64,
+      "end": 11.82,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "center",
+      "normalized": "center",
+      "start": 11.82,
+      "end": 12.1,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "offers",
+      "normalized": "offers",
+      "start": 12.1,
+      "end": 12.5,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 12.5,
+      "end": 12.72,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "one",
+      "normalized": "one",
+      "start": 12.72,
+      "end": 12.9,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "on",
+      "normalized": "on",
+      "start": 12.9,
+      "end": 13.06,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "one",
+      "normalized": "one",
+      "start": 13.06,
+      "end": 13.26,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "review",
+      "normalized": "review",
+      "start": 13.26,
+      "end": 13.56,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 13.56,
+      "end": 13.86,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "helps",
+      "normalized": "helps",
+      "start": 13.86,
+      "end": 14.14,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "you",
+      "normalized": "you",
+      "start": 14.14,
+      "end": 14.36,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "rewrite",
+      "normalized": "rewrite",
+      "start": 14.36,
+      "end": 14.58,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "your",
+      "normalized": "your",
+      "start": 14.58,
+      "end": 14.94,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "experience",
+      "normalized": "experience",
+      "start": 14.94,
+      "end": 15.62,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Why",
+      "normalized": "why",
+      "start": 16.72,
+      "end": 17.32,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "don't",
+      "normalized": "don't",
+      "start": 17.32,
+      "end": 17.68,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "we",
+      "normalized": "we",
+      "start": 17.68,
+      "end": 17.8,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "register",
+      "normalized": "register",
+      "start": 17.8,
+      "end": 18.1,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "together",
+      "normalized": "together",
+      "start": 18.1,
+      "end": 18.6,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "after",
+      "normalized": "after",
+      "start": 18.6,
+      "end": 19.04,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "class",
+      "normalized": "class",
+      "start": 19.04,
+      "end": 19.38,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 19.38,
+      "end": 19.7,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "bring",
+      "normalized": "bring",
+      "start": 19.7,
+      "end": 19.92,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "our",
+      "normalized": "our",
+      "start": 19.92,
+      "end": 20.14,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "resumes",
+      "normalized": "resumes",
+      "start": 20.14,
+      "end": 20.44,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 49,
+        "anchored_count": 49,
+        "interpolated_count": 0,
+        "updated_at": "2026-12-20T10:39:19Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "cet4-2025-12-set1",
+  "title": "2025 年 12 月大学英语四级听力模拟卷（第一套）",
+  "short_title": "四级听力全真模拟卷 · 第一套",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "description": "按四级官方结构编排：短篇新闻 3 篇 7 题、长对话 2 段 8 题、听力篇章 3 篇 10 题，共 25 题。",
+  "time_limit_minutes": 25,
+  "full_score": 248.5,
+  "audio_duration": 232.61,
+  "tags": [
+    "四级",
+    "全真结构",
+    "25题",
+    "新闻",
+    "长对话",
+    "听力篇章"
+  ],
+  "sections": [
+    {
+      "key": "A",
+      "label": "Section A 短篇新闻",
+      "short_label": "短篇新闻",
+      "weight_percent": 7,
+      "groups": [
+        {
+          "material_id": "cet4-news-1",
+          "question_start": 1,
+          "question_end": 2
+        },
+        {
+          "material_id": "cet4-news-2",
+          "question_start": 3,
+          "question_end": 4
+        },
+        {
+          "material_id": "cet4-news-3",
+          "question_start": 5,
+          "question_end": 7
+        }
+      ]
+    },
+    {
+      "key": "B",
+      "label": "Section B 长对话",
+      "short_label": "长对话",
+      "weight_percent": 8,
+      "groups": [
+        {
+          "material_id": "cet4-conv-1",
+          "question_start": 8,
+          "question_end": 11
+        },
+        {
+          "material_id": "cet4-conv-2",
+          "question_start": 12,
+          "question_end": 15
+        }
+      ]
+    },
+    {
+      "key": "C",
+      "label": "Section C 听力篇章",
+      "short_label": "听力篇章",
+      "weight_percent": 20,
+      "groups": [
+        {
+          "material_id": "cet4-passage-1",
+          "question_start": 16,
+          "question_end": 18
+        },
+        {
+          "material_id": "cet4-passage-2",
+          "question_start": 19,
+          "question_end": 21
+        },
+        {
+          "material_id": "cet4-passage-3",
+          "question_start": 22,
+          "question_end": 25
+        }
+      ]
+    }
+  ],
+  "source_type": "mock",
+  "content_origin": "original"
+}

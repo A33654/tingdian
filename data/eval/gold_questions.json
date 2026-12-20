@@ -1,0 +1,1621 @@
+[
+  {
+    "id": "gold-001",
+    "materialId": "campus-service",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Good morning, I'm looking for a quiet place to study this weekend."
+      },
+      {
+        "index": 1,
+        "text": "Have you tried the new reading room on the third floor?"
+      },
+      {
+        "index": 2,
+        "text": "Not yet. Actually, I've been putting off my term paper all week, so I'm going to stay in the library and finally get it done."
+      },
+      {
+        "index": 3,
+        "text": "That sounds smart. The new reading room is open until midnight, which gives us plenty of time after dinner."
+      },
+      {
+        "index": 4,
+        "text": "Perfect. Why don't we book a room on the app first, and then grab something to eat before we head over?"
+      },
+      {
+        "index": 5,
+        "text": "Sounds like a plan. I'll meet you there at six."
+      }
+    ],
+    "target_sentence_index": 2,
+    "question": {
+      "stem": "What does the man plan to do this weekend?",
+      "options": [
+        "Visit the city library with friends",
+        "Buy a new bike before Monday",
+        "Stay in the library and finish his term paper",
+        "Join a volunteer program on campus"
+      ]
+    },
+    "expected_answer": 2,
+    "expected_answer_text": "Stay in the library and finish his term paper",
+    "expected_dimension": "inference",
+    "expected_dimension_label": "推断判断",
+    "expected_traps": [
+      "原词陷阱"
+    ],
+    "expected_type": "细节理解",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "plan to do 是行动推断；选项A含原文 library 但行动错误，标原词陷阱",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "exact_word_trap"
+  },
+  {
+    "id": "gold-002",
+    "materialId": "campus-service",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Good morning, I'm looking for a quiet place to study this weekend."
+      },
+      {
+        "index": 1,
+        "text": "Have you tried the new reading room on the third floor?"
+      },
+      {
+        "index": 2,
+        "text": "Not yet. Actually, I've been putting off my term paper all week, so I'm going to stay in the library and finally get it done."
+      },
+      {
+        "index": 3,
+        "text": "That sounds smart. The new reading room is open until midnight, which gives us plenty of time after dinner."
+      },
+      {
+        "index": 4,
+        "text": "Perfect. Why don't we book a room on the app first, and then grab something to eat before we head over?"
+      },
+      {
+        "index": 5,
+        "text": "Sounds like a plan. I'll meet you there at six."
+      }
+    ],
+    "target_sentence_index": 3,
+    "question": {
+      "stem": "Why does the woman recommend the new reading room?",
+      "options": [
+        "It stays open until midnight",
+        "It is next to the dining hall",
+        "It has more comfortable seats",
+        "It offers free coffee after dinner"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "It stays open until midnight",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [],
+    "expected_type": "原因细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "答案原文照搬(open until midnight)，属细节非推断",
+    "traps": [],
+    "expected_selected": 3,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-003",
+    "materialId": "campus-service",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Good morning, I'm looking for a quiet place to study this weekend."
+      },
+      {
+        "index": 1,
+        "text": "Have you tried the new reading room on the third floor?"
+      },
+      {
+        "index": 2,
+        "text": "Not yet. Actually, I've been putting off my term paper all week, so I'm going to stay in the library and finally get it done."
+      },
+      {
+        "index": 3,
+        "text": "That sounds smart. The new reading room is open until midnight, which gives us plenty of time after dinner."
+      },
+      {
+        "index": 4,
+        "text": "Perfect. Why don't we book a room on the app first, and then grab something to eat before we head over?"
+      },
+      {
+        "index": 5,
+        "text": "Sounds like a plan. I'll meet you there at six."
+      }
+    ],
+    "target_sentence_index": 4,
+    "question": {
+      "stem": "What will the speakers probably do next?",
+      "options": [
+        "Reserve a study room online",
+        "Ask the librarian for help",
+        "Take a short break first",
+        "Attend a group discussion"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "Reserve a study room online",
+    "expected_dimension": "inference",
+    "expected_dimension_label": "推断判断",
+    "expected_traps": [],
+    "expected_type": "行动推断",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 2,
+    "expected_primary_code": "synonym_miss"
+  },
+  {
+    "id": "gold-004",
+    "materialId": "career-workshop",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Have you signed up for the career workshop this Friday?"
+      },
+      {
+        "index": 1,
+        "text": "Not yet. I'm worried that my resume is too short for an internship."
+      },
+      {
+        "index": 2,
+        "text": "Actually, the center offers a one-on-one review and helps you rewrite your experience."
+      },
+      {
+        "index": 3,
+        "text": "Why don't we register together after class and bring our resumes?"
+      }
+    ],
+    "target_sentence_index": 1,
+    "question": {
+      "stem": "Why hasn't the man signed up for the workshop?",
+      "options": [
+        "He has a class on Friday",
+        "His resume is too short",
+        "He lost the registration form",
+        "He dislikes the workshop speaker"
+      ]
+    },
+    "expected_answer": 1,
+    "expected_answer_text": "His resume is too short",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [],
+    "expected_type": "原因细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "information_miss"
+  },
+  {
+    "id": "gold-005",
+    "materialId": "career-workshop",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Have you signed up for the career workshop this Friday?"
+      },
+      {
+        "index": 1,
+        "text": "Not yet. I'm worried that my resume is too short for an internship."
+      },
+      {
+        "index": 2,
+        "text": "Actually, the center offers a one-on-one review and helps you rewrite your experience."
+      },
+      {
+        "index": 3,
+        "text": "Why don't we register together after class and bring our resumes?"
+      }
+    ],
+    "target_sentence_index": 2,
+    "question": {
+      "stem": "What does the career center offer?",
+      "options": [
+        "Free interview clothing",
+        "A list of part-time jobs",
+        "One-on-one resume review",
+        "A weekend social event"
+      ]
+    },
+    "expected_answer": 2,
+    "expected_answer_text": "One-on-one resume review",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [],
+    "expected_type": "细节理解",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 1,
+    "expected_primary_code": "synonym_miss"
+  },
+  {
+    "id": "gold-006",
+    "materialId": "career-workshop",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Have you signed up for the career workshop this Friday?"
+      },
+      {
+        "index": 1,
+        "text": "Not yet. I'm worried that my resume is too short for an internship."
+      },
+      {
+        "index": 2,
+        "text": "Actually, the center offers a one-on-one review and helps you rewrite your experience."
+      },
+      {
+        "index": 3,
+        "text": "Why don't we register together after class and bring our resumes?"
+      }
+    ],
+    "target_sentence_index": 3,
+    "question": {
+      "stem": "What does the woman suggest they do after class?",
+      "options": [
+        "Ask a professor for help",
+        "Rewrite the workshop notice",
+        "Register together and bring their resumes",
+        "Look for an internship online"
+      ]
+    },
+    "expected_answer": 2,
+    "expected_answer_text": "Register together and bring their resumes",
+    "expected_dimension": "inference",
+    "expected_dimension_label": "推断判断",
+    "expected_traps": [],
+    "expected_type": "行动推断",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "统一标准：问打算/建议做什么=行动推断（与 gold-001 一致）",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "information_miss"
+  },
+  {
+    "id": "gold-007",
+    "materialId": "volunteer-reading",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "The city library is looking for volunteers to help children with weekend reading."
+      },
+      {
+        "index": 1,
+        "text": "I'd love to join, but I have a part-time job on Saturday mornings."
+      },
+      {
+        "index": 2,
+        "text": "No problem. The program also runs on Sunday afternoons, and training is provided."
+      },
+      {
+        "index": 3,
+        "text": "That works for me. I'll fill out the form online tonight."
+      }
+    ],
+    "target_sentence_index": 0,
+    "question": {
+      "stem": "Why is the city library looking for volunteers?",
+      "options": [
+        "To help children with weekend reading",
+        "To organize a book sale",
+        "To teach English classes",
+        "To clean the study rooms"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "To help children with weekend reading",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [],
+    "expected_type": "目的细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 1,
+    "expected_primary_code": "information_miss"
+  },
+  {
+    "id": "gold-008",
+    "materialId": "volunteer-reading",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "The city library is looking for volunteers to help children with weekend reading."
+      },
+      {
+        "index": 1,
+        "text": "I'd love to join, but I have a part-time job on Saturday mornings."
+      },
+      {
+        "index": 2,
+        "text": "No problem. The program also runs on Sunday afternoons, and training is provided."
+      },
+      {
+        "index": 3,
+        "text": "That works for me. I'll fill out the form online tonight."
+      }
+    ],
+    "target_sentence_index": 2,
+    "question": {
+      "stem": "When can the woman volunteer?",
+      "options": [
+        "On Saturday mornings",
+        "On Friday evenings",
+        "On Sunday afternoons",
+        "On Monday after school"
+      ]
+    },
+    "expected_answer": 2,
+    "expected_answer_text": "On Sunday afternoons",
+    "expected_dimension": "number",
+    "expected_dimension_label": "数字信息",
+    "expected_traps": [],
+    "expected_type": "时间细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "number_confusion"
+  },
+  {
+    "id": "gold-009",
+    "materialId": "volunteer-reading",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "The city library is looking for volunteers to help children with weekend reading."
+      },
+      {
+        "index": 1,
+        "text": "I'd love to join, but I have a part-time job on Saturday mornings."
+      },
+      {
+        "index": 2,
+        "text": "No problem. The program also runs on Sunday afternoons, and training is provided."
+      },
+      {
+        "index": 3,
+        "text": "That works for me. I'll fill out the form online tonight."
+      }
+    ],
+    "target_sentence_index": 3,
+    "question": {
+      "stem": "What will the woman do tonight?",
+      "options": [
+        "Call the library",
+        "Fill out the form online",
+        "Attend the training",
+        "Ask a friend for help"
+      ]
+    },
+    "expected_answer": 1,
+    "expected_answer_text": "Fill out the form online",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "原文细节",
+    "expected_traps": [],
+    "expected_type": "原文细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 2,
+    "expected_primary_code": "information_miss"
+  },
+  {
+    "id": "gold-010",
+    "materialId": "cet4-news-1",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "The city of Riverdale has launched a free weekend bus service to connect its new public library with nearby neighborhoods."
+      },
+      {
+        "index": 1,
+        "text": "Officials say the service will run every thirty minutes from nine in the morning until eight at night, and will continue through the end of the year."
+      }
+    ],
+    "target_sentence_index": 0,
+    "question": {
+      "stem": "What is the main purpose of the new bus service?",
+      "options": [
+        "To connect the new library with nearby neighborhoods",
+        "To take students to the city center",
+        "To replace the city's subway system",
+        "To transport books between schools"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "To connect the new library with nearby neighborhoods",
+    "expected_dimension": "main_idea",
+    "expected_dimension_label": "主旨理解",
+    "expected_traps": [
+      "原词陷阱",
+      "范围扩大"
+    ],
+    "expected_type": "主旨目的",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 1,
+    "expected_primary_code": "main_idea_miss"
+  },
+  {
+    "id": "gold-011",
+    "materialId": "cet4-news-1",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "The city of Riverdale has launched a free weekend bus service to connect its new public library with nearby neighborhoods."
+      },
+      {
+        "index": 1,
+        "text": "Officials say the service will run every thirty minutes from nine in the morning until eight at night, and will continue through the end of the year."
+      }
+    ],
+    "target_sentence_index": 1,
+    "question": {
+      "stem": "How often will the bus run?",
+      "options": [
+        "Every fifteen minutes",
+        "Once every hour",
+        "Every thirty minutes",
+        "Only on Sunday mornings"
+      ]
+    },
+    "expected_answer": 2,
+    "expected_answer_text": "Every thirty minutes",
+    "expected_dimension": "number",
+    "expected_dimension_label": "数字信息",
+    "expected_traps": [
+      "数字偷换"
+    ],
+    "expected_type": "频率细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "number_confusion"
+  },
+  {
+    "id": "gold-012",
+    "materialId": "cet4-news-2",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "A group of university students has developed a solar-powered device that can turn seawater into safe drinking water."
+      },
+      {
+        "index": 1,
+        "text": "The team says the device can produce enough clean water for a family of four each day, and its production cost is lower than earlier models."
+      }
+    ],
+    "target_sentence_index": 0,
+    "question": {
+      "stem": "What can the students' device do?",
+      "options": [
+        "Cool seawater for city buildings",
+        "Turn seawater into safe drinking water",
+        "Collect solar energy for electric cars",
+        "Clean polluted air in factories"
+      ]
+    },
+    "expected_answer": 1,
+    "expected_answer_text": "Turn seawater into safe drinking water",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "原词陷阱"
+    ],
+    "expected_type": "功能细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "exact_word_trap"
+  },
+  {
+    "id": "gold-013",
+    "materialId": "cet4-news-2",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "A group of university students has developed a solar-powered device that can turn seawater into safe drinking water."
+      },
+      {
+        "index": 1,
+        "text": "The team says the device can produce enough clean water for a family of four each day, and its production cost is lower than earlier models."
+      }
+    ],
+    "target_sentence_index": 1,
+    "question": {
+      "stem": "What did the team say about the device?",
+      "options": [
+        "It is cheaper than earlier models",
+        "It can supply a whole village every hour",
+        "It works without sunlight",
+        "It is already sold around the world"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "It is cheaper than earlier models",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "范围扩大",
+      "无中生有"
+    ],
+    "expected_type": "比较细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 1,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-014",
+    "materialId": "cet4-news-3",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Researchers at Greenleaf Zoo have begun using recorded bird calls to help young parrots learn social behavior."
+      },
+      {
+        "index": 1,
+        "text": "The birds exposed to the recordings were more likely to share food and interact with other birds, according to a six-month study."
+      },
+      {
+        "index": 2,
+        "text": "The researchers plan to extend the project to other social animals next year."
+      }
+    ],
+    "target_sentence_index": 0,
+    "question": {
+      "stem": "What are the zoo researchers using recorded bird calls to do?",
+      "options": [
+        "Attract wild birds to the zoo",
+        "Teach young parrots social behavior",
+        "Reduce noise in the bird house",
+        "Train visitors to feed parrots"
+      ]
+    },
+    "expected_answer": 1,
+    "expected_answer_text": "Teach young parrots social behavior",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "原词陷阱",
+      "因果倒置"
+    ],
+    "expected_type": "目的细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "exact_word_trap"
+  },
+  {
+    "id": "gold-015",
+    "materialId": "cet4-news-3",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Researchers at Greenleaf Zoo have begun using recorded bird calls to help young parrots learn social behavior."
+      },
+      {
+        "index": 1,
+        "text": "The birds exposed to the recordings were more likely to share food and interact with other birds, according to a six-month study."
+      },
+      {
+        "index": 2,
+        "text": "The researchers plan to extend the project to other social animals next year."
+      }
+    ],
+    "target_sentence_index": 1,
+    "question": {
+      "stem": "What did the six-month study find?",
+      "options": [
+        "The birds ate much more food",
+        "Recorded birds shared food and interacted more",
+        "The birds slept less each night",
+        "The birds avoided contact with others"
+      ]
+    },
+    "expected_answer": 1,
+    "expected_answer_text": "Recorded birds shared food and interacted more",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "因果倒置",
+      "无中生有"
+    ],
+    "expected_type": "研究结论",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-016",
+    "materialId": "cet4-news-3",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Researchers at Greenleaf Zoo have begun using recorded bird calls to help young parrots learn social behavior."
+      },
+      {
+        "index": 1,
+        "text": "The birds exposed to the recordings were more likely to share food and interact with other birds, according to a six-month study."
+      },
+      {
+        "index": 2,
+        "text": "The researchers plan to extend the project to other social animals next year."
+      }
+    ],
+    "target_sentence_index": 2,
+    "question": {
+      "stem": "What will the researchers do next year?",
+      "options": [
+        "Move the parrots into the wild",
+        "Extend the project to other social animals",
+        "Stop using recorded calls",
+        "Study only adult parrots"
+      ]
+    },
+    "expected_answer": 1,
+    "expected_answer_text": "Extend the project to other social animals",
+    "expected_dimension": "inference",
+    "expected_dimension_label": "推断判断",
+    "expected_traps": [
+      "数字偷换",
+      "范围扩大"
+    ],
+    "expected_type": "未来行动",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "统一标准：问打算/建议做什么=行动推断（与 gold-001 一致）",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-017",
+    "materialId": "cet4-conv-2",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Have you finished the report on campus food waste for Professor Lee?"
+      },
+      {
+        "index": 1,
+        "text": "Almost. I'm having trouble finding up-to-date figures for this year."
+      },
+      {
+        "index": 2,
+        "text": "The dining hall manager gave me last month's numbers yesterday. They show that food waste dropped by fifteen percent after the new small-plate system started."
+      },
+      {
+        "index": 3,
+        "text": "That's exactly what I need. Could you send me a copy before noon?"
+      },
+      {
+        "index": 4,
+        "text": "Sure. I'll email it to you after my nine o'clock class. Should we also interview students about the new portions?"
+      },
+      {
+        "index": 5,
+        "text": "Yes, let's prepare five questions this evening and collect answers near the dining hall tomorrow."
+      }
+    ],
+    "target_sentence_index": 1,
+    "question": {
+      "stem": "What problem is the woman having with her report?",
+      "options": [
+        "She lost her research notes",
+        "She cannot find up-to-date figures",
+        "She missed Professor Lee's class",
+        "She forgot the interview questions"
+      ]
+    },
+    "expected_answer": 1,
+    "expected_answer_text": "She cannot find up-to-date figures",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "原词陷阱",
+      "范围扩大"
+    ],
+    "expected_type": "问题细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-018",
+    "materialId": "cet4-conv-2",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Have you finished the report on campus food waste for Professor Lee?"
+      },
+      {
+        "index": 1,
+        "text": "Almost. I'm having trouble finding up-to-date figures for this year."
+      },
+      {
+        "index": 2,
+        "text": "The dining hall manager gave me last month's numbers yesterday. They show that food waste dropped by fifteen percent after the new small-plate system started."
+      },
+      {
+        "index": 3,
+        "text": "That's exactly what I need. Could you send me a copy before noon?"
+      },
+      {
+        "index": 4,
+        "text": "Sure. I'll email it to you after my nine o'clock class. Should we also interview students about the new portions?"
+      },
+      {
+        "index": 5,
+        "text": "Yes, let's prepare five questions this evening and collect answers near the dining hall tomorrow."
+      }
+    ],
+    "target_sentence_index": 2,
+    "question": {
+      "stem": "What caused food waste to drop?",
+      "options": [
+        "Longer dining hall hours",
+        "More students cooking themselves",
+        "The new small-plate system",
+        "A change in how waste was reported"
+      ]
+    },
+    "expected_answer": 2,
+    "expected_answer_text": "The new small-plate system",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "因果倒置",
+      "原词陷阱"
+    ],
+    "expected_type": "原因细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "exact_word_trap"
+  },
+  {
+    "id": "gold-019",
+    "materialId": "cet4-conv-2",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Have you finished the report on campus food waste for Professor Lee?"
+      },
+      {
+        "index": 1,
+        "text": "Almost. I'm having trouble finding up-to-date figures for this year."
+      },
+      {
+        "index": 2,
+        "text": "The dining hall manager gave me last month's numbers yesterday. They show that food waste dropped by fifteen percent after the new small-plate system started."
+      },
+      {
+        "index": 3,
+        "text": "That's exactly what I need. Could you send me a copy before noon?"
+      },
+      {
+        "index": 4,
+        "text": "Sure. I'll email it to you after my nine o'clock class. Should we also interview students about the new portions?"
+      },
+      {
+        "index": 5,
+        "text": "Yes, let's prepare five questions this evening and collect answers near the dining hall tomorrow."
+      }
+    ],
+    "target_sentence_index": 4,
+    "question": {
+      "stem": "When will the man send the woman a copy?",
+      "options": [
+        "Before noon",
+        "During lunch",
+        "After his nine o'clock class",
+        "Tomorrow evening"
+      ]
+    },
+    "expected_answer": 2,
+    "expected_answer_text": "After his nine o'clock class",
+    "expected_dimension": "number",
+    "expected_dimension_label": "数字信息",
+    "expected_traps": [
+      "数字偷换",
+      "无中生有"
+    ],
+    "expected_type": "时间细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "number_confusion"
+  },
+  {
+    "id": "gold-020",
+    "materialId": "cet4-conv-2",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Have you finished the report on campus food waste for Professor Lee?"
+      },
+      {
+        "index": 1,
+        "text": "Almost. I'm having trouble finding up-to-date figures for this year."
+      },
+      {
+        "index": 2,
+        "text": "The dining hall manager gave me last month's numbers yesterday. They show that food waste dropped by fifteen percent after the new small-plate system started."
+      },
+      {
+        "index": 3,
+        "text": "That's exactly what I need. Could you send me a copy before noon?"
+      },
+      {
+        "index": 4,
+        "text": "Sure. I'll email it to you after my nine o'clock class. Should we also interview students about the new portions?"
+      },
+      {
+        "index": 5,
+        "text": "Yes, let's prepare five questions this evening and collect answers near the dining hall tomorrow."
+      }
+    ],
+    "target_sentence_index": 5,
+    "question": {
+      "stem": "What do the speakers plan to do tomorrow?",
+      "options": [
+        "Meet Professor Lee",
+        "Interview the dining hall manager",
+        "Prepare five questions",
+        "Collect student answers near the dining hall"
+      ]
+    },
+    "expected_answer": 3,
+    "expected_answer_text": "Collect student answers near the dining hall",
+    "expected_dimension": "inference",
+    "expected_dimension_label": "推断判断",
+    "expected_traps": [
+      "数字偷换",
+      "行动错位"
+    ],
+    "expected_type": "行动计划",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "统一标准：问打算/建议做什么=行动推断（与 gold-001 一致）",
+    "traps": [],
+    "expected_selected": 2,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-021",
+    "materialId": "cet4-passage-1",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Many students stay up late before an exam, believing that extra study hours will improve their scores."
+      },
+      {
+        "index": 1,
+        "text": "However, a recent study suggests that sleep is just as important as review."
+      },
+      {
+        "index": 2,
+        "text": "Participants who slept for seven hours after learning new material remembered twenty percent more the next day than those who stayed awake."
+      },
+      {
+        "index": 3,
+        "text": "Researchers explain that sleep helps the brain organize and store new information."
+      }
+    ],
+    "target_sentence_index": 0,
+    "question": {
+      "stem": "What do many students believe before an exam?",
+      "options": [
+        "Extra study hours will improve their scores",
+        "Sleep is more useful than review",
+        "Review should be stopped",
+        "Exams are impossible to prepare for"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "Extra study hours will improve their scores",
+    "expected_dimension": "inference",
+    "expected_dimension_label": "推断判断",
+    "expected_traps": [
+      "原词陷阱",
+      "行动错位"
+    ],
+    "expected_type": "观点细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "统一标准：问打算/建议做什么=行动推断（与 gold-001 一致）",
+    "traps": [],
+    "expected_selected": 2,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-022",
+    "materialId": "cet4-passage-1",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Many students stay up late before an exam, believing that extra study hours will improve their scores."
+      },
+      {
+        "index": 1,
+        "text": "However, a recent study suggests that sleep is just as important as review."
+      },
+      {
+        "index": 2,
+        "text": "Participants who slept for seven hours after learning new material remembered twenty percent more the next day than those who stayed awake."
+      },
+      {
+        "index": 3,
+        "text": "Researchers explain that sleep helps the brain organize and store new information."
+      }
+    ],
+    "target_sentence_index": 1,
+    "question": {
+      "stem": "What does the recent study suggest?",
+      "options": [
+        "Review is unnecessary",
+        "Sleep is just as important as review",
+        "Studying all night works better",
+        "Sleep only matters after an exam"
+      ]
+    },
+    "expected_answer": 1,
+    "expected_answer_text": "Sleep is just as important as review",
+    "expected_dimension": "inference",
+    "expected_dimension_label": "推断判断",
+    "expected_traps": [
+      "因果倒置"
+    ],
+    "expected_type": "研究结论",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "统一标准：问打算/建议做什么=行动推断（与 gold-001 一致）",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-023",
+    "materialId": "cet4-passage-1",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Many students stay up late before an exam, believing that extra study hours will improve their scores."
+      },
+      {
+        "index": 1,
+        "text": "However, a recent study suggests that sleep is just as important as review."
+      },
+      {
+        "index": 2,
+        "text": "Participants who slept for seven hours after learning new material remembered twenty percent more the next day than those who stayed awake."
+      },
+      {
+        "index": 3,
+        "text": "Researchers explain that sleep helps the brain organize and store new information."
+      }
+    ],
+    "target_sentence_index": 3,
+    "question": {
+      "stem": "How does sleep help the brain according to researchers?",
+      "options": [
+        "It removes exam stress completely",
+        "It organizes and stores new information",
+        "It replaces the need for review",
+        "It makes students study faster"
+      ]
+    },
+    "expected_answer": 1,
+    "expected_answer_text": "It organizes and stores new information",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "范围扩大",
+      "无中生有"
+    ],
+    "expected_type": "机制细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-024",
+    "materialId": "cet4-passage-2",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "City trees do much more than make streets look attractive."
+      },
+      {
+        "index": 1,
+        "text": "A new report shows that trees can lower summer temperatures by several degrees and reduce the amount of rainwater that flows into city drains."
+      },
+      {
+        "index": 2,
+        "text": "The report also notes that neighborhoods with more trees report fewer heat-related health problems."
+      },
+      {
+        "index": 3,
+        "text": "For these reasons, several cities are now offering free trees to residents who agree to water them for the first two years."
+      }
+    ],
+    "target_sentence_index": 1,
+    "question": {
+      "stem": "What does the new report show city trees can do?",
+      "options": [
+        "Lower temperatures and reduce rainwater in city drains",
+        "Increase traffic in summer",
+        "Attract only a small number of birds",
+        "Replace all air-conditioning systems"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "Lower temperatures and reduce rainwater in city drains",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "无中生有",
+      "范围扩大"
+    ],
+    "expected_type": "报告发现",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 1,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-025",
+    "materialId": "cet4-passage-2",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "City trees do much more than make streets look attractive."
+      },
+      {
+        "index": 1,
+        "text": "A new report shows that trees can lower summer temperatures by several degrees and reduce the amount of rainwater that flows into city drains."
+      },
+      {
+        "index": 2,
+        "text": "The report also notes that neighborhoods with more trees report fewer heat-related health problems."
+      },
+      {
+        "index": 3,
+        "text": "For these reasons, several cities are now offering free trees to residents who agree to water them for the first two years."
+      }
+    ],
+    "target_sentence_index": 2,
+    "question": {
+      "stem": "What is reported about neighborhoods with more trees?",
+      "options": [
+        "They have more car accidents",
+        "They receive less rainfall",
+        "They report fewer heat-related health problems",
+        "They have more expensive homes"
+      ]
+    },
+    "expected_answer": 2,
+    "expected_answer_text": "They report fewer heat-related health problems",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "因果倒置",
+      "原词陷阱"
+    ],
+    "expected_type": "对比细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-026",
+    "materialId": "cet4-passage-2",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "City trees do much more than make streets look attractive."
+      },
+      {
+        "index": 1,
+        "text": "A new report shows that trees can lower summer temperatures by several degrees and reduce the amount of rainwater that flows into city drains."
+      },
+      {
+        "index": 2,
+        "text": "The report also notes that neighborhoods with more trees report fewer heat-related health problems."
+      },
+      {
+        "index": 3,
+        "text": "For these reasons, several cities are now offering free trees to residents who agree to water them for the first two years."
+      }
+    ],
+    "target_sentence_index": 3,
+    "question": {
+      "stem": "What must residents do to receive free trees?",
+      "options": [
+        "Water them for the first two years",
+        "Pay a small delivery fee",
+        "Plant them only on city streets",
+        "Attend a training class"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "Water them for the first two years",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "数字偷换"
+    ],
+    "expected_type": "条件细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 2,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-027",
+    "materialId": "cet4-passage-3",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Many people try to form a new habit by making a big promise to change their lives overnight."
+      },
+      {
+        "index": 1,
+        "text": "Psychologists say this approach often fails because the goal feels too distant and difficult."
+      },
+      {
+        "index": 2,
+        "text": "Instead, they recommend starting with a very small action that takes less than two minutes."
+      },
+      {
+        "index": 3,
+        "text": "Repeating this action at the same time each day helps the brain connect the behavior with a familiar routine."
+      },
+      {
+        "index": 4,
+        "text": "Once the action becomes automatic, people can gradually increase its size without losing motivation."
+      }
+    ],
+    "target_sentence_index": 0,
+    "question": {
+      "stem": "How do many people try to form a new habit?",
+      "options": [
+        "Repeat a small action daily",
+        "Ask psychologists for advice",
+        "Make a big promise to change overnight",
+        "Avoid familiar routines"
+      ]
+    },
+    "expected_answer": 2,
+    "expected_answer_text": "Make a big promise to change overnight",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "原词陷阱",
+      "行动错位"
+    ],
+    "expected_type": "方式细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-028",
+    "materialId": "cet4-passage-3",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Many people try to form a new habit by making a big promise to change their lives overnight."
+      },
+      {
+        "index": 1,
+        "text": "Psychologists say this approach often fails because the goal feels too distant and difficult."
+      },
+      {
+        "index": 2,
+        "text": "Instead, they recommend starting with a very small action that takes less than two minutes."
+      },
+      {
+        "index": 3,
+        "text": "Repeating this action at the same time each day helps the brain connect the behavior with a familiar routine."
+      },
+      {
+        "index": 4,
+        "text": "Once the action becomes automatic, people can gradually increase its size without losing motivation."
+      }
+    ],
+    "target_sentence_index": 1,
+    "question": {
+      "stem": "Why does this approach often fail?",
+      "options": [
+        "The goal feels too distant and difficult",
+        "People forget their daily routine",
+        "Motivation never changes",
+        "Psychologists disagree with big goals"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "The goal feels too distant and difficult",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "因果倒置",
+      "无中生有"
+    ],
+    "expected_type": "原因细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 3,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-029",
+    "materialId": "cet4-passage-3",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Many people try to form a new habit by making a big promise to change their lives overnight."
+      },
+      {
+        "index": 1,
+        "text": "Psychologists say this approach often fails because the goal feels too distant and difficult."
+      },
+      {
+        "index": 2,
+        "text": "Instead, they recommend starting with a very small action that takes less than two minutes."
+      },
+      {
+        "index": 3,
+        "text": "Repeating this action at the same time each day helps the brain connect the behavior with a familiar routine."
+      },
+      {
+        "index": 4,
+        "text": "Once the action becomes automatic, people can gradually increase its size without losing motivation."
+      }
+    ],
+    "target_sentence_index": 2,
+    "question": {
+      "stem": "What do psychologists recommend as a start?",
+      "options": [
+        "Making a big promise",
+        "Giving yourself a daily reward",
+        "Taking a one-week break",
+        "A small action that takes less than two minutes"
+      ]
+    },
+    "expected_answer": 3,
+    "expected_answer_text": "A small action that takes less than two minutes",
+    "expected_dimension": "inference",
+    "expected_dimension_label": "推断判断",
+    "expected_traps": [
+      "行动错位",
+      "范围扩大"
+    ],
+    "expected_type": "建议细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "统一标准：问打算/建议做什么=行动推断（与 gold-001 一致）",
+    "traps": [],
+    "expected_selected": 0,
+    "expected_primary_code": "option_trap"
+  },
+  {
+    "id": "gold-030",
+    "materialId": "cet4-passage-3",
+    "source_type": "mock",
+    "sentences": [
+      {
+        "index": 0,
+        "text": "Many people try to form a new habit by making a big promise to change their lives overnight."
+      },
+      {
+        "index": 1,
+        "text": "Psychologists say this approach often fails because the goal feels too distant and difficult."
+      },
+      {
+        "index": 2,
+        "text": "Instead, they recommend starting with a very small action that takes less than two minutes."
+      },
+      {
+        "index": 3,
+        "text": "Repeating this action at the same time each day helps the brain connect the behavior with a familiar routine."
+      },
+      {
+        "index": 4,
+        "text": "Once the action becomes automatic, people can gradually increase its size without losing motivation."
+      }
+    ],
+    "target_sentence_index": 3,
+    "question": {
+      "stem": "What helps the brain connect behavior with a familiar routine?",
+      "options": [
+        "Repeating the action at the same time each day",
+        "Taking a longer action every morning",
+        "Changing the environment every day",
+        "Waiting until motivation returns"
+      ]
+    },
+    "expected_answer": 0,
+    "expected_answer_text": "Repeating the action at the same time each day",
+    "expected_dimension": "detail",
+    "expected_dimension_label": "细节捕捉",
+    "expected_traps": [
+      "因果倒置",
+      "原词陷阱"
+    ],
+    "expected_type": "机制细节",
+    "annotation_status": "approved",
+    "annotation_fields": [
+      "expected_answer",
+      "expected_dimension",
+      "expected_traps",
+      "expected_selected",
+      "expected_primary_code"
+    ],
+    "annotator_notes": "",
+    "traps": [],
+    "expected_selected": 1,
+    "expected_primary_code": "exact_word_trap"
+  }
+]

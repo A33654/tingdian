@@ -1,0 +1,85 @@
+{
+  "id": "cet6-2022-12-set1",
+  "title": "2022 年 12 月大学英语六级听力真题（第一套）",
+  "short_title": "2022.12 六级听力真题 · 第一套",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "source_type": "real",
+  "content_origin": "real_exam",
+  "year": 2022,
+  "month": 12,
+  "set": 1,
+  "description": "真题原声与题目结构：长对话 2 段 8 题、听力篇章 2 篇 7 题、讲话/讲座 3 篇 10 题，共 25 题。",
+  "time_limit_minutes": 30,
+  "full_score": 248.5,
+  "audio_duration": 1545.938,
+  "tags": [
+    "六级",
+    "真题收录",
+    "25题",
+    "长对话",
+    "听力篇章",
+    "讲座"
+  ],
+  "sections": [
+    {
+      "key": "A",
+      "label": "Section A 长对话",
+      "short_label": "长对话",
+      "weight_percent": 8,
+      "groups": [
+        {
+          "material_id": "cet6-2022-12-set1-conv-1",
+          "question_start": 1,
+          "question_end": 4
+        },
+        {
+          "material_id": "cet6-2022-12-set1-conv-2",
+          "question_start": 5,
+          "question_end": 8
+        }
+      ]
+    },
+    {
+      "key": "B",
+      "label": "Section B 听力篇章",
+      "short_label": "听力篇章",
+      "weight_percent": 7,
+      "groups": [
+        {
+          "material_id": "cet6-2022-12-set1-passage-1",
+          "question_start": 9,
+          "question_end": 11
+        },
+        {
+          "material_id": "cet6-2022-12-set1-passage-2",
+          "question_start": 12,
+          "question_end": 15
+        }
+      ]
+    },
+    {
+      "key": "C",
+      "label": "Section C 讲话/讲座",
+      "short_label": "讲话/讲座",
+      "weight_percent": 20,
+      "groups": [
+        {
+          "material_id": "cet6-2022-12-set1-recording-1",
+          "question_start": 16,
+          "question_end": 18
+        },
+        {
+          "material_id": "cet6-2022-12-set1-recording-2",
+          "question_start": 19,
+          "question_end": 21
+        },
+        {
+          "material_id": "cet6-2022-12-set1-recording-3",
+          "question_start": 22,
+          "question_end": 25
+        }
+      ]
+    }
+  ]
+}

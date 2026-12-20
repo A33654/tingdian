@@ -1,0 +1,2374 @@
+{
+  "id": "campus-sustainability",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "title": "Campus Garden Project · 校园对话",
+  "subtitle": "学生办公室招募屋顶菜园志愿者",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "category": "长对话",
+  "group_type": "长对话",
+  "topic": "校园环保与劳动教育",
+  "scene": "校园志愿者咨询",
+  "accent": "美音 · 双人合成演示",
+  "difficulty": "基础",
+  "duration": 37.775,
+  "audio_url": "/assets/library/originals/campus-sustainability.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "Excuse me, is this the student office for the campus garden project?",
+      "start": 0.0,
+      "end": 4.26,
+      "ipa": "/ɪksk·ˈjus ˈmi ˈɪz ˈðɪs ðə ˈstud·ənt ˈɔf·ɪs ˈfɔr ðə ˈkæm·pəs ˈɡɑr·dən ˈprɑdʒ·ɛkt/",
+      "syllables": [
+        "ɪksk·ˈjus",
+        "ˈmi",
+        "ˈɪz",
+        "ˈðɪs",
+        "ðə",
+        "ˈstud·ənt",
+        "ˈɔf·ɪs",
+        "ˈfɔr",
+        "ðə",
+        "ˈkæm·pəs",
+        "ˈɡɑr·dən",
+        "ˈprɑdʒ·ɛkt"
+      ],
+      "stress": [
+        "ɪksk·ˈjus",
+        "ˈmi",
+        "ˈɪz",
+        "ˈðɪs",
+        "ˈstud·ənt",
+        "ˈɔf·ɪs",
+        "ˈfɔr",
+        "ˈkæm·pəs",
+        "ˈɡɑr·dən",
+        "ˈprɑdʒ·ɛkt"
+      ],
+      "soundPoints": [
+        "this + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "student + office：student 的词尾辅音接到 office 的开头元音上，两个词之间不留停顿。 student / office → 词尾辅音滑动到下一词",
+        "for + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/ɪksk·jus mi ɪz ðɪs ðə stud·ənt ɔf·ɪs fɔr ðə kæm·pəs ɡɑr·dən prɑdʒ·ɛkt/",
+        "actual": "/ɪksk·jus mi ɪz ðɪs‿ðə stud·ənt‿ɔf·ɪs fɔr‿ðə kæm·pəs ɡɑr·dən prɑdʒ·ɛkt/"
+      },
+      "annotations": [
+        {
+          "title": "this + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "campus-sustainability-a0",
+          "uid": "campus-sustainability:0:0",
+          "after": "this",
+          "afterIndex": 3
+        },
+        {
+          "title": "student + office",
+          "type": "辅音+元音连读",
+          "desc": "student 的词尾辅音接到 office 的开头元音上，两个词之间不留停顿。",
+          "sound": "student / office → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a1",
+          "uid": "campus-sustainability:0:1",
+          "after": "student",
+          "afterIndex": 5
+        },
+        {
+          "title": "for + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "campus-sustainability-a2",
+          "uid": "campus-sustainability:0:2",
+          "after": "for",
+          "afterIndex": 7
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Excuse",
+          "normalized": "excuse",
+          "start": 0.0,
+          "end": 0.56,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "me",
+          "normalized": "me",
+          "start": 0.56,
+          "end": 0.82,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 1.12,
+          "end": 1.48,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "this",
+          "normalized": "this",
+          "start": 1.48,
+          "end": 1.64,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 1.64,
+          "end": 1.86,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "student",
+          "normalized": "student",
+          "start": 1.86,
+          "end": 2.22,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "office",
+          "normalized": "office",
+          "start": 2.22,
+          "end": 2.58,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 2.58,
+          "end": 2.88,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 2.88,
+          "end": 2.98,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "campus",
+          "normalized": "campus",
+          "start": 2.98,
+          "end": 3.3,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "garden",
+          "normalized": "garden",
+          "start": 3.3,
+          "end": 3.68,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "project",
+          "normalized": "project",
+          "start": 3.68,
+          "end": 4.26,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "Yes. We are looking for volunteers to help students grow vegetables on the roof of the science building.",
+      "start": 5.34,
+      "end": 12.16,
+      "ipa": "/ˈjɛs ˈwi ˈɑr ˈlʊk·ɪŋ ˈfɔr ˌvɑl·ən·ˈtɪrz ˈtu ˈhɛlp ˈstud·ənts ˈɡroʊ ˈvɛdʒ·təb·əlz ˈɑn ðə ˈruf ˈʌv ðə ˈsaɪ·əns ˈbɪl·dɪŋ/",
+      "syllables": [
+        "ˈjɛs",
+        "ˈwi",
+        "ˈɑr",
+        "ˈlʊk·ɪŋ",
+        "ˈfɔr",
+        "ˌvɑl·ən·ˈtɪrz",
+        "ˈtu",
+        "ˈhɛlp",
+        "ˈstud·ənts",
+        "ˈɡroʊ",
+        "ˈvɛdʒ·təb·əlz",
+        "ˈɑn",
+        "ðə",
+        "ˈruf",
+        "ˈʌv",
+        "ðə",
+        "ˈsaɪ·əns",
+        "ˈbɪl·dɪŋ"
+      ],
+      "stress": [
+        "ˈjɛs",
+        "ˈwi",
+        "ˈɑr",
+        "ˈlʊk·ɪŋ",
+        "ˈfɔr",
+        "ˌvɑl·ən·ˈtɪrz",
+        "ˈtu",
+        "ˈhɛlp",
+        "ˈstud·ənts",
+        "ˈɡroʊ",
+        "ˈvɛdʒ·təb·əlz",
+        "ˈɑn",
+        "ˈruf",
+        "ˈʌv",
+        "ˈsaɪ·əns",
+        "ˈbɪl·dɪŋ"
+      ],
+      "soundPoints": [
+        "looking + for：for 是常见功能词，在自然语流里通常轻读，元音中心化。 for 弱化为 /ə/ 或 /ɪ/",
+        "volunteers + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "vegetables + on：vegetables 的词尾辅音接到 on 的开头元音上，两个词之间不留停顿。 vegetables / on → 词尾辅音滑动到下一词",
+        "roof + of：roof 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。 roof / of → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/jɛs wi ɑr lʊk·ɪŋ fɔr vɑl·ən·tɪrz tu hɛlp stud·ənts ɡroʊ vɛdʒ·təb·əlz ɑn ðə ruf ʌv ðə saɪ·əns bɪl·dɪŋ/",
+        "actual": "/jɛs wi ɑr lʊk·ɪŋ‿fɔr vɑl·ən·tɪrz‿tu hɛlp stud·ənts ɡroʊ vɛdʒ·təb·əlz‿ɑn ðə ruf‿ʌv ðə saɪ·əns bɪl·dɪŋ/"
+      },
+      "annotations": [
+        {
+          "title": "looking + for",
+          "type": "功能词弱读",
+          "desc": "for 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "for 弱化为 /ə/ 或 /ɪ/",
+          "id": "campus-sustainability-a0",
+          "uid": "campus-sustainability:1:0",
+          "after": "looking",
+          "afterIndex": 3
+        },
+        {
+          "title": "volunteers + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "campus-sustainability-a1",
+          "uid": "campus-sustainability:1:1",
+          "after": "volunteers",
+          "afterIndex": 5
+        },
+        {
+          "title": "vegetables + on",
+          "type": "辅音+元音连读",
+          "desc": "vegetables 的词尾辅音接到 on 的开头元音上，两个词之间不留停顿。",
+          "sound": "vegetables / on → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a2",
+          "uid": "campus-sustainability:1:2",
+          "after": "vegetables",
+          "afterIndex": 10
+        },
+        {
+          "title": "roof + of",
+          "type": "辅音+元音连读",
+          "desc": "roof 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。",
+          "sound": "roof / of → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a3",
+          "uid": "campus-sustainability:1:3",
+          "after": "roof",
+          "afterIndex": 13
+        }
+      ],
+      "vocab": [
+        {
+          "word": "volunteer",
+          "ipa": "/ˌvɑlənˈtɪr/",
+          "meaning": "n. 志愿者"
+        }
+      ],
+      "words": [
+        {
+          "word": "Yes",
+          "normalized": "yes",
+          "start": 5.34,
+          "end": 6.06,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "We",
+          "normalized": "we",
+          "start": 6.74,
+          "end": 7.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "are",
+          "normalized": "are",
+          "start": 7.34,
+          "end": 7.48,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "looking",
+          "normalized": "looking",
+          "start": 7.48,
+          "end": 7.76,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 7.76,
+          "end": 8.04,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "volunteers",
+          "normalized": "volunteers",
+          "start": 8.04,
+          "end": 8.44,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 8.44,
+          "end": 8.96,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "help",
+          "normalized": "help",
+          "start": 8.96,
+          "end": 9.18,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "students",
+          "normalized": "students",
+          "start": 9.18,
+          "end": 9.54,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "grow",
+          "normalized": "grow",
+          "start": 9.54,
+          "end": 9.9,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "vegetables",
+          "normalized": "vegetables",
+          "start": 9.9,
+          "end": 10.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "on",
+          "normalized": "on",
+          "start": 10.34,
+          "end": 10.82,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 10.82,
+          "end": 10.96,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "roof",
+          "normalized": "roof",
+          "start": 10.96,
+          "end": 11.14,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "of",
+          "normalized": "of",
+          "start": 11.14,
+          "end": 11.32,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 11.32,
+          "end": 11.44,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "science",
+          "normalized": "science",
+          "start": 11.44,
+          "end": 11.74,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "building",
+          "normalized": "building",
+          "start": 11.74,
+          "end": 12.16,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "That sounds useful. I have never planted anything, so I'm worried about making mistakes.",
+      "start": 13.2,
+      "end": 19.88,
+      "ipa": "/ˈðæt ˈsaʊndz ˈjus·fəl ˈaɪ ˈhæv ˈnɛv·ɚ ˈplæn·tɪd ˈɛn·iθ·ˌɪŋ ˈsoʊ aɪm ˈwɝ·id əb·ˈaʊt ˈmeɪk·ɪŋ mɪs·ˈteɪks/",
+      "syllables": [
+        "ˈðæt",
+        "ˈsaʊndz",
+        "ˈjus·fəl",
+        "ˈaɪ",
+        "ˈhæv",
+        "ˈnɛv·ɚ",
+        "ˈplæn·tɪd",
+        "ˈɛn·iθ·ˌɪŋ",
+        "ˈsoʊ",
+        "aɪm",
+        "ˈwɝ·id",
+        "əb·ˈaʊt",
+        "ˈmeɪk·ɪŋ",
+        "mɪs·ˈteɪks"
+      ],
+      "stress": [
+        "ˈðæt",
+        "ˈsaʊndz",
+        "ˈjus·fəl",
+        "ˈaɪ",
+        "ˈhæv",
+        "ˈnɛv·ɚ",
+        "ˈplæn·tɪd",
+        "ˈɛn·iθ·ˌɪŋ",
+        "ˈsoʊ",
+        "ˈwɝ·id",
+        "əb·ˈaʊt",
+        "ˈmeɪk·ɪŋ",
+        "mɪs·ˈteɪks"
+      ],
+      "soundPoints": [
+        "sounds + useful：sounds 的词尾辅音接到 useful 的开头元音上，两个词之间不留停顿。 sounds / useful → 词尾辅音滑动到下一词",
+        "planted + anything：planted 的词尾辅音接到 anything 的开头元音上，两个词之间不留停顿。 planted / anything → 词尾辅音滑动到下一词",
+        "worried + about：worried 的词尾辅音接到 about 的开头元音上，两个词之间不留停顿。 worried / about → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ðæt saʊndz jus·fəl aɪ hæv nɛv·ɚ plæn·tɪd ɛn·iθ·ɪŋ soʊ aɪm wɝ·id əb·aʊt meɪk·ɪŋ mɪs·teɪks/",
+        "actual": "/ðæt saʊndz‿jus·fəl aɪ hæv nɛv·ɚ plæn·tɪd‿ɛn·iθ·ɪŋ soʊ aɪm wɝ·id‿əb·aʊt meɪk·ɪŋ mɪs·teɪks/"
+      },
+      "annotations": [
+        {
+          "title": "sounds + useful",
+          "type": "辅音+元音连读",
+          "desc": "sounds 的词尾辅音接到 useful 的开头元音上，两个词之间不留停顿。",
+          "sound": "sounds / useful → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a0",
+          "uid": "campus-sustainability:2:0",
+          "after": "sounds",
+          "afterIndex": 1
+        },
+        {
+          "title": "planted + anything",
+          "type": "辅音+元音连读",
+          "desc": "planted 的词尾辅音接到 anything 的开头元音上，两个词之间不留停顿。",
+          "sound": "planted / anything → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a1",
+          "uid": "campus-sustainability:2:1",
+          "after": "planted",
+          "afterIndex": 6
+        },
+        {
+          "title": "worried + about",
+          "type": "辅音+元音连读",
+          "desc": "worried 的词尾辅音接到 about 的开头元音上，两个词之间不留停顿。",
+          "sound": "worried / about → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a2",
+          "uid": "campus-sustainability:2:2",
+          "after": "worried",
+          "afterIndex": 10
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "That",
+          "normalized": "that",
+          "start": 13.2,
+          "end": 13.92,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "sounds",
+          "normalized": "sounds",
+          "start": 13.92,
+          "end": 14.16,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "useful",
+          "normalized": "useful",
+          "start": 14.16,
+          "end": 14.62,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I",
+          "normalized": "i",
+          "start": 15.44,
+          "end": 16.02,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "have",
+          "normalized": "have",
+          "start": 16.02,
+          "end": 16.2,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "never",
+          "normalized": "never",
+          "start": 16.2,
+          "end": 16.52,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "planted",
+          "normalized": "planted",
+          "start": 16.52,
+          "end": 16.84,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "anything",
+          "normalized": "anything",
+          "start": 16.84,
+          "end": 17.3,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "so",
+          "normalized": "so",
+          "start": 17.98,
+          "end": 18.28,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I'm",
+          "normalized": "i'm",
+          "start": 18.28,
+          "end": 18.52,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "worried",
+          "normalized": "worried",
+          "start": 18.52,
+          "end": 18.74,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "about",
+          "normalized": "about",
+          "start": 18.74,
+          "end": 19.04,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "making",
+          "normalized": "making",
+          "start": 19.04,
+          "end": 19.48,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "mistakes",
+          "normalized": "mistakes",
+          "start": 19.48,
+          "end": 19.88,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "Don't worry. A short training session is offered every Friday afternoon, and experienced students work with newcomers.",
+      "start": 21.22,
+      "end": 29.5,
+      "ipa": "/doʊnt ˈwɝ·i ə ˈʃɔrt ˈtreɪn·ɪŋ ˈsɛʃ·ən ˈɪz ˈɔf·ɚd ˈɛv·ɚ·i ˈfraɪd·i ˌæf·tɚn·ˈun ənd ɪks·ˈpɪr·i·ənst ˈstud·ənts ˈwɝk ˈwɪð ˈnuk·ˌʌm·ɚz/",
+      "syllables": [
+        "doʊnt",
+        "ˈwɝ·i",
+        "ə",
+        "ˈʃɔrt",
+        "ˈtreɪn·ɪŋ",
+        "ˈsɛʃ·ən",
+        "ˈɪz",
+        "ˈɔf·ɚd",
+        "ˈɛv·ɚ·i",
+        "ˈfraɪd·i",
+        "ˌæf·tɚn·ˈun",
+        "ənd",
+        "ɪks·ˈpɪr·i·ənst",
+        "ˈstud·ənts",
+        "ˈwɝk",
+        "ˈwɪð",
+        "ˈnuk·ˌʌm·ɚz"
+      ],
+      "stress": [
+        "ˈwɝ·i",
+        "ˈʃɔrt",
+        "ˈtreɪn·ɪŋ",
+        "ˈsɛʃ·ən",
+        "ˈɪz",
+        "ˈɔf·ɚd",
+        "ˈɛv·ɚ·i",
+        "ˈfraɪd·i",
+        "ˌæf·tɚn·ˈun",
+        "ɪks·ˈpɪr·i·ənst",
+        "ˈstud·ənts",
+        "ˈwɝk",
+        "ˈwɪð",
+        "ˈnuk·ˌʌm·ɚz"
+      ],
+      "soundPoints": [
+        "worry + a：worry 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 worry / a → 词尾辅音滑动到下一词",
+        "session + is：session 的词尾辅音接到 is 的开头元音上，两个词之间不留停顿。 session / is → 词尾辅音滑动到下一词",
+        "offered + every：offered 的词尾辅音接到 every 的开头元音上，两个词之间不留停顿。 offered / every → 词尾辅音滑动到下一词",
+        "friday + afternoon：friday 的词尾辅音接到 afternoon 的开头元音上，两个词之间不留停顿。 friday / afternoon → 词尾辅音滑动到下一词",
+        "and + experienced：and 的词尾辅音接到 experienced 的开头元音上，两个词之间不留停顿。 and / experienced → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/doʊnt wɝ·i ə ʃɔrt treɪn·ɪŋ sɛʃ·ən ɪz ɔf·ɚd ɛv·ɚ·i fraɪd·i æf·tɚn·un ənd ɪks·pɪr·i·ənst stud·ənts wɝk wɪð nuk·ʌm·ɚz/",
+        "actual": "/doʊnt wɝ·i‿ə ʃɔrt treɪn·ɪŋ sɛʃ·ən‿ɪz ɔf·ɚd‿ɛv·ɚ·i fraɪd·i‿æf·tɚn·un ənd‿ɪks·pɪr·i·ənst stud·ənts wɝk wɪð nuk·ʌm·ɚz/"
+      },
+      "annotations": [
+        {
+          "title": "worry + a",
+          "type": "辅音+元音连读",
+          "desc": "worry 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "worry / a → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a0",
+          "uid": "campus-sustainability:3:0",
+          "after": "worry",
+          "afterIndex": 1
+        },
+        {
+          "title": "session + is",
+          "type": "辅音+元音连读",
+          "desc": "session 的词尾辅音接到 is 的开头元音上，两个词之间不留停顿。",
+          "sound": "session / is → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a1",
+          "uid": "campus-sustainability:3:1",
+          "after": "session",
+          "afterIndex": 5
+        },
+        {
+          "title": "offered + every",
+          "type": "辅音+元音连读",
+          "desc": "offered 的词尾辅音接到 every 的开头元音上，两个词之间不留停顿。",
+          "sound": "offered / every → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a2",
+          "uid": "campus-sustainability:3:2",
+          "after": "offered",
+          "afterIndex": 7
+        },
+        {
+          "title": "friday + afternoon",
+          "type": "辅音+元音连读",
+          "desc": "friday 的词尾辅音接到 afternoon 的开头元音上，两个词之间不留停顿。",
+          "sound": "friday / afternoon → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a3",
+          "uid": "campus-sustainability:3:3",
+          "after": "friday",
+          "afterIndex": 9
+        },
+        {
+          "title": "and + experienced",
+          "type": "辅音+元音连读",
+          "desc": "and 的词尾辅音接到 experienced 的开头元音上，两个词之间不留停顿。",
+          "sound": "and / experienced → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a4",
+          "uid": "campus-sustainability:3:4",
+          "after": "and",
+          "afterIndex": 11
+        }
+      ],
+      "vocab": [
+        {
+          "word": "training",
+          "ipa": "/ˈtreɪnɪŋ/",
+          "meaning": "n. 培训"
+        },
+        {
+          "word": "newcomer",
+          "ipa": "/ˈnuːkʌmər/",
+          "meaning": "n. 新来者；新手"
+        }
+      ],
+      "words": [
+        {
+          "word": "Don't",
+          "normalized": "don't",
+          "start": 21.22,
+          "end": 21.88,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "worry",
+          "normalized": "worry",
+          "start": 21.88,
+          "end": 22.14,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "A",
+          "normalized": "a",
+          "start": 23.14,
+          "end": 23.34,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "short",
+          "normalized": "short",
+          "start": 23.34,
+          "end": 23.56,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "training",
+          "normalized": "training",
+          "start": 23.56,
+          "end": 23.98,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "session",
+          "normalized": "session",
+          "start": 23.98,
+          "end": 24.42,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 24.42,
+          "end": 24.76,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "offered",
+          "normalized": "offered",
+          "start": 24.76,
+          "end": 25.08,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "every",
+          "normalized": "every",
+          "start": 25.08,
+          "end": 25.46,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "Friday",
+          "normalized": "friday",
+          "start": 25.46,
+          "end": 25.94,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "afternoon",
+          "normalized": "afternoon",
+          "start": 25.94,
+          "end": 26.64,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 27.24,
+          "end": 27.44,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "experienced",
+          "normalized": "experienced",
+          "start": 27.44,
+          "end": 28.0,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "students",
+          "normalized": "students",
+          "start": 28.0,
+          "end": 28.58,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "work",
+          "normalized": "work",
+          "start": 28.58,
+          "end": 28.92,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "with",
+          "normalized": "with",
+          "start": 28.92,
+          "end": 29.2,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "newcomers",
+          "normalized": "newcomers",
+          "start": 29.2,
+          "end": 29.5,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "index": 4,
+      "text": "Great. I'll sign up for this week and bring two friends who are interested in gardening.",
+      "start": 30.92,
+      "end": 36.54,
+      "ipa": "/ˈɡreɪt aɪl ˈsaɪn ˈʌp ˈfɔr ˈðɪs ˈwik ənd ˈbrɪŋ ˈtu ˈfrɛndz ˈhu ˈɑr ˈɪnt·rəs·tɪd ɪn ˈɡɑr·dən·ɪŋ/",
+      "syllables": [
+        "ˈɡreɪt",
+        "aɪl",
+        "ˈsaɪn",
+        "ˈʌp",
+        "ˈfɔr",
+        "ˈðɪs",
+        "ˈwik",
+        "ənd",
+        "ˈbrɪŋ",
+        "ˈtu",
+        "ˈfrɛndz",
+        "ˈhu",
+        "ˈɑr",
+        "ˈɪnt·rəs·tɪd",
+        "ɪn",
+        "ˈɡɑr·dən·ɪŋ"
+      ],
+      "stress": [
+        "ˈɡreɪt",
+        "ˈsaɪn",
+        "ˈʌp",
+        "ˈfɔr",
+        "ˈðɪs",
+        "ˈwik",
+        "ˈbrɪŋ",
+        "ˈtu",
+        "ˈfrɛndz",
+        "ˈhu",
+        "ˈɑr",
+        "ˈɪnt·rəs·tɪd",
+        "ˈɡɑr·dən·ɪŋ"
+      ],
+      "soundPoints": [
+        "great + i'll：great 的词尾辅音接到 i'll 的开头元音上，两个词之间不留停顿。 great / i'll → 词尾辅音滑动到下一词",
+        "sign + up：sign 的词尾辅音接到 up 的开头元音上，两个词之间不留停顿。 sign / up → 词尾辅音滑动到下一词",
+        "week + and：week 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。 week / and → 词尾辅音滑动到下一词",
+        "interested + in：interested 的词尾辅音接到 in 的开头元音上，两个词之间不留停顿。 interested / in → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ɡreɪt aɪl saɪn ʌp fɔr ðɪs wik ənd brɪŋ tu frɛndz hu ɑr ɪnt·rəs·tɪd ɪn ɡɑr·dən·ɪŋ/",
+        "actual": "/ɡreɪt‿aɪl saɪn‿ʌp fɔr ðɪs wik‿ənd brɪŋ tu frɛndz hu ɑr ɪnt·rəs·tɪd‿ɪn ɡɑr·dən·ɪŋ/"
+      },
+      "annotations": [
+        {
+          "title": "great + i'll",
+          "type": "辅音+元音连读",
+          "desc": "great 的词尾辅音接到 i'll 的开头元音上，两个词之间不留停顿。",
+          "sound": "great / i'll → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a0",
+          "uid": "campus-sustainability:4:0",
+          "after": "great",
+          "afterIndex": 0
+        },
+        {
+          "title": "sign + up",
+          "type": "辅音+元音连读",
+          "desc": "sign 的词尾辅音接到 up 的开头元音上，两个词之间不留停顿。",
+          "sound": "sign / up → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a1",
+          "uid": "campus-sustainability:4:1",
+          "after": "sign",
+          "afterIndex": 2
+        },
+        {
+          "title": "week + and",
+          "type": "辅音+元音连读",
+          "desc": "week 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。",
+          "sound": "week / and → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a2",
+          "uid": "campus-sustainability:4:2",
+          "after": "week",
+          "afterIndex": 6
+        },
+        {
+          "title": "interested + in",
+          "type": "辅音+元音连读",
+          "desc": "interested 的词尾辅音接到 in 的开头元音上，两个词之间不留停顿。",
+          "sound": "interested / in → 词尾辅音滑动到下一词",
+          "id": "campus-sustainability-a3",
+          "uid": "campus-sustainability:4:3",
+          "after": "interested",
+          "afterIndex": 13
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Great",
+          "normalized": "great",
+          "start": 30.92,
+          "end": 31.58,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I'll",
+          "normalized": "i'll",
+          "start": 32.42,
+          "end": 33.0,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "sign",
+          "normalized": "sign",
+          "start": 33.0,
+          "end": 33.22,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "up",
+          "normalized": "up",
+          "start": 33.22,
+          "end": 33.48,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 33.48,
+          "end": 33.72,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "this",
+          "normalized": "this",
+          "start": 33.72,
+          "end": 33.9,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "week",
+          "normalized": "week",
+          "start": 33.9,
+          "end": 34.08,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 34.08,
+          "end": 34.28,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "bring",
+          "normalized": "bring",
+          "start": 34.28,
+          "end": 34.52,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "two",
+          "normalized": "two",
+          "start": 34.52,
+          "end": 34.8,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "friends",
+          "normalized": "friends",
+          "start": 34.8,
+          "end": 35.18,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "who",
+          "normalized": "who",
+          "start": 35.18,
+          "end": 35.46,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "are",
+          "normalized": "are",
+          "start": 35.46,
+          "end": 35.62,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "interested",
+          "normalized": "interested",
+          "start": 35.62,
+          "end": 35.86,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "in",
+          "normalized": "in",
+          "start": 35.86,
+          "end": 36.32,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "gardening",
+          "normalized": "gardening",
+          "start": 36.32,
+          "end": 36.54,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "campus-sustainability-q1",
+      "number": 1,
+      "type": "目的细节",
+      "question_type": "目的细节",
+      "stem": "What is the campus garden project looking for?",
+      "options": [
+        "Student volunteers",
+        "New science teachers",
+        "Gardening tools",
+        "Extra classrooms"
+      ],
+      "answer": 0,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "依据句 S02 指出：We are looking for volunteers to help students grow vegetables on the roof of the science building。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "Student volunteers",
+          "to": "We are looking for volunteers to help students grow vegetables on the roof of the science building",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [],
+      "traps": [
+        "原词陷阱",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "正确：与依据句 S02 的同义或概括表达一致。",
+        "原文出现 science 等原词，但该选项没有回答问题或偷换了逻辑。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    },
+    {
+      "id": "campus-sustainability-q2",
+      "number": 2,
+      "type": "原因细节",
+      "question_type": "原因细节",
+      "stem": "Why is the woman worried?",
+      "options": [
+        "She has no experience planting",
+        "She is busy every Friday",
+        "She has not paid the fee",
+        "Her friends dislike the project"
+      ],
+      "answer": 0,
+      "evidence": 2,
+      "points": 7.1,
+      "explanation": "依据句 S03 指出：I have never planted anything。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "She has no experience planting",
+          "to": "I have never planted anything",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "so",
+        "never"
+      ],
+      "traps": [
+        "无中生有",
+        "因果倒置"
+      ],
+      "option_analysis": [
+        "正确：与依据句 S03 的同义或概括表达一致。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    },
+    {
+      "id": "campus-sustainability-q3",
+      "number": 3,
+      "type": "行动推断",
+      "question_type": "行动推断",
+      "stem": "What will the woman do next?",
+      "options": [
+        "Join a training session next month",
+        "Sign up and bring two friends",
+        "Visit the science building alone",
+        "Start a new garden club"
+      ],
+      "answer": 1,
+      "evidence": 4,
+      "points": 7.1,
+      "explanation": "依据句 S05 指出：I'll sign up for this week and bring two friends who are interested in gardening。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "Sign up and bring two friends",
+          "to": "I'll sign up for this week and bring two friends who are interested in gardening",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [],
+      "traps": [
+        "无中生有",
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "正确：与依据句 S05 的同义或概括表达一致。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "原文出现 garden 等原词，但该选项没有回答问题或偷换了逻辑。"
+      ],
+      "enrichment_provider": "rules"
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "volunteer",
+      "word": "volunteer",
+      "ipa": "/ˌvɑlənˈtɪr/",
+      "meaning": "n. 志愿者",
+      "sentenceIndex": 1,
+      "reason": "系统原创材料 · 自动收录"
+    },
+    {
+      "id": "training",
+      "word": "training",
+      "ipa": "/ˈtreɪnɪŋ/",
+      "meaning": "n. 培训",
+      "sentenceIndex": 3,
+      "reason": "系统原创材料 · 自动收录"
+    },
+    {
+      "id": "newcomer",
+      "word": "newcomer",
+      "ipa": "/ˈnuːkʌmər/",
+      "meaning": "n. 新来者；新手",
+      "sentenceIndex": 3,
+      "reason": "系统原创材料 · 自动收录"
+    }
+  ],
+  "words": [
+    {
+      "word": "Excuse",
+      "normalized": "excuse",
+      "start": 0.0,
+      "end": 0.56,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "me",
+      "normalized": "me",
+      "start": 0.56,
+      "end": 0.82,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 1.12,
+      "end": 1.48,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "this",
+      "normalized": "this",
+      "start": 1.48,
+      "end": 1.64,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 1.64,
+      "end": 1.86,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "student",
+      "normalized": "student",
+      "start": 1.86,
+      "end": 2.22,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "office",
+      "normalized": "office",
+      "start": 2.22,
+      "end": 2.58,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 2.58,
+      "end": 2.88,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 2.88,
+      "end": 2.98,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "campus",
+      "normalized": "campus",
+      "start": 2.98,
+      "end": 3.3,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "garden",
+      "normalized": "garden",
+      "start": 3.3,
+      "end": 3.68,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "project",
+      "normalized": "project",
+      "start": 3.68,
+      "end": 4.26,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Yes",
+      "normalized": "yes",
+      "start": 5.34,
+      "end": 6.06,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "We",
+      "normalized": "we",
+      "start": 6.74,
+      "end": 7.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "are",
+      "normalized": "are",
+      "start": 7.34,
+      "end": 7.48,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "looking",
+      "normalized": "looking",
+      "start": 7.48,
+      "end": 7.76,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 7.76,
+      "end": 8.04,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "volunteers",
+      "normalized": "volunteers",
+      "start": 8.04,
+      "end": 8.44,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 8.44,
+      "end": 8.96,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "help",
+      "normalized": "help",
+      "start": 8.96,
+      "end": 9.18,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "students",
+      "normalized": "students",
+      "start": 9.18,
+      "end": 9.54,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "grow",
+      "normalized": "grow",
+      "start": 9.54,
+      "end": 9.9,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "vegetables",
+      "normalized": "vegetables",
+      "start": 9.9,
+      "end": 10.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "on",
+      "normalized": "on",
+      "start": 10.34,
+      "end": 10.82,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 10.82,
+      "end": 10.96,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "roof",
+      "normalized": "roof",
+      "start": 10.96,
+      "end": 11.14,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "of",
+      "normalized": "of",
+      "start": 11.14,
+      "end": 11.32,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 11.32,
+      "end": 11.44,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "science",
+      "normalized": "science",
+      "start": 11.44,
+      "end": 11.74,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "building",
+      "normalized": "building",
+      "start": 11.74,
+      "end": 12.16,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "That",
+      "normalized": "that",
+      "start": 13.2,
+      "end": 13.92,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "sounds",
+      "normalized": "sounds",
+      "start": 13.92,
+      "end": 14.16,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "useful",
+      "normalized": "useful",
+      "start": 14.16,
+      "end": 14.62,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I",
+      "normalized": "i",
+      "start": 15.44,
+      "end": 16.02,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "have",
+      "normalized": "have",
+      "start": 16.02,
+      "end": 16.2,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "never",
+      "normalized": "never",
+      "start": 16.2,
+      "end": 16.52,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "planted",
+      "normalized": "planted",
+      "start": 16.52,
+      "end": 16.84,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "anything",
+      "normalized": "anything",
+      "start": 16.84,
+      "end": 17.3,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "so",
+      "normalized": "so",
+      "start": 17.98,
+      "end": 18.28,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I'm",
+      "normalized": "i'm",
+      "start": 18.28,
+      "end": 18.52,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "worried",
+      "normalized": "worried",
+      "start": 18.52,
+      "end": 18.74,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "about",
+      "normalized": "about",
+      "start": 18.74,
+      "end": 19.04,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "making",
+      "normalized": "making",
+      "start": 19.04,
+      "end": 19.48,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "mistakes",
+      "normalized": "mistakes",
+      "start": 19.48,
+      "end": 19.88,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Don't",
+      "normalized": "don't",
+      "start": 21.22,
+      "end": 21.88,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "worry",
+      "normalized": "worry",
+      "start": 21.88,
+      "end": 22.14,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "A",
+      "normalized": "a",
+      "start": 23.14,
+      "end": 23.34,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "short",
+      "normalized": "short",
+      "start": 23.34,
+      "end": 23.56,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "training",
+      "normalized": "training",
+      "start": 23.56,
+      "end": 23.98,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "session",
+      "normalized": "session",
+      "start": 23.98,
+      "end": 24.42,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 24.42,
+      "end": 24.76,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "offered",
+      "normalized": "offered",
+      "start": 24.76,
+      "end": 25.08,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "every",
+      "normalized": "every",
+      "start": 25.08,
+      "end": 25.46,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Friday",
+      "normalized": "friday",
+      "start": 25.46,
+      "end": 25.94,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "afternoon",
+      "normalized": "afternoon",
+      "start": 25.94,
+      "end": 26.64,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 27.24,
+      "end": 27.44,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "experienced",
+      "normalized": "experienced",
+      "start": 27.44,
+      "end": 28.0,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "students",
+      "normalized": "students",
+      "start": 28.0,
+      "end": 28.58,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "work",
+      "normalized": "work",
+      "start": 28.58,
+      "end": 28.92,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "with",
+      "normalized": "with",
+      "start": 28.92,
+      "end": 29.2,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "newcomers",
+      "normalized": "newcomers",
+      "start": 29.2,
+      "end": 29.5,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Great",
+      "normalized": "great",
+      "start": 30.92,
+      "end": 31.58,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I'll",
+      "normalized": "i'll",
+      "start": 32.42,
+      "end": 33.0,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "sign",
+      "normalized": "sign",
+      "start": 33.0,
+      "end": 33.22,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "up",
+      "normalized": "up",
+      "start": 33.22,
+      "end": 33.48,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 33.48,
+      "end": 33.72,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "this",
+      "normalized": "this",
+      "start": 33.72,
+      "end": 33.9,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "week",
+      "normalized": "week",
+      "start": 33.9,
+      "end": 34.08,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 34.08,
+      "end": 34.28,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "bring",
+      "normalized": "bring",
+      "start": 34.28,
+      "end": 34.52,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "two",
+      "normalized": "two",
+      "start": 34.52,
+      "end": 34.8,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "friends",
+      "normalized": "friends",
+      "start": 34.8,
+      "end": 35.18,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "who",
+      "normalized": "who",
+      "start": 35.18,
+      "end": 35.46,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "are",
+      "normalized": "are",
+      "start": 35.46,
+      "end": 35.62,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "interested",
+      "normalized": "interested",
+      "start": 35.62,
+      "end": 35.86,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "in",
+      "normalized": "in",
+      "start": 35.86,
+      "end": 36.32,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "gardening",
+      "normalized": "gardening",
+      "start": 36.32,
+      "end": 36.54,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "status": "ready",
+    "version": 2,
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 77,
+        "anchored_count": 77,
+        "interpolated_count": 0,
+        "updated_at": "2026-12-20T10:39:18Z"
+      },
+      "phonetics": {
+        "status": "ready",
+        "provider": "cmudict+rule",
+        "coverage_percent": 100,
+        "known_words": 77,
+        "total_words": 77,
+        "updated_at": "2026-12-19T12:55:30Z"
+      },
+      "enrichment": {
+        "status": "ready",
+        "provider": "rules",
+        "question_count": 3,
+        "updated_at": "2026-12-19T12:55:30Z"
+      }
+    },
+    "warnings": [],
+    "completed_at": "2026-12-19T12:55:30Z",
+    "builder": "scripts/build_library.py"
+  }
+}

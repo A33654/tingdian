@@ -1,0 +1,107 @@
+{
+  "id": "remote-work-wellbeing",
+  "title": "Remote Work Wellbeing · 职场健康",
+  "subtitle": "居家办公为何仍然感到疲惫",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "居家办公与工作边界",
+  "scene": "职场调查科普",
+  "difficulty": "标准",
+  "transcript": [
+    "A recent workplace survey found that people who work from home often save time on commuting, yet many still feel tired at the end of the day.",
+    "Researchers say the problem is not the work itself but the lack of clear boundaries between office and private life.",
+    "Participants who kept a fixed start time and took a short walk at lunch reported higher energy and better concentration.",
+    "The researchers recommend creating a separate work area and turning off work notifications after dinner."
+  ],
+  "questions": [
+    {
+      "stem": "What did the workplace survey find?",
+      "options": [
+        "Remote workers save commuting time but still feel tired",
+        "Remote work reduces weekly working hours",
+        "Home workers exercise more than office workers",
+        "Offices are more productive than homes"
+      ],
+      "answer": 0,
+      "evidence": 0,
+      "type": "报告发现",
+      "traps": []
+    },
+    {
+      "stem": "What causes tiredness according to researchers?",
+      "options": [
+        "The amount of work itself",
+        "A lack of clear boundaries between work and private life",
+        "Poor internet connection",
+        "Longer online meetings"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "type": "原因细节",
+      "traps": []
+    },
+    {
+      "stem": "What do researchers recommend?",
+      "options": [
+        "Starting work later every morning",
+        "Taking a long vacation each month",
+        "Creating a separate work area and turning off notifications",
+        "Meeting colleagues every night"
+      ],
+      "answer": 2,
+      "evidence": 3,
+      "type": "建议细节",
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "meaning": "v./n. 通勤",
+      "sentenceIndex": 0
+    },
+    {
+      "word": "boundary",
+      "ipa": "/ˈbaʊndri/",
+      "meaning": "n. 边界",
+      "sentenceIndex": 1
+    },
+    {
+      "word": "concentration",
+      "ipa": "/ˌkɑːnsənˈtreɪʃən/",
+      "meaning": "n. 专注力",
+      "sentenceIndex": 2
+    }
+  ],
+  "audio_file": "assets/library/originals/remote-work-wellbeing.wav",
+  "audio_url": "/assets/library/originals/remote-work-wellbeing.wav",
+  "accent": "美音 · 合成演示",
+  "duration": 32.48,
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 9.43
+    },
+    {
+      "start": 9.77,
+      "end": 17.27
+    },
+    {
+      "start": 17.61,
+      "end": 25.29
+    },
+    {
+      "start": 25.63,
+      "end": 32.48
+    }
+  ],
+  "content_origin": "original",
+  "tag": "系统原创",
+  "source_type": "mock"
+}

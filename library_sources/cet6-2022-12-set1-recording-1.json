@@ -1,0 +1,220 @@
+{
+  "id": "cet6-2022-12-set1-recording-1",
+  "source_type": "real",
+  "content_origin": "real_exam",
+  "title": "Recording One · Food Marketing and Healthy Eating",
+  "subtitle": "2022 年 12 月六级第一套 · Section C 讲话/讲座",
+  "tag": "真题收录",
+  "level": "CET-6",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "section": "C",
+  "section_label": "Section C 讲话/讲座",
+  "category": "讲话/报道/讲座",
+  "group_type": "讲座",
+  "topic": "食品外观与健康饮食营销",
+  "scene": "学术讲座",
+  "accent": "美音 · 真题原声",
+  "difficulty": "真题",
+  "duration": 265.938,
+  "audio_file": "assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-recording-1.m4a",
+  "audio_url": "/assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-recording-1.m4a",
+  "paper_id": "cet6-2022-12-set1",
+  "year": 2022,
+  "month": 12,
+  "set": 1,
+  "transcript": [
+    "In last week's lecture, we talked about the problems caused by poor eating habits, focusing on how medical professionals are trying to solve these problems.",
+    "Today, we'll continue with the topic, but focus on research from a different field—marketing.",
+    "Now, what can marketing tell us about improving nutrition?",
+    "Well, a team of marketing professors has studied the importance of the visual aspect of food and how that influences food choices.",
+    "Those marketing experts assert that the impact of the appearance of food is greater than we might presume, and might hold the key to encouraging better eating.",
+    "So how important is the appearance of food?",
+    "Research shows that just seeing an appealing photograph of a hamburger in an advertisement, for example, can cause individuals to imagine the taste or smell of that hamburger.",
+    "This can make them more likely to purchase and consume it.",
+    "Of course, that's the point of advertisements.",
+    "So isn't that a good thing?",
+    "Well, the marketing professors argue that this is actually a problem, because the combination of pleasing aesthetics of and easy access to unhealthy foods, such as hamburgers and pizza, may be contributing to a worldwide health crisis.",
+    "In fact, statistics show that 39% of all adults in the world weigh too much and another 13% are obese.",
+    "Now, as we discussed last time, medical professionals have tried to fight the obesity epidemic by focusing on the nutrients found in different foods, emphasizing things like carbohydrate, fat, sugar and calorie content.",
+    "But they've had limited success.",
+    "The marketing professors believe that the real solution to obesity is making food look appealing and focusing on the pleasure of both looking at and eating that food.",
+    "That pleasure can be used as a tool to promote healthy food choices.",
+    "In fact, the research done by the team showed that associating healthy food with pleasant images, experiences and emotions led to greater interest in purchasing or eating it.",
+    "\"This is a better strategy,\" they claim, then reminding consumers that a certain food is good for them.",
+    "But are they right?",
+    "Well, the researchers cited a marketing campaign designed to reverse the sales decline of carrots.",
+    "The campaign didn't emphasize the carrots' healthy qualities, but embrace their beauty and the pleasure derived from eating them.",
+    "For example, the ads focused on the bright, beautiful orange color and crisp texture of the carrots.",
+    "The campaign led to an impressive increase in product sales of more than 10%.",
+    "The researchers believe that other companies could bolster sales of healthy foods with similar ads, depicting their products as attractive and a source of pleasure."
+  ],
+  "sentence_timings": [
+    {
+      "start": 2.11,
+      "end": 12.66
+    },
+    {
+      "start": 12.76,
+      "end": 20.8
+    },
+    {
+      "start": 20.9,
+      "end": 25.0
+    },
+    {
+      "start": 25.1,
+      "end": 34.48
+    },
+    {
+      "start": 34.58,
+      "end": 45.44
+    },
+    {
+      "start": 45.54,
+      "end": 49.85
+    },
+    {
+      "start": 49.95,
+      "end": 62.73
+    },
+    {
+      "start": 62.83,
+      "end": 66.84
+    },
+    {
+      "start": 66.94,
+      "end": 70.72
+    },
+    {
+      "start": 70.82,
+      "end": 72.86
+    },
+    {
+      "start": 72.96,
+      "end": 89.9
+    },
+    {
+      "start": 90.0,
+      "end": 100.15
+    },
+    {
+      "start": 100.25,
+      "end": 117.44
+    },
+    {
+      "start": 117.54,
+      "end": 119.98
+    },
+    {
+      "start": 120.08,
+      "end": 132.41
+    },
+    {
+      "start": 132.51,
+      "end": 137.68
+    },
+    {
+      "start": 137.78,
+      "end": 151.56
+    },
+    {
+      "start": 151.66,
+      "end": 158.69
+    },
+    {
+      "start": 158.79,
+      "end": 161.44
+    },
+    {
+      "start": 161.54,
+      "end": 167.84
+    },
+    {
+      "start": 167.94,
+      "end": 177.43
+    },
+    {
+      "start": 177.53,
+      "end": 184.96
+    },
+    {
+      "start": 185.06,
+      "end": 190.82
+    },
+    {
+      "start": 190.92,
+      "end": 203.01
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet6-2022-12-set1-recording-1-q16",
+      "number": 16,
+      "type": "细节理解",
+      "stem": "What does the speaker say a team of marketing professors has studied?",
+      "options": [
+        "The key to increasing healthy food supply.",
+        "The best way to improve marketing research.",
+        "The impact of advertisements on consumption.",
+        "The importance of the appearance of food."
+      ],
+      "answer": 3,
+      "evidence": 3,
+      "points": 14.2,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-recording-1-q17",
+      "number": 17,
+      "type": "方式细节",
+      "stem": "How have medical professionals tried to fight obesity?",
+      "options": [
+        "By focusing on the nutrients in different foods.",
+        "By emphasizing the diversity of food.",
+        "By stressing pleasing aesthetics of food",
+        "By winning the support of marketing professors."
+      ],
+      "answer": 0,
+      "evidence": 12,
+      "points": 14.2,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-recording-1-q18",
+      "number": 18,
+      "type": "细节理解",
+      "stem": "What can other companies learn from the example of the carrot promotion campaign?",
+      "options": [
+        "They can attract customers with the healthy qualities of their products.",
+        "They can boost sales of healthy foods by making them visually appealing.",
+        "They can turn to marketing professors for advice.",
+        "They can rely on advertising for sales promotion."
+      ],
+      "answer": 1,
+      "evidence": 23,
+      "points": 14.2,
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "aesthetics",
+      "ipa": "/esˈθetɪks/",
+      "meaning": "n. 美学；外观",
+      "sentenceIndex": 10
+    },
+    {
+      "word": "nutrient",
+      "ipa": "/ˈnuːtriənt/",
+      "meaning": "n. 营养物",
+      "sentenceIndex": 12
+    },
+    {
+      "word": "epidemic",
+      "ipa": "/ˌepɪˈdemɪk/",
+      "meaning": "n. 流行病",
+      "sentenceIndex": 12
+    }
+  ]
+}

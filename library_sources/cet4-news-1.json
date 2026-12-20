@@ -1,0 +1,111 @@
+{
+  "id": "cet4-news-1",
+  "title": "News Report One · 城市图书馆周末巴士",
+  "subtitle": "2025 年 12 月四级第一套 · Section A 短篇新闻",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "A",
+  "section_label": "Section A 短篇新闻",
+  "category": "短篇新闻",
+  "group_type": "短篇新闻",
+  "topic": "公共图书馆服务",
+  "scene": "城市新闻",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 16.29,
+  "audio_file": "assets/papers/cet4-2025-12-set1/cet4-news-1.wav",
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-news-1.wav",
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "preserve_enrichment": true,
+  "transcript": [
+    "The city of Riverdale has launched a free weekend bus service to connect its new public library with nearby neighborhoods.",
+    "Officials say the service will run every thirty minutes from nine in the morning until eight at night, and will continue through the end of the year."
+  ],
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 7.515
+    },
+    {
+      "start": 7.855,
+      "end": 16.29
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q1",
+      "number": 1,
+      "type": "主旨目的",
+      "stem": "What is the main purpose of the new bus service?",
+      "options": [
+        "To connect the new library with nearby neighborhoods",
+        "To take students to the city center",
+        "To replace the city's subway system",
+        "To transport books between schools"
+      ],
+      "answer": 0,
+      "evidence": 0,
+      "points": 7.1,
+      "explanation": "新闻首句直接说明：免费周末巴士用于连接新图书馆和附近社区。",
+      "replacements": [],
+      "signals": [
+        "launched",
+        "to connect"
+      ],
+      "traps": [
+        "原词陷阱",
+        "范围扩大"
+      ],
+      "option_analysis": [
+        "正确：首句主旨改写",
+        "原文未提及",
+        "范围扩大为整个地铁系统",
+        "无中生有"
+      ]
+    },
+    {
+      "id": "cet4-q2",
+      "number": 2,
+      "type": "频率细节",
+      "stem": "How often will the bus run?",
+      "options": [
+        "Every fifteen minutes",
+        "Once every hour",
+        "Every thirty minutes",
+        "Only on Sunday mornings"
+      ],
+      "answer": 2,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "原文明确说 every thirty minutes，即每三十分钟一班。",
+      "replacements": [],
+      "signals": [],
+      "traps": [
+        "数字偷换"
+      ],
+      "option_analysis": [
+        "数字缩小一半",
+        "视频率错误",
+        "正确：every thirty minutes",
+        "运行日期被缩小"
+      ]
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "neighborhood",
+      "word": "neighborhood",
+      "ipa": "/ˈneɪbərhʊd/",
+      "meaning": "n. 附近社区",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "content_origin": "original",
+  "source_type": "mock"
+}

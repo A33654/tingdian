@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-20T08:05:10.193854Z",
+  "goldFile": "data\\eval\\gold_questions.json",
+  "goldTotal": 30,
+  "pendingAnnotations": 0,
+  "sampleLimit": 10,
+  "variants": {
+    "bare": {
+      "variant": "bare",
+      "items": 10,
+      "valid_count": 0,
+      "answer_match_count": 10,
+      "dimension_match_count": 10,
+      "validity_rate": 0.0,
+      "answer_consistency_rate": 1.0,
+      "dimension_consistency_rate": 1.0,
+      "trap_f1": 0.05,
+      "avg_latency_ms": 5997.3,
+      "prompt_tokens": 2841,
+      "completion_tokens": 1934,
+      "total_tokens": 4775,
+      "tokens_per_item": 477.5,
+      "errors": []
+    },
+    "fewshot": {
+      "variant": "fewshot",
+      "items": 10,
+      "valid_count": 10,
+      "answer_match_count": 10,
+      "dimension_match_count": 10,
+      "validity_rate": 1.0,
+      "answer_consistency_rate": 1.0,
+      "dimension_consistency_rate": 1.0,
+      "trap_f1": 0.1167,
+      "avg_latency_ms": 6147.3,
+      "prompt_tokens": 4441,
+      "completion_tokens": 1569,
+      "total_tokens": 6010,
+      "tokens_per_item": 601.0,
+      "errors": []
+    }
+  },
+  "comparison": {
+    "validity_rate": 1.0,
+    "answer_consistency_rate": 0.0,
+    "dimension_consistency_rate": 0.0
+  }
+}

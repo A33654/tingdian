@@ -1,0 +1,193 @@
+{
+  "id": "cet4-passage-3",
+  "title": "Passage Three · 从两分钟小行动养成习惯",
+  "subtitle": "2025 年 12 月四级第一套 · Section C 听力篇章",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "C",
+  "section_label": "Section C 听力篇章",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "习惯养成与行为心理",
+  "scene": "心理学说明",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 34.37,
+  "audio_file": "assets/papers/cet4-2025-12-set1/cet4-passage-3.wav",
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-passage-3.wav",
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "preserve_enrichment": true,
+  "transcript": [
+    "Many people try to form a new habit by making a big promise to change their lives overnight.",
+    "Psychologists say this approach often fails because the goal feels too distant and difficult.",
+    "Instead, they recommend starting with a very small action that takes less than two minutes.",
+    "Repeating this action at the same time each day helps the brain connect the behavior with a familiar routine.",
+    "Once the action becomes automatic, people can gradually increase its size without losing motivation."
+  ],
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 6.32
+    },
+    {
+      "start": 6.66,
+      "end": 13.13
+    },
+    {
+      "start": 13.47,
+      "end": 19.725
+    },
+    {
+      "start": 20.065,
+      "end": 26.855
+    },
+    {
+      "start": 27.195,
+      "end": 34.37
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q22",
+      "number": 22,
+      "type": "方式细节",
+      "stem": "How do many people try to form a new habit?",
+      "options": [
+        "Repeat a small action daily",
+        "Ask psychologists for advice",
+        "Make a big promise to change overnight",
+        "Avoid familiar routines"
+      ],
+      "answer": 2,
+      "evidence": 0,
+      "points": 14.2,
+      "explanation": "首句指出许多人试图通过一夜之间彻底改变的大承诺来养成习惯。",
+      "replacements": [],
+      "signals": [
+        "Many people try",
+        "overnight"
+      ],
+      "traps": [
+        "原词陷阱",
+        "行动错位"
+      ],
+      "option_analysis": [
+        "这是心理学家建议，不是多数人做法",
+        "咨询心理学家未提",
+        "正确：做出立即改变的大承诺",
+        "与原文相反"
+      ]
+    },
+    {
+      "id": "cet4-q23",
+      "number": 23,
+      "type": "原因细节",
+      "stem": "Why does this approach often fail?",
+      "options": [
+        "The goal feels too distant and difficult",
+        "People forget their daily routine",
+        "Motivation never changes",
+        "Psychologists disagree with big goals"
+      ],
+      "answer": 0,
+      "evidence": 1,
+      "points": 14.2,
+      "explanation": "because 后的内容是目标太遥远、太困难。",
+      "replacements": [],
+      "signals": [
+        "because",
+        "too distant and difficult"
+      ],
+      "traps": [
+        "因果倒置",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "正确：目标显得遥远又困难",
+        "原文未提忘记 routine",
+        "never 过于绝对",
+        "原文未提心理学家反对大目标"
+      ]
+    },
+    {
+      "id": "cet4-q24",
+      "number": 24,
+      "type": "建议细节",
+      "stem": "What do psychologists recommend as a start?",
+      "options": [
+        "Making a big promise",
+        "Giving yourself a daily reward",
+        "Taking a one-week break",
+        "A small action that takes less than two minutes"
+      ],
+      "answer": 3,
+      "evidence": 2,
+      "points": 14.2,
+      "explanation": "recommend starting with a very small action that takes less than two minutes。",
+      "replacements": [],
+      "signals": [
+        "Instead",
+        "recommend",
+        "less than two minutes"
+      ],
+      "traps": [
+        "行动错位",
+        "范围扩大"
+      ],
+      "option_analysis": [
+        "这是文章批评的做法",
+        "奖励原文未提",
+        "休息一周未提",
+        "正确：少于两分钟的微小行动"
+      ]
+    },
+    {
+      "id": "cet4-q25",
+      "number": 25,
+      "type": "机制细节",
+      "stem": "What helps the brain connect behavior with a familiar routine?",
+      "options": [
+        "Repeating the action at the same time each day",
+        "Taking a longer action every morning",
+        "Changing the environment every day",
+        "Waiting until motivation returns"
+      ],
+      "answer": 0,
+      "evidence": 3,
+      "points": 14.2,
+      "explanation": "same time each day 帮助大脑把行为和熟悉的日常程序连接起来。",
+      "replacements": [],
+      "signals": [
+        "same time each day",
+        "familiar routine"
+      ],
+      "traps": [
+        "因果倒置",
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "正确：每天同一时间重复行动",
+        "文章建议先短后长，不是一开始就更长",
+        "每天换环境与此相反",
+        "等待动力与原文相反"
+      ]
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "automatic",
+      "word": "automatic",
+      "ipa": "/ˌɔːtəˈmætɪk/",
+      "meaning": "adj. 自动的；不假思索的",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "content_origin": "original",
+  "source_type": "mock"
+}

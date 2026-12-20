@@ -1,0 +1,65 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 4173
+      TINGDIAN_DATA_DIR: /app/data
+      TINGDIAN_AUTH_MODE: ${TINGDIAN_AUTH_MODE:-open}
+      TINGDIAN_ACCESS_TOKEN: ${TINGDIAN_ACCESS_TOKEN:-}
+      TINGDIAN_ALLOW_EXTERNAL_AI: ${TINGDIAN_ALLOW_EXTERNAL_AI:-0}
+      TINGDIAN_ASR_PROVIDER: ${TINGDIAN_ASR_PROVIDER:-auto}
+      TINGDIAN_LLM_PROVIDER: ${TINGDIAN_LLM_PROVIDER:-auto}
+      TINGDIAN_GENERATED_QUESTION_COUNT: ${TINGDIAN_GENERATED_QUESTION_COUNT:-4}
+      TINGDIAN_ASR_MODEL: ${TINGDIAN_ASR_MODEL:-}
+      TINGDIAN_FASTER_WHISPER_MODEL: ${TINGDIAN_FASTER_WHISPER_MODEL:-base.en}
+      TINGDIAN_FASTER_WHISPER_DEVICE: ${TINGDIAN_FASTER_WHISPER_DEVICE:-cpu}
+      TINGDIAN_FASTER_WHISPER_COMPUTE_TYPE: ${TINGDIAN_FASTER_WHISPER_COMPUTE_TYPE:-int8}
+      TINGDIAN_FASTER_WHISPER_THREADS: ${TINGDIAN_FASTER_WHISPER_THREADS:-4}
+      HF_ENDPOINT: ${HF_ENDPOINT:-https://huggingface.co}
+      TINGDIAN_LLM_MODEL: ${TINGDIAN_LLM_MODEL:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      TINGDIAN_EVENT_MAX_LINES: ${TINGDIAN_EVENT_MAX_LINES:-5000}
+      TINGDIAN_EVENT_MAX_ARCHIVES: ${TINGDIAN_EVENT_MAX_ARCHIVES:-12}
+      TINGDIAN_PROFILE_WINDOW_DAYS: ${TINGDIAN_PROFILE_WINDOW_DAYS:-90}
+      TINGDIAN_TIMEZONE_OFFSET_MINUTES: ${TINGDIAN_TIMEZONE_OFFSET_MINUTES:-480}
+    volumes:
+      - ./data:/app/data
+    expose:
+      - "4173"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:4173/api/health', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 8s
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+
+volumes:
+  caddy_data:
+  caddy_config:

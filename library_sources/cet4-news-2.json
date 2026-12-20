@@ -1,0 +1,114 @@
+{
+  "id": "cet4-news-2",
+  "title": "News Report Two · 学生研发太阳能净水装置",
+  "subtitle": "2025 年 12 月四级第一套 · Section A 短篇新闻",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "A",
+  "section_label": "Section A 短篇新闻",
+  "category": "短篇新闻",
+  "group_type": "短篇新闻",
+  "topic": "科技创新",
+  "scene": "校园科研新闻",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 17.35,
+  "audio_file": "assets/papers/cet4-2025-12-set1/cet4-news-2.wav",
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-news-2.wav",
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "preserve_enrichment": true,
+  "transcript": [
+    "A group of university students has developed a solar-powered device that can turn seawater into safe drinking water.",
+    "The team says the device can produce enough clean water for a family of four each day, and its production cost is lower than earlier models."
+  ],
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 7.83
+    },
+    {
+      "start": 8.17,
+      "end": 17.35
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q3",
+      "number": 3,
+      "type": "功能细节",
+      "stem": "What can the students' device do?",
+      "options": [
+        "Cool seawater for city buildings",
+        "Turn seawater into safe drinking water",
+        "Collect solar energy for electric cars",
+        "Clean polluted air in factories"
+      ],
+      "answer": 1,
+      "evidence": 0,
+      "points": 7.1,
+      "explanation": "solar-powered device 的能力是 turn seawater into safe drinking water。",
+      "replacements": [],
+      "signals": [
+        "solar-powered",
+        "turn ... into"
+      ],
+      "traps": [
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "偷换用途",
+        "正确：海水转化为安全饮用水",
+        "solar 只说明能源来源",
+        "无中生有"
+      ]
+    },
+    {
+      "id": "cet4-q4",
+      "number": 4,
+      "type": "比较细节",
+      "stem": "What did the team say about the device?",
+      "options": [
+        "It is cheaper than earlier models",
+        "It can supply a whole village every hour",
+        "It works without sunlight",
+        "It is already sold around the world"
+      ],
+      "answer": 0,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "lower than earlier models 对应 cheaper than earlier models。",
+      "replacements": [],
+      "signals": [
+        "lower than",
+        "earlier models"
+      ],
+      "traps": [
+        "范围扩大",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "正确：成本低于早期型号",
+        "家庭被扩大为整个村庄",
+        "原文未提及无需阳光",
+        "完成进度被夸大"
+      ]
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "seawater",
+      "word": "seawater",
+      "ipa": "/ˈsiːwɔːtər/",
+      "meaning": "n. 海水",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "content_origin": "original",
+  "source_type": "mock"
+}

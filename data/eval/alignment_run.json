@@ -1,0 +1,254 @@
+{
+  "model": "base.en",
+  "applied": true,
+  "materials": 24,
+  "words": 3613,
+  "sources": {
+    "asr-aligned": 3601,
+    "asr-interpolated": 12
+  },
+  "details": [
+    {
+      "materialId": "campus-service",
+      "provider": "faster-whisper-word",
+      "words": 98,
+      "anchored": 98,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 0
+    },
+    {
+      "materialId": "campus-sustainability",
+      "provider": "faster-whisper-word",
+      "words": 77,
+      "anchored": 77,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 77
+    },
+    {
+      "materialId": "career-workshop",
+      "provider": "faster-whisper-word",
+      "words": 49,
+      "anchored": 49,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 0
+    },
+    {
+      "materialId": "cet4-conv-1",
+      "provider": "faster-whisper-word",
+      "words": 90,
+      "anchored": 90,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 90
+    },
+    {
+      "materialId": "cet4-conv-2",
+      "provider": "faster-whisper-word",
+      "words": 98,
+      "anchored": 97,
+      "interpolated": 1,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 98
+    },
+    {
+      "materialId": "cet4-news-1",
+      "provider": "faster-whisper-word",
+      "words": 47,
+      "anchored": 47,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 47
+    },
+    {
+      "materialId": "cet4-news-2",
+      "provider": "faster-whisper-word",
+      "words": 45,
+      "anchored": 45,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 45
+    },
+    {
+      "materialId": "cet4-news-3",
+      "provider": "faster-whisper-word",
+      "words": 53,
+      "anchored": 53,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 53
+    },
+    {
+      "materialId": "cet4-passage-1",
+      "provider": "faster-whisper-word",
+      "words": 64,
+      "anchored": 63,
+      "interpolated": 1,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 64
+    },
+    {
+      "materialId": "cet4-passage-2",
+      "provider": "faster-whisper-word",
+      "words": 71,
+      "anchored": 71,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 71
+    },
+    {
+      "materialId": "cet4-passage-3",
+      "provider": "faster-whisper-word",
+      "words": 80,
+      "anchored": 80,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 80
+    },
+    {
+      "materialId": "cet6-2022-12-set1-conv-1",
+      "provider": "faster-whisper-word",
+      "words": 318,
+      "anchored": 317,
+      "interpolated": 1,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 318
+    },
+    {
+      "materialId": "cet6-2022-12-set1-conv-2",
+      "provider": "faster-whisper-word",
+      "words": 317,
+      "anchored": 317,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 317
+    },
+    {
+      "materialId": "cet6-2022-12-set1-passage-1",
+      "provider": "faster-whisper-word",
+      "words": 256,
+      "anchored": 256,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 256
+    },
+    {
+      "materialId": "cet6-2022-12-set1-passage-2",
+      "provider": "faster-whisper-word",
+      "words": 257,
+      "anchored": 257,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 257
+    },
+    {
+      "materialId": "cet6-2022-12-set1-recording-1",
+      "provider": "faster-whisper-word",
+      "words": 434,
+      "anchored": 427,
+      "interpolated": 7,
+      "estimated": 0,
+      "previousEstimated": 434,
+      "warning": null
+    },
+    {
+      "materialId": "cet6-2022-12-set1-recording-2",
+      "provider": "faster-whisper-word",
+      "words": 351,
+      "anchored": 351,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 351
+    },
+    {
+      "materialId": "cet6-2022-12-set1-recording-3",
+      "provider": "faster-whisper-word",
+      "words": 428,
+      "anchored": 427,
+      "interpolated": 1,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 428
+    },
+    {
+      "materialId": "deep-sea-microplastics",
+      "provider": "faster-whisper-word",
+      "words": 99,
+      "anchored": 99,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 99
+    },
+    {
+      "materialId": "ielts-library-membership",
+      "provider": "faster-whisper-word",
+      "words": 92,
+      "anchored": 92,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 92
+    },
+    {
+      "materialId": "language-and-memory",
+      "provider": "faster-whisper-word",
+      "words": 88,
+      "anchored": 88,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 88
+    },
+    {
+      "materialId": "museum-night-tour",
+      "provider": "faster-whisper-word",
+      "words": 68,
+      "anchored": 67,
+      "interpolated": 1,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 68
+    },
+    {
+      "materialId": "remote-work-wellbeing",
+      "provider": "faster-whisper-word",
+      "words": 82,
+      "anchored": 82,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 82
+    },
+    {
+      "materialId": "volunteer-reading",
+      "provider": "faster-whisper-word",
+      "words": 51,
+      "anchored": 51,
+      "interpolated": 0,
+      "estimated": 0,
+      "warning": null,
+      "previousEstimated": 0
+    }
+  ],
+  "previousEstimatedWords": 3415,
+  "replacedEstimatedWords": 3415
+}

@@ -1,0 +1,216 @@
+{
+  "id": "cet6-2022-12-set1-conv-1",
+  "source_type": "real",
+  "content_origin": "real_exam",
+  "title": "Conversation One · Dissertation Research",
+  "subtitle": "2022 年 12 月六级第一套 · Section A 长对话",
+  "tag": "真题收录",
+  "level": "CET-6",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "section": "A",
+  "section_label": "Section A 长对话",
+  "category": "长对话",
+  "group_type": "长对话",
+  "topic": "论文研究与选题调整",
+  "scene": "校园学术对话",
+  "accent": "美音 · 真题原声",
+  "difficulty": "真题",
+  "duration": 194.839,
+  "audio_file": "assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-conv-1.m4a",
+  "audio_url": "/assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-conv-1.m4a",
+  "paper_id": "cet6-2022-12-set1",
+  "year": 2022,
+  "month": 12,
+  "set": 1,
+  "transcript": [
+    "How's your dissertation going?",
+    "I'm proofreading my first draft and will submit it to my professor tomorrow.",
+    "Oh, I haven't even started writing mine yet, so I'm really worried about finishing by the end of next semester.",
+    "You mean you haven't even begun yours yet? The final draft is due in five months.",
+    "Of course I've started it, but I can't get to the writing yet as I haven't found enough resources to use, so I'm still researching the topic.",
+    "Maybe the problem is the way you're doing your research.",
+    "I started by talking to my professor about where to look for information.",
+    "And based on that, I found books in the library and a lot of reputable journal articles on the Internet.",
+    "I've tried all that, but don't have enough to write the dissertation as my department's minimum length is 70 pages.",
+    "I think the problem is that my topic isn't viable.",
+    "And honestly, my professor did warn me at the beginning that I might not be able to find enough material.",
+    "But I was so interested in the topic that I didn't let his advice to turn me.",
+    "Well, I suggest you find a new topic.",
+    "After all, our professors are here to guide us, so it's best to listen to them.",
+    "In retrospect, I wish I had listened to him, but I didn't.",
+    "And now I don't want to give up my topic as I've already invested so much time and energy.",
+    "If you're committed to your current topic, maybe you could make some adjustments rather than abandon it completely. What is your topic?",
+    "It's \"Depictions of Femininity and Folklore from the South of the Country\".",
+    "That's pretty narrow. You could find more material if you made the topic broader, maybe by including other kinds of depictions.",
+    "Broadening the topic is a great idea. I'll start by including folklore from other regions of the country."
+  ],
+  "sentence_timings": [
+    {
+      "start": 2.65,
+      "end": 4.77
+    },
+    {
+      "start": 4.87,
+      "end": 9.83
+    },
+    {
+      "start": 9.93,
+      "end": 17.48
+    },
+    {
+      "start": 17.58,
+      "end": 22.96
+    },
+    {
+      "start": 23.06,
+      "end": 32.3
+    },
+    {
+      "start": 32.4,
+      "end": 35.58
+    },
+    {
+      "start": 35.68,
+      "end": 40.22
+    },
+    {
+      "start": 40.32,
+      "end": 47.38
+    },
+    {
+      "start": 47.48,
+      "end": 56.16
+    },
+    {
+      "start": 56.26,
+      "end": 60.28
+    },
+    {
+      "start": 60.38,
+      "end": 67.12
+    },
+    {
+      "start": 67.22,
+      "end": 72.41
+    },
+    {
+      "start": 72.51,
+      "end": 75.19
+    },
+    {
+      "start": 75.29,
+      "end": 80.47
+    },
+    {
+      "start": 80.57,
+      "end": 85.51
+    },
+    {
+      "start": 85.61,
+      "end": 91.43
+    },
+    {
+      "start": 91.53,
+      "end": 99.79
+    },
+    {
+      "start": 99.89,
+      "end": 104.94
+    },
+    {
+      "start": 105.04,
+      "end": 113.3
+    },
+    {
+      "start": 113.4,
+      "end": 119.52
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet6-2022-12-set1-conv-1-q1",
+      "number": 1,
+      "type": "细节理解",
+      "stem": "What does the woman say about her dissertation?",
+      "options": [
+        "She hasn't started writing it.",
+        "She hasn't decided on a topic.",
+        "She is proofreading the first draft.",
+        "She is working on the references."
+      ],
+      "answer": 0,
+      "evidence": 2,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-conv-1-q2",
+      "number": 2,
+      "type": "细节理解",
+      "stem": "What does the man say about his professor?",
+      "options": [
+        "He lent many books to the man for reference.",
+        "He offered the man advice on resource hunting.",
+        "He published a lot in a number of reputable journals.",
+        "He told the man to be selective when using e-resources."
+      ],
+      "answer": 1,
+      "evidence": 6,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-conv-1-q3",
+      "number": 3,
+      "type": "细节理解",
+      "stem": "What does the woman say about her professor?",
+      "options": [
+        "He didn't think her dissertation topic viable.",
+        "He wasn't interested in her dissertation topic.",
+        "He didn't want her to rush through her dissertation.",
+        "He wasn't specific about the length of her dissertation."
+      ],
+      "answer": 0,
+      "evidence": 10,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-conv-1-q4",
+      "number": 4,
+      "type": "细节理解",
+      "stem": "What do we learn the woman will do to complete her dissertation?",
+      "options": [
+        "Change her research methodology.",
+        "Narrow down her dissertation topic.",
+        "Consult her professor more.",
+        "Follow the man's advice."
+      ],
+      "answer": 3,
+      "evidence": 19,
+      "points": 7.1,
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "dissertation",
+      "ipa": "/ˌdɪsərˈteɪʃən/",
+      "meaning": "n. 学位论文",
+      "sentenceIndex": 1
+    },
+    {
+      "word": "viable",
+      "ipa": "/ˈvaɪəbəl/",
+      "meaning": "adj. 可行的",
+      "sentenceIndex": 9
+    },
+    {
+      "word": "folklore",
+      "ipa": "/ˈfoʊklɔːr/",
+      "meaning": "n. 民俗；民间传说",
+      "sentenceIndex": 17
+    }
+  ]
+}

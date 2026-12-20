@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="听点：把四六级精听拆成一条能走完的六步流程。盲听、定位卡点、原文精听、循环跟读、遮原文复听、生成复盘卡。"
+    />
+    <title>听点 TINGDIAN · 四六级精听助手</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand-block">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div>
+            <div class="brand-name">听点 <span>TINGDIAN</span></div>
+            <div class="brand-subtitle">四六级听力精听助手</div>
+          </div>
+        </div>
+
+        <button class="session-title" id="sessionTitle" type="button" data-action="open-material-library" title="打开听力材料库"></button>
+
+        <div class="top-actions">
+          <button class="top-btn" id="profileBtn" type="button"></button>
+          <button class="top-btn" id="historyBtn" type="button"></button>
+          <button class="top-btn" id="wordbookBtn" type="button"></button>
+          <button class="top-btn primary" id="importBtn" type="button"></button>
+        </div>
+      </header>
+
+      <nav class="stepper-wrap" aria-label="六步训练流程">
+        <div class="mode-switch" id="modeSwitch" aria-label="练习模式">
+          <button type="button" data-action="set-mode" data-mode="practice">专项自由练</button>
+          <button type="button" data-action="set-mode" data-mode="exam">考场模拟</button>
+        </div>
+        <div class="stepper" id="stepper"></div>
+        <div class="session-clock" id="sessionClock" aria-label="本次训练用时"></div>
+      </nav>
+
+      <main class="workspace">
+        <aside class="panel left-panel" id="leftPanel" aria-label="题目与训练导航"></aside>
+        <section class="center-stage" id="centerStage" aria-label="播放器与原文"></section>
+        <aside class="panel right-panel" id="rightPanel" aria-label="当前步骤拆解与操作"></aside>
+      </main>
+    </div>
+
+    <div id="modalRoot"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <audio id="audioEl" preload="auto"></audio>
+
+    <script src="app.js"></script>
+  </body>
+</html>

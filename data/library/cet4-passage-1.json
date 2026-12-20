@@ -1,0 +1,1988 @@
+{
+  "id": "cet4-passage-1",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "title": "Passage One · 睡眠与记忆",
+  "subtitle": "2025 年 12 月四级第一套 · Section C 听力篇章",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "C",
+  "section_label": "Section C 听力篇章",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "睡眠与学习记忆",
+  "scene": "科普说明",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 28.375,
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-passage-1.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "Many students stay up late before an exam, believing that extra study hours will improve their scores.",
+      "start": 0.0,
+      "end": 6.02,
+      "ipa": "/ˈmɛn·i ˈstud·ənts ˈsteɪ ˈʌp ˈleɪt bɪf·ˈɔr ˈæn ɪɡ·ˈzæm bɪl·ˈiv·ɪŋ ˈðæt ˈɛkst·rə ˈstʌd·i ˈaʊ·ɚz ˈwɪl ˌɪmp·ˈruv ˈðɛr ˈskɔrz/",
+      "syllables": [
+        "ˈmɛn·i",
+        "ˈstud·ənts",
+        "ˈsteɪ",
+        "ˈʌp",
+        "ˈleɪt",
+        "bɪf·ˈɔr",
+        "ˈæn",
+        "ɪɡ·ˈzæm",
+        "bɪl·ˈiv·ɪŋ",
+        "ˈðæt",
+        "ˈɛkst·rə",
+        "ˈstʌd·i",
+        "ˈaʊ·ɚz",
+        "ˈwɪl",
+        "ˌɪmp·ˈruv",
+        "ˈðɛr",
+        "ˈskɔrz"
+      ],
+      "stress": [
+        "ˈmɛn·i",
+        "ˈstud·ənts",
+        "ˈsteɪ",
+        "ˈʌp",
+        "ˈleɪt",
+        "bɪf·ˈɔr",
+        "ˈæn",
+        "ɪɡ·ˈzæm",
+        "bɪl·ˈiv·ɪŋ",
+        "ˈðæt",
+        "ˈɛkst·rə",
+        "ˈstʌd·i",
+        "ˈaʊ·ɚz",
+        "ˈwɪl",
+        "ˌɪmp·ˈruv",
+        "ˈðɛr",
+        "ˈskɔrz"
+      ],
+      "soundPoints": [
+        "stay + up：stay 的词尾辅音接到 up 的开头元音上，两个词之间不留停顿。 stay / up → 词尾辅音滑动到下一词",
+        "an + exam：an 的词尾辅音接到 exam 的开头元音上，两个词之间不留停顿。 an / exam → 词尾辅音滑动到下一词",
+        "believing + that：that 是常见功能词，在自然语流里通常轻读，元音中心化。 that 弱化为 /ə/ 或 /ɪ/",
+        "will + improve：will 的词尾辅音接到 improve 的开头元音上，两个词之间不留停顿。 will / improve → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/mɛn·i stud·ənts steɪ ʌp leɪt bɪf·ɔr æn ɪɡ·zæm bɪl·iv·ɪŋ ðæt ɛkst·rə stʌd·i aʊ·ɚz wɪl ɪmp·ruv ðɛr skɔrz/",
+        "actual": "/mɛn·i stud·ənts steɪ‿ʌp leɪt bɪf·ɔr æn‿ɪɡ·zæm bɪl·iv·ɪŋ‿ðæt ɛkst·rə stʌd·i aʊ·ɚz wɪl‿ɪmp·ruv ðɛr skɔrz/"
+      },
+      "annotations": [
+        {
+          "title": "stay + up",
+          "type": "辅音+元音连读",
+          "desc": "stay 的词尾辅音接到 up 的开头元音上，两个词之间不留停顿。",
+          "sound": "stay / up → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a0",
+          "uid": "cet4-passage-1:0:0",
+          "after": "stay",
+          "afterIndex": 2
+        },
+        {
+          "title": "an + exam",
+          "type": "辅音+元音连读",
+          "desc": "an 的词尾辅音接到 exam 的开头元音上，两个词之间不留停顿。",
+          "sound": "an / exam → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a1",
+          "uid": "cet4-passage-1:0:1",
+          "after": "an",
+          "afterIndex": 6
+        },
+        {
+          "title": "believing + that",
+          "type": "功能词弱读",
+          "desc": "that 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "that 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-1-a2",
+          "uid": "cet4-passage-1:0:2",
+          "after": "believing",
+          "afterIndex": 8
+        },
+        {
+          "title": "will + improve",
+          "type": "辅音+元音连读",
+          "desc": "will 的词尾辅音接到 improve 的开头元音上，两个词之间不留停顿。",
+          "sound": "will / improve → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a3",
+          "uid": "cet4-passage-1:0:3",
+          "after": "will",
+          "afterIndex": 13
+        }
+      ],
+      "vocab": [
+        {
+          "word": "participant",
+          "ipa": "/pɑːrˈtɪsɪpənt/",
+          "meaning": "n. 参与者"
+        }
+      ],
+      "words": [
+        {
+          "word": "Many",
+          "normalized": "many",
+          "start": 0.0,
+          "end": 0.28,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "students",
+          "normalized": "students",
+          "start": 0.28,
+          "end": 0.68,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "stay",
+          "normalized": "stay",
+          "start": 0.68,
+          "end": 1.08,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "up",
+          "normalized": "up",
+          "start": 1.08,
+          "end": 1.3,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "late",
+          "normalized": "late",
+          "start": 1.3,
+          "end": 1.48,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "before",
+          "normalized": "before",
+          "start": 1.48,
+          "end": 1.88,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "an",
+          "normalized": "an",
+          "start": 1.88,
+          "end": 2.08,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "exam",
+          "normalized": "exam",
+          "start": 2.08,
+          "end": 2.44,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "believing",
+          "normalized": "believing",
+          "start": 3.0,
+          "end": 3.34,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 3.34,
+          "end": 3.68,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "extra",
+          "normalized": "extra",
+          "start": 3.68,
+          "end": 3.86,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "study",
+          "normalized": "study",
+          "start": 3.86,
+          "end": 4.36,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "hours",
+          "normalized": "hours",
+          "start": 4.36,
+          "end": 4.76,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "will",
+          "normalized": "will",
+          "start": 4.76,
+          "end": 5.02,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "improve",
+          "normalized": "improve",
+          "start": 5.02,
+          "end": 5.3,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "their",
+          "normalized": "their",
+          "start": 5.3,
+          "end": 5.64,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "scores",
+          "normalized": "scores",
+          "start": 5.64,
+          "end": 6.02,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "However, a recent study suggests that sleep is just as important as review.",
+      "start": 7.24,
+      "end": 12.44,
+      "ipa": "/ˌhaʊ·ˈɛv·ɚ ə ˈris·ənt ˈstʌd·i sədʒ·ˈɛsts ˈðæt ˈslip ˈɪz ˈdʒʌst ˈæz ˌɪm·ˈpɔr·tənt ˈæz ˌriv·ˈju/",
+      "syllables": [
+        "ˌhaʊ·ˈɛv·ɚ",
+        "ə",
+        "ˈris·ənt",
+        "ˈstʌd·i",
+        "sədʒ·ˈɛsts",
+        "ˈðæt",
+        "ˈslip",
+        "ˈɪz",
+        "ˈdʒʌst",
+        "ˈæz",
+        "ˌɪm·ˈpɔr·tənt",
+        "ˈæz",
+        "ˌriv·ˈju"
+      ],
+      "stress": [
+        "ˌhaʊ·ˈɛv·ɚ",
+        "ˈris·ənt",
+        "ˈstʌd·i",
+        "sədʒ·ˈɛsts",
+        "ˈðæt",
+        "ˈslip",
+        "ˈɪz",
+        "ˈdʒʌst",
+        "ˈæz",
+        "ˌɪm·ˈpɔr·tənt",
+        "ˈæz",
+        "ˌriv·ˈju"
+      ],
+      "soundPoints": [
+        "however + a：however 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 however / a → 词尾辅音滑动到下一词",
+        "suggests + that：that 是常见功能词，在自然语流里通常轻读，元音中心化。 that 弱化为 /ə/ 或 /ɪ/",
+        "sleep + is：sleep 的词尾辅音接到 is 的开头元音上，两个词之间不留停顿。 sleep / is → 词尾辅音滑动到下一词",
+        "just + as：just 的词尾辅音接到 as 的开头元音上，两个词之间不留停顿。 just / as → 词尾辅音滑动到下一词",
+        "important + as：important 的词尾辅音接到 as 的开头元音上，两个词之间不留停顿。 important / as → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/haʊ·ɛv·ɚ ə ris·ənt stʌd·i sədʒ·ɛsts ðæt slip ɪz dʒʌst æz ɪm·pɔr·tənt æz riv·ju/",
+        "actual": "/haʊ·ɛv·ɚ‿ə ris·ənt stʌd·i sədʒ·ɛsts‿ðæt slip‿ɪz dʒʌst‿æz ɪm·pɔr·tənt‿æz riv·ju/"
+      },
+      "annotations": [
+        {
+          "title": "however + a",
+          "type": "辅音+元音连读",
+          "desc": "however 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "however / a → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a0",
+          "uid": "cet4-passage-1:1:0",
+          "after": "however",
+          "afterIndex": 0
+        },
+        {
+          "title": "suggests + that",
+          "type": "功能词弱读",
+          "desc": "that 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "that 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-1-a1",
+          "uid": "cet4-passage-1:1:1",
+          "after": "suggests",
+          "afterIndex": 4
+        },
+        {
+          "title": "sleep + is",
+          "type": "辅音+元音连读",
+          "desc": "sleep 的词尾辅音接到 is 的开头元音上，两个词之间不留停顿。",
+          "sound": "sleep / is → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a2",
+          "uid": "cet4-passage-1:1:2",
+          "after": "sleep",
+          "afterIndex": 6
+        },
+        {
+          "title": "just + as",
+          "type": "辅音+元音连读",
+          "desc": "just 的词尾辅音接到 as 的开头元音上，两个词之间不留停顿。",
+          "sound": "just / as → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a3",
+          "uid": "cet4-passage-1:1:3",
+          "after": "just",
+          "afterIndex": 8
+        },
+        {
+          "title": "important + as",
+          "type": "辅音+元音连读",
+          "desc": "important 的词尾辅音接到 as 的开头元音上，两个词之间不留停顿。",
+          "sound": "important / as → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a4",
+          "uid": "cet4-passage-1:1:4",
+          "after": "important",
+          "afterIndex": 10
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "However",
+          "normalized": "however",
+          "start": 7.24,
+          "end": 7.92,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 8.5,
+          "end": 8.72,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "recent",
+          "normalized": "recent",
+          "start": 8.72,
+          "end": 8.98,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "study",
+          "normalized": "study",
+          "start": 8.98,
+          "end": 9.36,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "suggests",
+          "normalized": "suggests",
+          "start": 9.36,
+          "end": 9.92,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 9.92,
+          "end": 10.3,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "sleep",
+          "normalized": "sleep",
+          "start": 10.3,
+          "end": 10.56,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 10.56,
+          "end": 10.86,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "just",
+          "normalized": "just",
+          "start": 10.86,
+          "end": 11.08,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "as",
+          "normalized": "as",
+          "start": 11.08,
+          "end": 11.3,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "important",
+          "normalized": "important",
+          "start": 11.3,
+          "end": 11.62,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "as",
+          "normalized": "as",
+          "start": 11.62,
+          "end": 12.04,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "review",
+          "normalized": "review",
+          "start": 12.04,
+          "end": 12.44,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "Participants who slept for seven hours after learning new material remembered twenty percent more the next day than those who stayed awake.",
+      "start": 14.2,
+      "end": 21.3,
+      "ipa": "/pɑr·ˈtɪs·əp·ənts ˈhu ˈslɛpt ˈfɔr ˈsɛv·ən ˈaʊ·ɚz ˈæf·tɚ ˈlɝn·ɪŋ ˈnu mət·ˈɪr·i·əl rɪm·ˈɛm·bɚd ˈtwɛn·ti pɚs·ˈɛnt ˈmɔr ðə ˈnɛkst ˈdeɪ ˈðæn ˈðoʊz ˈhu ˈsteɪd əw·ˈeɪk/",
+      "syllables": [
+        "pɑr·ˈtɪs·əp·ənts",
+        "ˈhu",
+        "ˈslɛpt",
+        "ˈfɔr",
+        "ˈsɛv·ən",
+        "ˈaʊ·ɚz",
+        "ˈæf·tɚ",
+        "ˈlɝn·ɪŋ",
+        "ˈnu",
+        "mət·ˈɪr·i·əl",
+        "rɪm·ˈɛm·bɚd",
+        "ˈtwɛn·ti",
+        "pɚs·ˈɛnt",
+        "ˈmɔr",
+        "ðə",
+        "ˈnɛkst",
+        "ˈdeɪ",
+        "ˈðæn",
+        "ˈðoʊz",
+        "ˈhu",
+        "ˈsteɪd",
+        "əw·ˈeɪk"
+      ],
+      "stress": [
+        "pɑr·ˈtɪs·əp·ənts",
+        "ˈhu",
+        "ˈslɛpt",
+        "ˈfɔr",
+        "ˈsɛv·ən",
+        "ˈaʊ·ɚz",
+        "ˈæf·tɚ",
+        "ˈlɝn·ɪŋ",
+        "ˈnu",
+        "mət·ˈɪr·i·əl",
+        "rɪm·ˈɛm·bɚd",
+        "ˈtwɛn·ti",
+        "pɚs·ˈɛnt",
+        "ˈmɔr",
+        "ˈnɛkst",
+        "ˈdeɪ",
+        "ˈðæn",
+        "ˈðoʊz",
+        "ˈhu",
+        "ˈsteɪd",
+        "əw·ˈeɪk"
+      ],
+      "soundPoints": [
+        "slept + for：for 是常见功能词，在自然语流里通常轻读，元音中心化。 for 弱化为 /ə/ 或 /ɪ/",
+        "hours + after：hours 的词尾辅音接到 after 的开头元音上，两个词之间不留停顿。 hours / after → 词尾辅音滑动到下一词",
+        "more + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "stayed + awake：stayed 的词尾辅音接到 awake 的开头元音上，两个词之间不留停顿。 stayed / awake → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/pɑr·tɪs·əp·ənts hu slɛpt fɔr sɛv·ən aʊ·ɚz æf·tɚ lɝn·ɪŋ nu mət·ɪr·i·əl rɪm·ɛm·bɚd twɛn·ti pɚs·ɛnt mɔr ðə nɛkst deɪ ðæn ðoʊz hu steɪd əw·eɪk/",
+        "actual": "/pɑr·tɪs·əp·ənts hu slɛpt‿fɔr sɛv·ən aʊ·ɚz‿æf·tɚ lɝn·ɪŋ nu mət·ɪr·i·əl rɪm·ɛm·bɚd twɛn·ti pɚs·ɛnt mɔr‿ðə nɛkst deɪ ðæn ðoʊz hu steɪd‿əw·eɪk/"
+      },
+      "annotations": [
+        {
+          "title": "slept + for",
+          "type": "功能词弱读",
+          "desc": "for 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "for 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-1-a0",
+          "uid": "cet4-passage-1:2:0",
+          "after": "slept",
+          "afterIndex": 2
+        },
+        {
+          "title": "hours + after",
+          "type": "辅音+元音连读",
+          "desc": "hours 的词尾辅音接到 after 的开头元音上，两个词之间不留停顿。",
+          "sound": "hours / after → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a1",
+          "uid": "cet4-passage-1:2:1",
+          "after": "hours",
+          "afterIndex": 5
+        },
+        {
+          "title": "more + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-1-a2",
+          "uid": "cet4-passage-1:2:2",
+          "after": "more",
+          "afterIndex": 13
+        },
+        {
+          "title": "stayed + awake",
+          "type": "辅音+元音连读",
+          "desc": "stayed 的词尾辅音接到 awake 的开头元音上，两个词之间不留停顿。",
+          "sound": "stayed / awake → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a3",
+          "uid": "cet4-passage-1:2:3",
+          "after": "stayed",
+          "afterIndex": 20
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Participants",
+          "normalized": "participants",
+          "start": 14.2,
+          "end": 14.22,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "who",
+          "normalized": "who",
+          "start": 14.2,
+          "end": 14.7,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "slept",
+          "normalized": "slept",
+          "start": 14.7,
+          "end": 15.0,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 15.0,
+          "end": 15.3,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "seven",
+          "normalized": "seven",
+          "start": 15.3,
+          "end": 15.58,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "hours",
+          "normalized": "hours",
+          "start": 15.58,
+          "end": 15.96,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "after",
+          "normalized": "after",
+          "start": 15.96,
+          "end": 16.32,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "learning",
+          "normalized": "learning",
+          "start": 16.32,
+          "end": 16.68,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "new",
+          "normalized": "new",
+          "start": 16.68,
+          "end": 16.98,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "material",
+          "normalized": "material",
+          "start": 16.98,
+          "end": 17.42,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "remembered",
+          "normalized": "remembered",
+          "start": 17.42,
+          "end": 17.92,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "twenty",
+          "normalized": "twenty",
+          "start": 17.92,
+          "end": 17.94,
+          "sentence_index": 2,
+          "source": "asr-interpolated",
+          "matched": false,
+          "exact_match": false,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "percent",
+          "normalized": "percent",
+          "start": 17.92,
+          "end": 18.38,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": false,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "more",
+          "normalized": "more",
+          "start": 18.94,
+          "end": 19.18,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 19.18,
+          "end": 19.38,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "next",
+          "normalized": "next",
+          "start": 19.38,
+          "end": 19.6,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "day",
+          "normalized": "day",
+          "start": 19.6,
+          "end": 19.92,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "than",
+          "normalized": "than",
+          "start": 19.92,
+          "end": 20.12,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "those",
+          "normalized": "those",
+          "start": 20.12,
+          "end": 20.32,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "who",
+          "normalized": "who",
+          "start": 20.32,
+          "end": 20.58,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "stayed",
+          "normalized": "stayed",
+          "start": 20.58,
+          "end": 20.82,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "awake",
+          "normalized": "awake",
+          "start": 20.82,
+          "end": 21.3,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "Researchers explain that sleep helps the brain organize and store new information.",
+      "start": 22.3,
+      "end": 27.22,
+      "ipa": "/ˈris·ɚtʃ·ɚz ɪksp·ˈleɪn ˈðæt ˈslip ˈhɛlps ðə ˈbreɪn ˈɔr·ɡən·ˌaɪz ənd ˈstɔr ˈnu ˌɪn·fɚm·ˈeɪʃ·ən/",
+      "syllables": [
+        "ˈris·ɚtʃ·ɚz",
+        "ɪksp·ˈleɪn",
+        "ˈðæt",
+        "ˈslip",
+        "ˈhɛlps",
+        "ðə",
+        "ˈbreɪn",
+        "ˈɔr·ɡən·ˌaɪz",
+        "ənd",
+        "ˈstɔr",
+        "ˈnu",
+        "ˌɪn·fɚm·ˈeɪʃ·ən"
+      ],
+      "stress": [
+        "ˈris·ɚtʃ·ɚz",
+        "ɪksp·ˈleɪn",
+        "ˈðæt",
+        "ˈslip",
+        "ˈhɛlps",
+        "ˈbreɪn",
+        "ˈɔr·ɡən·ˌaɪz",
+        "ˈstɔr",
+        "ˈnu",
+        "ˌɪn·fɚm·ˈeɪʃ·ən"
+      ],
+      "soundPoints": [
+        "researchers + explain：researchers 的词尾辅音接到 explain 的开头元音上，两个词之间不留停顿。 researchers / explain → 词尾辅音滑动到下一词",
+        "helps + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "brain + organize：brain 的词尾辅音接到 organize 的开头元音上，两个词之间不留停顿。 brain / organize → 词尾辅音滑动到下一词",
+        "new + information：new 的词尾辅音接到 information 的开头元音上，两个词之间不留停顿。 new / information → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ris·ɚtʃ·ɚz ɪksp·leɪn ðæt slip hɛlps ðə breɪn ɔr·ɡən·aɪz ənd stɔr nu ɪn·fɚm·eɪʃ·ən/",
+        "actual": "/ris·ɚtʃ·ɚz‿ɪksp·leɪn ðæt slip hɛlps‿ðə breɪn‿ɔr·ɡən·aɪz ənd stɔr nu‿ɪn·fɚm·eɪʃ·ən/"
+      },
+      "annotations": [
+        {
+          "title": "researchers + explain",
+          "type": "辅音+元音连读",
+          "desc": "researchers 的词尾辅音接到 explain 的开头元音上，两个词之间不留停顿。",
+          "sound": "researchers / explain → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a0",
+          "uid": "cet4-passage-1:3:0",
+          "after": "researchers",
+          "afterIndex": 0
+        },
+        {
+          "title": "helps + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-1-a1",
+          "uid": "cet4-passage-1:3:1",
+          "after": "helps",
+          "afterIndex": 4
+        },
+        {
+          "title": "brain + organize",
+          "type": "辅音+元音连读",
+          "desc": "brain 的词尾辅音接到 organize 的开头元音上，两个词之间不留停顿。",
+          "sound": "brain / organize → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a2",
+          "uid": "cet4-passage-1:3:2",
+          "after": "brain",
+          "afterIndex": 6
+        },
+        {
+          "title": "new + information",
+          "type": "辅音+元音连读",
+          "desc": "new 的词尾辅音接到 information 的开头元音上，两个词之间不留停顿。",
+          "sound": "new / information → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-1-a3",
+          "uid": "cet4-passage-1:3:3",
+          "after": "new",
+          "afterIndex": 10
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Researchers",
+          "normalized": "researchers",
+          "start": 22.3,
+          "end": 23.14,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "explain",
+          "normalized": "explain",
+          "start": 23.14,
+          "end": 23.78,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 23.78,
+          "end": 24.1,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "sleep",
+          "normalized": "sleep",
+          "start": 24.1,
+          "end": 24.32,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "helps",
+          "normalized": "helps",
+          "start": 24.32,
+          "end": 24.72,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 24.72,
+          "end": 25.0,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "brain",
+          "normalized": "brain",
+          "start": 25.0,
+          "end": 25.24,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "organize",
+          "normalized": "organize",
+          "start": 25.24,
+          "end": 25.7,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 25.7,
+          "end": 26.1,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "store",
+          "normalized": "store",
+          "start": 26.1,
+          "end": 26.34,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "new",
+          "normalized": "new",
+          "start": 26.34,
+          "end": 26.62,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "information",
+          "normalized": "information",
+          "start": 26.62,
+          "end": 27.22,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q16",
+      "number": 16,
+      "type": "观点细节",
+      "question_type": "观点细节",
+      "stem": "What do many students believe before an exam?",
+      "options": [
+        "Extra study hours will improve their scores",
+        "Sleep is more useful than review",
+        "Review should be stopped",
+        "Exams are impossible to prepare for"
+      ],
+      "answer": 0,
+      "evidence": 0,
+      "points": 14.2,
+      "explanation": "believing that 后的内容就是许多学生考前熬夜所相信的观点。",
+      "replacements": [],
+      "signals": [
+        "believing that",
+        "extra study hours"
+      ],
+      "traps": [
+        "原词陷阱",
+        "行动错位"
+      ],
+      "option_analysis": [
+        "正确：额外学习会提高成绩",
+        "把研究者观点套给学生",
+        "与文章建议相反",
+        "无中生有"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q17",
+      "number": 17,
+      "type": "研究结论",
+      "question_type": "研究结论",
+      "stem": "What does the recent study suggest?",
+      "options": [
+        "Review is unnecessary",
+        "Sleep is just as important as review",
+        "Studying all night works better",
+        "Sleep only matters after an exam"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "points": 14.2,
+      "explanation": "However 转折后的研究结论是睡眠和复习同样重要。",
+      "replacements": [],
+      "signals": [
+        "However",
+        "just as important as"
+      ],
+      "traps": [
+        "因果倒置"
+      ],
+      "option_analysis": [
+        "与原文相反",
+        "正确：睡眠和复习同样重要",
+        "与实验结论相反",
+        "时间范围偷换"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q18",
+      "number": 18,
+      "type": "机制细节",
+      "question_type": "机制细节",
+      "stem": "How does sleep help the brain according to researchers?",
+      "options": [
+        "It removes exam stress completely",
+        "It organizes and stores new information",
+        "It replaces the need for review",
+        "It makes students study faster"
+      ],
+      "answer": 1,
+      "evidence": 3,
+      "points": 14.2,
+      "explanation": "结尾解释睡眠帮助大脑整理并储存新信息。",
+      "replacements": [],
+      "signals": [
+        "helps the brain",
+        "organize and store"
+      ],
+      "traps": [
+        "范围扩大",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "完全消除压力过于绝对",
+        "正确：整理并储存新信息",
+        "不能替代复习",
+        "学习速度原文未提"
+      ],
+      "enrichment_provider": "curated"
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "participant",
+      "word": "participant",
+      "ipa": "/pɑːrˈtɪsɪpənt/",
+      "meaning": "n. 参与者",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "words": [
+    {
+      "word": "Many",
+      "normalized": "many",
+      "start": 0.0,
+      "end": 0.28,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "students",
+      "normalized": "students",
+      "start": 0.28,
+      "end": 0.68,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "stay",
+      "normalized": "stay",
+      "start": 0.68,
+      "end": 1.08,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "up",
+      "normalized": "up",
+      "start": 1.08,
+      "end": 1.3,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "late",
+      "normalized": "late",
+      "start": 1.3,
+      "end": 1.48,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "before",
+      "normalized": "before",
+      "start": 1.48,
+      "end": 1.88,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "an",
+      "normalized": "an",
+      "start": 1.88,
+      "end": 2.08,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "exam",
+      "normalized": "exam",
+      "start": 2.08,
+      "end": 2.44,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "believing",
+      "normalized": "believing",
+      "start": 3.0,
+      "end": 3.34,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 3.34,
+      "end": 3.68,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "extra",
+      "normalized": "extra",
+      "start": 3.68,
+      "end": 3.86,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "study",
+      "normalized": "study",
+      "start": 3.86,
+      "end": 4.36,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "hours",
+      "normalized": "hours",
+      "start": 4.36,
+      "end": 4.76,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "will",
+      "normalized": "will",
+      "start": 4.76,
+      "end": 5.02,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "improve",
+      "normalized": "improve",
+      "start": 5.02,
+      "end": 5.3,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "their",
+      "normalized": "their",
+      "start": 5.3,
+      "end": 5.64,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "scores",
+      "normalized": "scores",
+      "start": 5.64,
+      "end": 6.02,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "However",
+      "normalized": "however",
+      "start": 7.24,
+      "end": 7.92,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 8.5,
+      "end": 8.72,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "recent",
+      "normalized": "recent",
+      "start": 8.72,
+      "end": 8.98,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "study",
+      "normalized": "study",
+      "start": 8.98,
+      "end": 9.36,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "suggests",
+      "normalized": "suggests",
+      "start": 9.36,
+      "end": 9.92,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 9.92,
+      "end": 10.3,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "sleep",
+      "normalized": "sleep",
+      "start": 10.3,
+      "end": 10.56,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 10.56,
+      "end": 10.86,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "just",
+      "normalized": "just",
+      "start": 10.86,
+      "end": 11.08,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "as",
+      "normalized": "as",
+      "start": 11.08,
+      "end": 11.3,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "important",
+      "normalized": "important",
+      "start": 11.3,
+      "end": 11.62,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "as",
+      "normalized": "as",
+      "start": 11.62,
+      "end": 12.04,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "review",
+      "normalized": "review",
+      "start": 12.04,
+      "end": 12.44,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Participants",
+      "normalized": "participants",
+      "start": 14.2,
+      "end": 14.22,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "who",
+      "normalized": "who",
+      "start": 14.2,
+      "end": 14.7,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "slept",
+      "normalized": "slept",
+      "start": 14.7,
+      "end": 15.0,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 15.0,
+      "end": 15.3,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "seven",
+      "normalized": "seven",
+      "start": 15.3,
+      "end": 15.58,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "hours",
+      "normalized": "hours",
+      "start": 15.58,
+      "end": 15.96,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "after",
+      "normalized": "after",
+      "start": 15.96,
+      "end": 16.32,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "learning",
+      "normalized": "learning",
+      "start": 16.32,
+      "end": 16.68,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "new",
+      "normalized": "new",
+      "start": 16.68,
+      "end": 16.98,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "material",
+      "normalized": "material",
+      "start": 16.98,
+      "end": 17.42,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "remembered",
+      "normalized": "remembered",
+      "start": 17.42,
+      "end": 17.92,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "twenty",
+      "normalized": "twenty",
+      "start": 17.92,
+      "end": 17.94,
+      "sentence_index": 2,
+      "source": "asr-interpolated",
+      "matched": false,
+      "exact_match": false,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "percent",
+      "normalized": "percent",
+      "start": 17.92,
+      "end": 18.38,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": false,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "more",
+      "normalized": "more",
+      "start": 18.94,
+      "end": 19.18,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 19.18,
+      "end": 19.38,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "next",
+      "normalized": "next",
+      "start": 19.38,
+      "end": 19.6,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "day",
+      "normalized": "day",
+      "start": 19.6,
+      "end": 19.92,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "than",
+      "normalized": "than",
+      "start": 19.92,
+      "end": 20.12,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "those",
+      "normalized": "those",
+      "start": 20.12,
+      "end": 20.32,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "who",
+      "normalized": "who",
+      "start": 20.32,
+      "end": 20.58,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "stayed",
+      "normalized": "stayed",
+      "start": 20.58,
+      "end": 20.82,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "awake",
+      "normalized": "awake",
+      "start": 20.82,
+      "end": 21.3,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Researchers",
+      "normalized": "researchers",
+      "start": 22.3,
+      "end": 23.14,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "explain",
+      "normalized": "explain",
+      "start": 23.14,
+      "end": 23.78,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 23.78,
+      "end": 24.1,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "sleep",
+      "normalized": "sleep",
+      "start": 24.1,
+      "end": 24.32,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "helps",
+      "normalized": "helps",
+      "start": 24.32,
+      "end": 24.72,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 24.72,
+      "end": 25.0,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "brain",
+      "normalized": "brain",
+      "start": 25.0,
+      "end": 25.24,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "organize",
+      "normalized": "organize",
+      "start": 25.24,
+      "end": 25.7,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 25.7,
+      "end": 26.1,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "store",
+      "normalized": "store",
+      "start": 26.1,
+      "end": 26.34,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "new",
+      "normalized": "new",
+      "start": 26.34,
+      "end": 26.62,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "information",
+      "normalized": "information",
+      "start": 26.62,
+      "end": 27.22,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "status": "ready",
+    "version": 2,
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 64,
+        "anchored_count": 63,
+        "interpolated_count": 1,
+        "updated_at": "2026-12-20T10:39:30Z"
+      },
+      "phonetics": {
+        "status": "ready",
+        "provider": "cmudict+rule",
+        "coverage_percent": 100,
+        "known_words": 64,
+        "total_words": 64,
+        "updated_at": "2026-12-19T12:55:30Z"
+      },
+      "enrichment": {
+        "status": "ready",
+        "provider": "curated",
+        "question_count": 3,
+        "updated_at": "2026-12-19T12:55:30Z"
+      }
+    },
+    "warnings": [],
+    "completed_at": "2026-12-19T12:55:30Z",
+    "builder": "scripts/build_library.py"
+  }
+}

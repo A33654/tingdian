@@ -1,0 +1,117 @@
+{
+  "id": "ielts-library-membership",
+  "title": "Library Membership · IELTS Scene",
+  "subtitle": "办理城市图书馆会员的场景对话",
+  "level": "IELTS 5.5-6.5",
+  "exam": "IELTS",
+  "exam_label": "雅思听力",
+  "section": "专项",
+  "section_label": "场景专项",
+  "category": "场景对话",
+  "group_type": "日常对话",
+  "topic": "图书馆注册与证件",
+  "scene": "公共服务咨询",
+  "difficulty": "基础",
+  "transcript": [
+    "Good afternoon. I'd like to join the city library. Could you tell me which documents I need?",
+    "You'll need a photo ID and a recent utility bill to prove your address.",
+    "The standard membership is free for students, but there is a small fee if you want to borrow films.",
+    "I'm a full-time student, so I only need books and magazines. How long does it take to activate the card?",
+    "If you complete the form now, you can use it later this afternoon.",
+    "Great, I'll fill it in at the desk."
+  ],
+  "questions": [
+    {
+      "stem": "Which documents does the man need?",
+      "options": [
+        "A student card and a bank letter",
+        "A photo ID and a recent utility bill",
+        "A passport only",
+        "A library form and two photographs"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "type": "细节理解",
+      "traps": []
+    },
+    {
+      "stem": "What is free for a full-time student?",
+      "options": [
+        "Borrowing books and magazines",
+        "Borrowing films",
+        "Using private study rooms",
+        "Printing documents"
+      ],
+      "answer": 0,
+      "evidence": 3,
+      "type": "费用细节",
+      "traps": []
+    },
+    {
+      "stem": "When can the man use the card after filling the form?",
+      "options": [
+        "After one week",
+        "Next month",
+        "Later this afternoon",
+        "Tomorrow morning"
+      ],
+      "answer": 2,
+      "evidence": 4,
+      "type": "时间细节",
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "utility bill",
+      "ipa": "/juːˈtɪləti bɪl/",
+      "meaning": "n. 公用事业账单",
+      "sentenceIndex": 1
+    },
+    {
+      "word": "membership",
+      "ipa": "/ˈmɛmbərʃɪp/",
+      "meaning": "n. 会员资格",
+      "sentenceIndex": 2
+    },
+    {
+      "word": "activate",
+      "ipa": "/ˈæktɪveɪt/",
+      "meaning": "v. 激活；启用",
+      "sentenceIndex": 3
+    }
+  ],
+  "audio_file": "assets/library/originals/ielts-library-membership.wav",
+  "audio_url": "/assets/library/originals/ielts-library-membership.wav",
+  "accent": "美音 · 双人合成演示",
+  "duration": 38.485,
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 7.85
+    },
+    {
+      "start": 8.19,
+      "end": 13.425
+    },
+    {
+      "start": 13.765,
+      "end": 20.53
+    },
+    {
+      "start": 20.87,
+      "end": 29.535
+    },
+    {
+      "start": 29.875,
+      "end": 34.77
+    },
+    {
+      "start": 35.11,
+      "end": 38.485
+    }
+  ],
+  "content_origin": "original",
+  "tag": "系统原创",
+  "source_type": "mock"
+}

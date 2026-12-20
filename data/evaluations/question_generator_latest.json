@@ -1,0 +1,674 @@
+{
+  "generatedAt": "2026-12-19T14:44:22.914759Z",
+  "externalAiEnabled": true,
+  "modes": [
+    "llm"
+  ],
+  "provider": "deepseek",
+  "cases": 4,
+  "requestedPerCase": 4,
+  "requestedTotal": 16,
+  "rawReturned": 16,
+  "validatedCount": 16,
+  "rejectedCount": 0,
+  "finalCount": 16,
+  "acceptanceRate": 100.0,
+  "rejectionRate": 0.0,
+  "avgValidPerCase": 4.0,
+  "details": [
+    {
+      "case": "cet6-2022-12-set1-conv-1",
+      "sentences": 20,
+      "questions": [
+        {
+          "id": "generated-q1",
+          "number": 1,
+          "type": "细节理解",
+          "question_type": "细节理解",
+          "stem": "What does the speaker ask about at the beginning of the conversation?",
+          "options": [
+            "The progress of the dissertation",
+            "The professor's research interests",
+            "The library's opening hours",
+            "The deadline for the final exam"
+          ],
+          "answer": 0,
+          "evidence": 0,
+          "points": 7.1,
+          "explanation": "说话人直接询问“How's your dissertation going?”，即询问论文进展。",
+          "replacements": [],
+          "signals": [
+            "How's",
+            "dissertation going"
+          ],
+          "traps": [
+            "原词陷阱",
+            "无中生有"
+          ],
+          "option_analysis": [
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q2",
+          "number": 2,
+          "type": "细节理解",
+          "question_type": "细节理解",
+          "stem": "How did the speaker begin the research?",
+          "options": [
+            "By reading journal articles online",
+            "By talking to the professor about where to look for information",
+            "By borrowing books from the library",
+            "By choosing a new topic"
+          ],
+          "answer": 1,
+          "evidence": 6,
+          "points": 7.1,
+          "explanation": "目标句明确说“I started by talking to my professor about where to look for information.”",
+          "replacements": [],
+          "signals": [
+            "started by",
+            "talking to my professor"
+          ],
+          "traps": [
+            "原词拼凑",
+            "张冠李戴"
+          ],
+          "option_analysis": [
+            "依据句没有支持该选项。",
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q3",
+          "number": 3,
+          "type": "观点态度",
+          "question_type": "观点态度",
+          "stem": "What does the speaker say about professors?",
+          "options": [
+            "They are too busy to help students",
+            "They should be ignored when choosing topics",
+            "They are here to guide students",
+            "They prefer students to work alone"
+          ],
+          "answer": 2,
+          "evidence": 13,
+          "points": 7.1,
+          "explanation": "目标句指出“our professors are here to guide us”，即教授们是来指导我们的。",
+          "replacements": [],
+          "signals": [
+            "professors",
+            "here to guide us"
+          ],
+          "traps": [
+            "原词陷阱",
+            "反向干扰"
+          ],
+          "option_analysis": [
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q4",
+          "number": 4,
+          "type": "计划行动",
+          "question_type": "计划行动",
+          "stem": "What does the speaker plan to do to broaden the topic?",
+          "options": [
+            "Include folklore from other regions of the country",
+            "Interview professors from other universities",
+            "Focus only on local traditions",
+            "Search for more journal articles online"
+          ],
+          "answer": 0,
+          "evidence": 19,
+          "points": 7.1,
+          "explanation": "目标句明确说“I'll start by including folklore from other regions of the country.”",
+          "replacements": [],
+          "signals": [
+            "Broadening the topic",
+            "including folklore"
+          ],
+          "traps": [
+            "原词拼凑",
+            "范围扩大"
+          ],
+          "option_analysis": [
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        }
+      ],
+      "metrics": {
+        "mode": "llm",
+        "provider": "deepseek",
+        "requested": 4,
+        "raw_count": 4,
+        "validated_count": 4,
+        "rejected_count": 0,
+        "final_count": 4,
+        "fallback_used": false,
+        "target_indices": [
+          0,
+          6,
+          13,
+          19
+        ],
+        "context_sentence_count": 10,
+        "few_shot_count": 3,
+        "prompt_chars": 4624
+      }
+    },
+    {
+      "case": "campus-sustainability",
+      "sentences": 5,
+      "questions": [
+        {
+          "id": "generated-q1",
+          "number": 1,
+          "type": "细节辨认",
+          "question_type": "细节辨认",
+          "stem": "What is the woman asking about at the beginning of the conversation?",
+          "options": [
+            "The location of the science building",
+            "The student office for the campus garden project",
+            "The schedule for Friday afternoon classes",
+            "The volunteer sign-up deadline"
+          ],
+          "answer": 1,
+          "evidence": 0,
+          "points": 7.1,
+          "explanation": "女士开头直接询问这是否是校园花园项目的学生办公室。",
+          "replacements": [],
+          "signals": [
+            "Excuse me",
+            "student office",
+            "campus garden project"
+          ],
+          "traps": [
+            "原词拼凑",
+            "地点混淆"
+          ],
+          "option_analysis": [
+            "依据句没有支持该选项。",
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q2",
+          "number": 2,
+          "type": "目的细节",
+          "question_type": "目的细节",
+          "stem": "What are volunteers needed to do for the campus garden project?",
+          "options": [
+            "Help students grow vegetables on the roof of the science building",
+            "Clean the science building every Friday",
+            "Teach students how to cook vegetables",
+            "Design a new garden for the campus"
+          ],
+          "answer": 0,
+          "evidence": 1,
+          "points": 7.1,
+          "explanation": "男士明确说明需要志愿者帮助学生在科学楼屋顶种菜。",
+          "replacements": [],
+          "signals": [
+            "looking for volunteers",
+            "grow vegetables",
+            "roof of the science building"
+          ],
+          "traps": [
+            "原词陷阱",
+            "范围扩大"
+          ],
+          "option_analysis": [
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q3",
+          "number": 3,
+          "type": "细节辨认",
+          "question_type": "细节辨认",
+          "stem": "What support is offered to students who have no planting experience?",
+          "options": [
+            "They can borrow gardening tools for free",
+            "They are given a book about gardening",
+            "A short training session is offered every Friday afternoon",
+            "They can work alone without any help"
+          ],
+          "answer": 2,
+          "evidence": 3,
+          "points": 7.1,
+          "explanation": "男士说每周五下午提供短期培训，并且有经验的学生会和新手一起工作。",
+          "replacements": [],
+          "signals": [
+            "short training session",
+            "every Friday afternoon",
+            "experienced students work with newcomers"
+          ],
+          "traps": [
+            "原词陷阱",
+            "无中生有"
+          ],
+          "option_analysis": [
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q4",
+          "number": 4,
+          "type": "行为计划",
+          "question_type": "行为计划",
+          "stem": "What does the woman plan to do after the conversation?",
+          "options": [
+            "Sign up for this week and bring two friends",
+            "Wait until next month to join",
+            "Ask her teacher for permission",
+            "Visit the science building roof alone"
+          ],
+          "answer": 0,
+          "evidence": 4,
+          "points": 7.1,
+          "explanation": "女士说她会报名本周的活动，并带两个对园艺感兴趣的朋友。",
+          "replacements": [],
+          "signals": [
+            "sign up for this week",
+            "bring two friends",
+            "interested in gardening"
+          ],
+          "traps": [
+            "原词陷阱",
+            "时间混淆"
+          ],
+          "option_analysis": [
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        }
+      ],
+      "metrics": {
+        "mode": "llm",
+        "provider": "deepseek",
+        "requested": 4,
+        "raw_count": 4,
+        "validated_count": 4,
+        "rejected_count": 0,
+        "final_count": 4,
+        "fallback_used": false,
+        "target_indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "context_sentence_count": 5,
+        "few_shot_count": 3,
+        "prompt_chars": 4123
+      }
+    },
+    {
+      "case": "remote-work-wellbeing",
+      "sentences": 4,
+      "questions": [
+        {
+          "id": "generated-q1",
+          "number": 1,
+          "type": "细节理解",
+          "question_type": "细节理解",
+          "stem": "What did the recent workplace survey find about people who work from home?",
+          "options": [
+            "They often save time on commuting but still feel tired at the end of the day.",
+            "They always feel more energetic than office workers.",
+            "They spend more time commuting than office workers.",
+            "They never feel tired at the end of the day."
+          ],
+          "answer": 0,
+          "evidence": 0,
+          "points": 7.1,
+          "explanation": "调查发现居家办公者常节省通勤时间，但许多人一天结束时仍感到疲惫。",
+          "replacements": [],
+          "signals": [
+            "survey found",
+            "save time on commuting",
+            "feel tired"
+          ],
+          "traps": [
+            "原词陷阱",
+            "绝对化表述"
+          ],
+          "option_analysis": [
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q2",
+          "number": 2,
+          "type": "原因细节",
+          "question_type": "原因细节",
+          "stem": "According to researchers, what is the real problem for people working from home?",
+          "options": [
+            "The work itself is too difficult.",
+            "The lack of clear boundaries between office and private life.",
+            "They do not have enough work to do.",
+            "They miss their colleagues too much."
+          ],
+          "answer": 1,
+          "evidence": 1,
+          "points": 7.1,
+          "explanation": "研究人员指出问题不在于工作本身，而在于办公室与私人生活之间缺乏明确界限。",
+          "replacements": [],
+          "signals": [
+            "not the work itself",
+            "lack of clear boundaries"
+          ],
+          "traps": [
+            "原词陷阱",
+            "因果倒置"
+          ],
+          "option_analysis": [
+            "依据句没有支持该选项。",
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q3",
+          "number": 3,
+          "type": "结果细节",
+          "question_type": "结果细节",
+          "stem": "What did participants who kept a fixed start time and took a short walk at lunch report?",
+          "options": [
+            "They felt more tired and less focused.",
+            "They had higher energy and better concentration.",
+            "They saved more time on commuting.",
+            "They had more trouble separating work and private life."
+          ],
+          "answer": 1,
+          "evidence": 2,
+          "points": 7.1,
+          "explanation": "保持固定开始时间并在午餐时短距离散步的参与者报告了更高的精力和更好的专注力。",
+          "replacements": [],
+          "signals": [
+            "fixed start time",
+            "short walk at lunch",
+            "higher energy",
+            "better concentration"
+          ],
+          "traps": [
+            "原词陷阱",
+            "反向表述"
+          ],
+          "option_analysis": [
+            "依据句没有支持该选项。",
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q4",
+          "number": 4,
+          "type": "建议细节",
+          "question_type": "建议细节",
+          "stem": "What do the researchers recommend for people working from home?",
+          "options": [
+            "Working longer hours to finish tasks.",
+            "Creating a separate work area and turning off work notifications after dinner.",
+            "Taking a long walk every morning before work.",
+            "Keeping work notifications on all evening."
+          ],
+          "answer": 1,
+          "evidence": 3,
+          "points": 7.1,
+          "explanation": "研究人员建议设立独立工作区，并在晚餐后关闭工作通知。",
+          "replacements": [],
+          "signals": [
+            "recommend",
+            "separate work area",
+            "turning off work notifications"
+          ],
+          "traps": [
+            "原词陷阱",
+            "反向表述"
+          ],
+          "option_analysis": [
+            "依据句没有支持该选项。",
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        }
+      ],
+      "metrics": {
+        "mode": "llm",
+        "provider": "deepseek",
+        "requested": 4,
+        "raw_count": 4,
+        "validated_count": 4,
+        "rejected_count": 0,
+        "final_count": 4,
+        "fallback_used": false,
+        "target_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "context_sentence_count": 4,
+        "few_shot_count": 3,
+        "prompt_chars": 4095
+      }
+    },
+    {
+      "case": "museum-night-tour",
+      "sentences": 4,
+      "questions": [
+        {
+          "id": "generated-q1",
+          "number": 1,
+          "type": "主旨细节",
+          "question_type": "主旨细节",
+          "stem": "What will the city museum do this month?",
+          "options": [
+            "Open its doors for three special night tours",
+            "Close for renovation",
+            "Offer free art classes",
+            "Host a children's art competition"
+          ],
+          "answer": 0,
+          "evidence": 0,
+          "points": 7.1,
+          "explanation": "The city museum will open its doors for three special night tours this month.",
+          "replacements": [],
+          "signals": [
+            "open its doors",
+            "three special night tours"
+          ],
+          "traps": [
+            "原词拼凑",
+            "范围扩大"
+          ],
+          "option_analysis": [
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q2",
+          "number": 2,
+          "type": "细节理解",
+          "question_type": "细节理解",
+          "stem": "What can visitors do during the night tours?",
+          "options": [
+            "See a newly restored collection of ancient maps",
+            "Buy ancient maps",
+            "Attend a lecture by a famous historian",
+            "Take part in an art class"
+          ],
+          "answer": 0,
+          "evidence": 1,
+          "points": 7.1,
+          "explanation": "Visitors will be able to see a newly restored collection of ancient maps and join short talks by museum historians.",
+          "replacements": [],
+          "signals": [
+            "see",
+            "newly restored collection",
+            "ancient maps"
+          ],
+          "traps": [
+            "原词陷阱",
+            "偷换概念"
+          ],
+          "option_analysis": [
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q3",
+          "number": 3,
+          "type": "目的细节",
+          "question_type": "目的细节",
+          "stem": "What will the money from the tours be used for?",
+          "options": [
+            "Supporting free art classes for local children",
+            "Building a new museum wing",
+            "Paying museum historians",
+            "Buying ancient maps"
+          ],
+          "answer": 0,
+          "evidence": 2,
+          "points": 7.1,
+          "explanation": "Tickets cost ten dollars, and all money from the tours will support free art classes for local children.",
+          "replacements": [],
+          "signals": [
+            "all money",
+            "support",
+            "free art classes"
+          ],
+          "traps": [
+            "原词拼凑",
+            "范围扩大"
+          ],
+          "option_analysis": [
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        },
+        {
+          "id": "generated-q4",
+          "number": 4,
+          "type": "原因细节",
+          "question_type": "原因细节",
+          "stem": "Why are visitors encouraged to book online in advance?",
+          "options": [
+            "Because each tour is limited to sixty people",
+            "Because tickets are cheaper online",
+            "Because the museum is hard to reach",
+            "Because the tours are often canceled"
+          ],
+          "answer": 0,
+          "evidence": 3,
+          "points": 7.1,
+          "explanation": "Because each tour is limited to sixty people, visitors are encouraged to book online in advance.",
+          "replacements": [],
+          "signals": [
+            "limited to sixty people",
+            "book online in advance"
+          ],
+          "traps": [
+            "原词陷阱",
+            "无中生有"
+          ],
+          "option_analysis": [
+            "正确：依据句对该选项提供了直接支持。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。",
+            "依据句没有支持该选项。"
+          ],
+          "enrichment_provider": "deepseek",
+          "generation_provider": "llm"
+        }
+      ],
+      "metrics": {
+        "mode": "llm",
+        "provider": "deepseek",
+        "requested": 4,
+        "raw_count": 4,
+        "validated_count": 4,
+        "rejected_count": 0,
+        "final_count": 4,
+        "fallback_used": false,
+        "target_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "context_sentence_count": 4,
+        "few_shot_count": 3,
+        "prompt_chars": 4006
+      }
+    }
+  ]
+}

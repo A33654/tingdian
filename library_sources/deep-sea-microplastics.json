@@ -1,0 +1,112 @@
+{
+  "id": "deep-sea-microplastics",
+  "title": "Deep-Sea Microplastics · 学术讲座",
+  "subtitle": "微塑料如何通过海洋雪进入深海",
+  "level": "CET-6",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "category": "讲话/报道/讲座",
+  "group_type": "讲座",
+  "topic": "深海微塑料与食物链",
+  "scene": "学术讲座",
+  "difficulty": "进阶",
+  "transcript": [
+    "Good evening. Tonight I want to discuss how tiny pieces of plastic reach the deepest parts of the ocean.",
+    "Most research has focused on floating waste near the surface, but a new study shows that small particles can sink much faster when they are carried inside marine snow.",
+    "This material looks like soft white flakes and is formed from dead plants, animals, and other organic matter.",
+    "When fish feed on marine snow, they may accidentally take in the plastic attached to it.",
+    "The finding matters because it changes how scientists model pollution and food chains in the deep sea."
+  ],
+  "questions": [
+    {
+      "stem": "What is the speaker's main purpose?",
+      "options": [
+        "To explain how microplastics reach the deep ocean",
+        "To describe how fish reproduce",
+        "To discuss why plastic production increased",
+        "To recommend cleaning city beaches"
+      ],
+      "answer": 0,
+      "evidence": 0,
+      "type": "演讲目的",
+      "traps": []
+    },
+    {
+      "stem": "What can carry plastic particles to deeper water faster?",
+      "options": [
+        "Warm surface winds",
+        "Marine snow",
+        "Large cargo ships",
+        "Coastal fishing boats"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "type": "机制细节",
+      "traps": []
+    },
+    {
+      "stem": "Why does the finding matter?",
+      "options": [
+        "It helps recover lost ships",
+        "It changes models of deep-sea pollution and food chains",
+        "It proves fish avoid all plastic",
+        "It immediately reduces plastic production"
+      ],
+      "answer": 1,
+      "evidence": 4,
+      "type": "研究意义",
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "particle",
+      "ipa": "/ˈpɑːrtɪkəl/",
+      "meaning": "n. 微粒",
+      "sentenceIndex": 1
+    },
+    {
+      "word": "marine snow",
+      "ipa": "/məˈrin snoʊ/",
+      "meaning": "n. 海洋雪",
+      "sentenceIndex": 1
+    },
+    {
+      "word": "organic",
+      "ipa": "/ɔːrˈɡænɪk/",
+      "meaning": "adj. 有机的",
+      "sentenceIndex": 2
+    }
+  ],
+  "audio_file": "assets/library/originals/deep-sea-microplastics.wav",
+  "audio_url": "/assets/library/originals/deep-sea-microplastics.wav",
+  "accent": "美音 · 合成演示",
+  "duration": 40.538,
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 7.68
+    },
+    {
+      "start": 8.02,
+      "end": 18.973
+    },
+    {
+      "start": 19.313,
+      "end": 26.968
+    },
+    {
+      "start": 27.308,
+      "end": 33.673
+    },
+    {
+      "start": 34.013,
+      "end": 40.538
+    }
+  ],
+  "content_origin": "original",
+  "tag": "系统原创",
+  "source_type": "mock"
+}

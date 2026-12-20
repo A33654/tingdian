@@ -1,0 +1,2877 @@
+{
+  "id": "cet4-conv-2",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "title": "Conversation Two · 校园食物浪费报告",
+  "subtitle": "2025 年 12 月四级第一套 · Section B 长对话",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "B",
+  "section_label": "Section B 长对话",
+  "category": "长对话",
+  "group_type": "长对话",
+  "topic": "校园食物浪费调查",
+  "scene": "学术任务对话",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 45.07,
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-conv-2.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "Have you finished the report on campus food waste for Professor Lee?",
+      "start": 0.0,
+      "end": 3.8,
+      "ipa": "/ˈhæv ˈju ˈfɪn·ɪʃt ðə rip·ˈɔrt ˈɑn ˈkæm·pəs ˈfud ˈweɪst ˈfɔr prəf·ˈɛs·ɚ ˈli/",
+      "syllables": [
+        "ˈhæv",
+        "ˈju",
+        "ˈfɪn·ɪʃt",
+        "ðə",
+        "rip·ˈɔrt",
+        "ˈɑn",
+        "ˈkæm·pəs",
+        "ˈfud",
+        "ˈweɪst",
+        "ˈfɔr",
+        "prəf·ˈɛs·ɚ",
+        "ˈli"
+      ],
+      "stress": [
+        "ˈhæv",
+        "ˈju",
+        "ˈfɪn·ɪʃt",
+        "rip·ˈɔrt",
+        "ˈɑn",
+        "ˈkæm·pəs",
+        "ˈfud",
+        "ˈweɪst",
+        "ˈfɔr",
+        "prəf·ˈɛs·ɚ",
+        "ˈli"
+      ],
+      "soundPoints": [
+        "finished + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "report + on：report 的词尾辅音接到 on 的开头元音上，两个词之间不留停顿。 report / on → 词尾辅音滑动到下一词",
+        "waste + for：for 是常见功能词，在自然语流里通常轻读，元音中心化。 for 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/hæv ju fɪn·ɪʃt ðə rip·ɔrt ɑn kæm·pəs fud weɪst fɔr prəf·ɛs·ɚ li/",
+        "actual": "/hæv ju fɪn·ɪʃt‿ðə rip·ɔrt‿ɑn kæm·pəs fud weɪst‿fɔr prəf·ɛs·ɚ li/"
+      },
+      "annotations": [
+        {
+          "title": "finished + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-conv-2-a0",
+          "uid": "cet4-conv-2:0:0",
+          "after": "finished",
+          "afterIndex": 2
+        },
+        {
+          "title": "report + on",
+          "type": "辅音+元音连读",
+          "desc": "report 的词尾辅音接到 on 的开头元音上，两个词之间不留停顿。",
+          "sound": "report / on → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a1",
+          "uid": "cet4-conv-2:0:1",
+          "after": "report",
+          "afterIndex": 4
+        },
+        {
+          "title": "waste + for",
+          "type": "功能词弱读",
+          "desc": "for 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "for 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-conv-2-a2",
+          "uid": "cet4-conv-2:0:2",
+          "after": "waste",
+          "afterIndex": 8
+        }
+      ],
+      "vocab": [
+        {
+          "word": "portion",
+          "ipa": "/ˈpɔːrʃən/",
+          "meaning": "n. 一份；份额"
+        }
+      ],
+      "words": [
+        {
+          "word": "Have",
+          "normalized": "have",
+          "start": 0.0,
+          "end": 0.28,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "you",
+          "normalized": "you",
+          "start": 0.28,
+          "end": 0.42,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "finished",
+          "normalized": "finished",
+          "start": 0.42,
+          "end": 0.76,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 0.76,
+          "end": 1.04,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "report",
+          "normalized": "report",
+          "start": 1.04,
+          "end": 1.32,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "on",
+          "normalized": "on",
+          "start": 1.32,
+          "end": 1.66,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "campus",
+          "normalized": "campus",
+          "start": 1.66,
+          "end": 2.06,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "food",
+          "normalized": "food",
+          "start": 2.06,
+          "end": 2.4,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "waste",
+          "normalized": "waste",
+          "start": 2.4,
+          "end": 2.68,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 2.68,
+          "end": 3.0,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "Professor",
+          "normalized": "professor",
+          "start": 3.0,
+          "end": 3.52,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "Lee",
+          "normalized": "lee",
+          "start": 3.52,
+          "end": 3.8,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "Almost. I'm having trouble finding up-to-date figures for this year.",
+      "start": 4.96,
+      "end": 9.9,
+      "ipa": "/ˈɔl·ˌmoʊst aɪm ˈhæv·ɪŋ ˈtrʌb·əl ˈfaɪn·dɪŋ ˈʌp ˈtu ˈdeɪt ˈfɪɡ·jɚz ˈfɔr ˈðɪs ˈjɪr/",
+      "syllables": [
+        "ˈɔl·ˌmoʊst",
+        "aɪm",
+        "ˈhæv·ɪŋ",
+        "ˈtrʌb·əl",
+        "ˈfaɪn·dɪŋ",
+        "ˈʌp",
+        "ˈtu",
+        "ˈdeɪt",
+        "ˈfɪɡ·jɚz",
+        "ˈfɔr",
+        "ˈðɪs",
+        "ˈjɪr"
+      ],
+      "stress": [
+        "ˈɔl·ˌmoʊst",
+        "ˈhæv·ɪŋ",
+        "ˈtrʌb·əl",
+        "ˈfaɪn·dɪŋ",
+        "ˈʌp",
+        "ˈtu",
+        "ˈdeɪt",
+        "ˈfɪɡ·jɚz",
+        "ˈfɔr",
+        "ˈðɪs",
+        "ˈjɪr"
+      ],
+      "soundPoints": [
+        "almost + i'm：almost 的词尾辅音接到 i'm 的开头元音上，两个词之间不留停顿。 almost / i'm → 词尾辅音滑动到下一词",
+        "finding + up-to-date：finding 的词尾辅音接到 up-to-date 的开头元音上，两个词之间不留停顿。 finding / up-to-date → 词尾辅音滑动到下一词",
+        "figures + for：for 是常见功能词，在自然语流里通常轻读，元音中心化。 for 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/ɔl·moʊst aɪm hæv·ɪŋ trʌb·əl faɪn·dɪŋ ʌp tu deɪt fɪɡ·jɚz fɔr ðɪs jɪr/",
+        "actual": "/ɔl·moʊst‿aɪm hæv·ɪŋ trʌb·əl faɪn·dɪŋ‿ʌp tu‿deɪt fɪɡ·jɚz fɔr ðɪs jɪr/"
+      },
+      "annotations": [
+        {
+          "title": "almost + i'm",
+          "type": "辅音+元音连读",
+          "desc": "almost 的词尾辅音接到 i'm 的开头元音上，两个词之间不留停顿。",
+          "sound": "almost / i'm → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a0",
+          "uid": "cet4-conv-2:1:0",
+          "after": "almost",
+          "afterIndex": 0
+        },
+        {
+          "title": "finding + up-to-date",
+          "type": "辅音+元音连读",
+          "desc": "finding 的词尾辅音接到 up-to-date 的开头元音上，两个词之间不留停顿。",
+          "sound": "finding / up-to-date → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a1",
+          "uid": "cet4-conv-2:1:1",
+          "after": "finding",
+          "afterIndex": 4
+        },
+        {
+          "title": "figures + for",
+          "type": "功能词弱读",
+          "desc": "for 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "for 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-conv-2-a2",
+          "uid": "cet4-conv-2:1:2",
+          "after": "figures",
+          "afterIndex": 6
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Almost",
+          "normalized": "almost",
+          "start": 4.96,
+          "end": 5.56,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I'm",
+          "normalized": "i'm",
+          "start": 6.64,
+          "end": 7.1,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "having",
+          "normalized": "having",
+          "start": 7.1,
+          "end": 7.26,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "trouble",
+          "normalized": "trouble",
+          "start": 7.26,
+          "end": 7.62,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "finding",
+          "normalized": "finding",
+          "start": 7.62,
+          "end": 8.12,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "up",
+          "normalized": "up",
+          "start": 8.12,
+          "end": 8.42,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 8.42,
+          "end": 8.58,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "date",
+          "normalized": "date",
+          "start": 8.58,
+          "end": 8.76,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "figures",
+          "normalized": "figures",
+          "start": 8.76,
+          "end": 9.18,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 9.18,
+          "end": 9.46,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "this",
+          "normalized": "this",
+          "start": 9.46,
+          "end": 9.62,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "year",
+          "normalized": "year",
+          "start": 9.62,
+          "end": 9.9,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "The dining hall manager gave me last month's numbers yesterday. They show that food waste dropped by fifteen percent after the new small-plate system started.",
+      "start": 11.38,
+      "end": 20.98,
+      "ipa": "/ðə ˈdaɪn·ɪŋ ˈhɔl ˈmæn·ədʒ·ɚ ˈɡeɪv ˈmi ˈlæst ˈmʌnθs ˈnʌm·bɚz ˈjɛs·tɚd·ˌeɪ ˈðeɪ ˈʃoʊ ˈðæt ˈfud ˈweɪst ˈdrɑpt ˈbaɪ fɪf·ˈtin pɚs·ˈɛnt ˈæf·tɚ ðə ˈnu ˈsmɔl ˈpleɪt ˈsɪs·təm ˈstɑr·tɪd/",
+      "syllables": [
+        "ðə",
+        "ˈdaɪn·ɪŋ",
+        "ˈhɔl",
+        "ˈmæn·ədʒ·ɚ",
+        "ˈɡeɪv",
+        "ˈmi",
+        "ˈlæst",
+        "ˈmʌnθs",
+        "ˈnʌm·bɚz",
+        "ˈjɛs·tɚd·ˌeɪ",
+        "ˈðeɪ",
+        "ˈʃoʊ",
+        "ˈðæt",
+        "ˈfud",
+        "ˈweɪst",
+        "ˈdrɑpt",
+        "ˈbaɪ",
+        "fɪf·ˈtin",
+        "pɚs·ˈɛnt",
+        "ˈæf·tɚ",
+        "ðə",
+        "ˈnu",
+        "ˈsmɔl",
+        "ˈpleɪt",
+        "ˈsɪs·təm",
+        "ˈstɑr·tɪd"
+      ],
+      "stress": [
+        "ˈdaɪn·ɪŋ",
+        "ˈhɔl",
+        "ˈmæn·ədʒ·ɚ",
+        "ˈɡeɪv",
+        "ˈmi",
+        "ˈlæst",
+        "ˈmʌnθs",
+        "ˈnʌm·bɚz",
+        "ˈjɛs·tɚd·ˌeɪ",
+        "ˈðeɪ",
+        "ˈʃoʊ",
+        "ˈðæt",
+        "ˈfud",
+        "ˈweɪst",
+        "ˈdrɑpt",
+        "ˈbaɪ",
+        "fɪf·ˈtin",
+        "pɚs·ˈɛnt",
+        "ˈæf·tɚ",
+        "ˈnu",
+        "ˈsmɔl",
+        "ˈpleɪt",
+        "ˈsɪs·təm",
+        "ˈstɑr·tɪd"
+      ],
+      "soundPoints": [
+        "show + that：that 是常见功能词，在自然语流里通常轻读，元音中心化。 that 弱化为 /ə/ 或 /ɪ/",
+        "percent + after：percent 的词尾辅音接到 after 的开头元音上，两个词之间不留停顿。 percent / after → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ðə daɪn·ɪŋ hɔl mæn·ədʒ·ɚ ɡeɪv mi læst mʌnθs nʌm·bɚz jɛs·tɚd·eɪ ðeɪ ʃoʊ ðæt fud weɪst drɑpt baɪ fɪf·tin pɚs·ɛnt æf·tɚ ðə nu smɔl pleɪt sɪs·təm stɑr·tɪd/",
+        "actual": "/ðə daɪn·ɪŋ hɔl mæn·ədʒ·ɚ ɡeɪv mi læst mʌnθs nʌm·bɚz jɛs·tɚd·eɪ ðeɪ ʃoʊ‿ðæt fud weɪst drɑpt baɪ fɪf·tin pɚs·ɛnt‿æf·tɚ ðə nu smɔl pleɪt sɪs·təm stɑr·tɪd/"
+      },
+      "annotations": [
+        {
+          "title": "show + that",
+          "type": "功能词弱读",
+          "desc": "that 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "that 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-conv-2-a0",
+          "uid": "cet4-conv-2:2:0",
+          "after": "show",
+          "afterIndex": 11
+        },
+        {
+          "title": "percent + after",
+          "type": "辅音+元音连读",
+          "desc": "percent 的词尾辅音接到 after 的开头元音上，两个词之间不留停顿。",
+          "sound": "percent / after → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a1",
+          "uid": "cet4-conv-2:2:1",
+          "after": "percent",
+          "afterIndex": 18
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "The",
+          "normalized": "the",
+          "start": 11.38,
+          "end": 11.46,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "dining",
+          "normalized": "dining",
+          "start": 11.46,
+          "end": 11.74,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "hall",
+          "normalized": "hall",
+          "start": 11.74,
+          "end": 12.04,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "manager",
+          "normalized": "manager",
+          "start": 12.04,
+          "end": 12.46,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "gave",
+          "normalized": "gave",
+          "start": 12.46,
+          "end": 12.84,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "me",
+          "normalized": "me",
+          "start": 12.84,
+          "end": 13.1,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "last",
+          "normalized": "last",
+          "start": 13.1,
+          "end": 13.32,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "month's",
+          "normalized": "month's",
+          "start": 13.32,
+          "end": 13.9,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "numbers",
+          "normalized": "numbers",
+          "start": 13.9,
+          "end": 14.16,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "yesterday",
+          "normalized": "yesterday",
+          "start": 14.16,
+          "end": 14.58,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "They",
+          "normalized": "they",
+          "start": 15.82,
+          "end": 16.02,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "show",
+          "normalized": "show",
+          "start": 16.02,
+          "end": 16.26,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 16.26,
+          "end": 16.48,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "food",
+          "normalized": "food",
+          "start": 16.48,
+          "end": 16.72,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "waste",
+          "normalized": "waste",
+          "start": 16.72,
+          "end": 17.1,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "dropped",
+          "normalized": "dropped",
+          "start": 17.1,
+          "end": 17.4,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "by",
+          "normalized": "by",
+          "start": 17.4,
+          "end": 17.78,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "fifteen",
+          "normalized": "fifteen",
+          "start": 17.78,
+          "end": 17.8,
+          "sentence_index": 2,
+          "source": "asr-interpolated",
+          "matched": false,
+          "exact_match": false,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "percent",
+          "normalized": "percent",
+          "start": 17.78,
+          "end": 18.2,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": false,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "after",
+          "normalized": "after",
+          "start": 18.72,
+          "end": 19.0,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 19.0,
+          "end": 19.26,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "new",
+          "normalized": "new",
+          "start": 19.26,
+          "end": 19.46,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "small",
+          "normalized": "small",
+          "start": 19.46,
+          "end": 19.74,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "plate",
+          "normalized": "plate",
+          "start": 19.74,
+          "end": 20.08,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "system",
+          "normalized": "system",
+          "start": 20.08,
+          "end": 20.5,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "started",
+          "normalized": "started",
+          "start": 20.5,
+          "end": 20.98,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "That's exactly what I need. Could you send me a copy before noon?",
+      "start": 22.18,
+      "end": 26.88,
+      "ipa": "/ðæts ɪɡ·ˈzækt·li ˈwʌt ˈaɪ ˈnid ˈkʊd ˈju ˈsɛnd ˈmi ə ˈkɑp·i bɪf·ˈɔr ˈnun/",
+      "syllables": [
+        "ðæts",
+        "ɪɡ·ˈzækt·li",
+        "ˈwʌt",
+        "ˈaɪ",
+        "ˈnid",
+        "ˈkʊd",
+        "ˈju",
+        "ˈsɛnd",
+        "ˈmi",
+        "ə",
+        "ˈkɑp·i",
+        "bɪf·ˈɔr",
+        "ˈnun"
+      ],
+      "stress": [
+        "ɪɡ·ˈzækt·li",
+        "ˈwʌt",
+        "ˈaɪ",
+        "ˈnid",
+        "ˈkʊd",
+        "ˈju",
+        "ˈsɛnd",
+        "ˈmi",
+        "ˈkɑp·i",
+        "bɪf·ˈɔr",
+        "ˈnun"
+      ],
+      "soundPoints": [
+        "that's + exactly：that's 的词尾辅音接到 exactly 的开头元音上，两个词之间不留停顿。 that's / exactly → 词尾辅音滑动到下一词",
+        "what + i：what 的词尾辅音接到 i 的开头元音上，两个词之间不留停顿。 what / i → 词尾辅音滑动到下一词",
+        "me + a：a 是常见功能词，在自然语流里通常轻读，元音中心化。 a 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/ðæts ɪɡ·zækt·li wʌt aɪ nid kʊd ju sɛnd mi ə kɑp·i bɪf·ɔr nun/",
+        "actual": "/ðæts‿ɪɡ·zækt·li wʌt‿aɪ nid kʊd ju sɛnd mi‿ə kɑp·i bɪf·ɔr nun/"
+      },
+      "annotations": [
+        {
+          "title": "that's + exactly",
+          "type": "辅音+元音连读",
+          "desc": "that's 的词尾辅音接到 exactly 的开头元音上，两个词之间不留停顿。",
+          "sound": "that's / exactly → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a0",
+          "uid": "cet4-conv-2:3:0",
+          "after": "that's",
+          "afterIndex": 0
+        },
+        {
+          "title": "what + i",
+          "type": "辅音+元音连读",
+          "desc": "what 的词尾辅音接到 i 的开头元音上，两个词之间不留停顿。",
+          "sound": "what / i → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a1",
+          "uid": "cet4-conv-2:3:1",
+          "after": "what",
+          "afterIndex": 2
+        },
+        {
+          "title": "me + a",
+          "type": "功能词弱读",
+          "desc": "a 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "a 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-conv-2-a2",
+          "uid": "cet4-conv-2:3:2",
+          "after": "me",
+          "afterIndex": 8
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "That's",
+          "normalized": "that's",
+          "start": 22.18,
+          "end": 22.78,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "exactly",
+          "normalized": "exactly",
+          "start": 22.78,
+          "end": 23.06,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "what",
+          "normalized": "what",
+          "start": 23.06,
+          "end": 23.5,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I",
+          "normalized": "i",
+          "start": 23.5,
+          "end": 23.68,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "need",
+          "normalized": "need",
+          "start": 23.68,
+          "end": 23.86,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "Could",
+          "normalized": "could",
+          "start": 24.86,
+          "end": 25.12,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "you",
+          "normalized": "you",
+          "start": 25.12,
+          "end": 25.28,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "send",
+          "normalized": "send",
+          "start": 25.28,
+          "end": 25.58,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "me",
+          "normalized": "me",
+          "start": 25.58,
+          "end": 25.8,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 25.8,
+          "end": 25.92,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "copy",
+          "normalized": "copy",
+          "start": 25.92,
+          "end": 26.18,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "before",
+          "normalized": "before",
+          "start": 26.18,
+          "end": 26.64,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "noon",
+          "normalized": "noon",
+          "start": 26.64,
+          "end": 26.88,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "index": 4,
+      "text": "Sure. I'll email it to you after my nine o'clock class. Should we also interview students about the new portions?",
+      "start": 28.1,
+      "end": 36.58,
+      "ipa": "/ˈʃʊr aɪl im·ˈeɪl ˈɪt ˈtu ˈju ˈæf·tɚ ˈmaɪ ˈnaɪn ək·ˈlɑk ˈklæs ˈʃʊd ˈwi ˈɔl·soʊ ˈɪn·tɚv·ˌju ˈstud·ənts əb·ˈaʊt ðə ˈnu ˈpɔr·ʃənz/",
+      "syllables": [
+        "ˈʃʊr",
+        "aɪl",
+        "im·ˈeɪl",
+        "ˈɪt",
+        "ˈtu",
+        "ˈju",
+        "ˈæf·tɚ",
+        "ˈmaɪ",
+        "ˈnaɪn",
+        "ək·ˈlɑk",
+        "ˈklæs",
+        "ˈʃʊd",
+        "ˈwi",
+        "ˈɔl·soʊ",
+        "ˈɪn·tɚv·ˌju",
+        "ˈstud·ənts",
+        "əb·ˈaʊt",
+        "ðə",
+        "ˈnu",
+        "ˈpɔr·ʃənz"
+      ],
+      "stress": [
+        "ˈʃʊr",
+        "im·ˈeɪl",
+        "ˈɪt",
+        "ˈtu",
+        "ˈju",
+        "ˈæf·tɚ",
+        "ˈmaɪ",
+        "ˈnaɪn",
+        "ək·ˈlɑk",
+        "ˈklæs",
+        "ˈʃʊd",
+        "ˈwi",
+        "ˈɔl·soʊ",
+        "ˈɪn·tɚv·ˌju",
+        "ˈstud·ənts",
+        "əb·ˈaʊt",
+        "ˈnu",
+        "ˈpɔr·ʃənz"
+      ],
+      "soundPoints": [
+        "i'll + email：i'll 的词尾辅音接到 email 的开头元音上，两个词之间不留停顿。 i'll / email → 词尾辅音滑动到下一词",
+        "it + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "students + about：students 的词尾辅音接到 about 的开头元音上，两个词之间不留停顿。 students / about → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ʃʊr aɪl im·eɪl ɪt tu ju æf·tɚ maɪ naɪn ək·lɑk klæs ʃʊd wi ɔl·soʊ ɪn·tɚv·ju stud·ənts əb·aʊt ðə nu pɔr·ʃənz/",
+        "actual": "/ʃʊr aɪl‿im·eɪl ɪt‿tu ju æf·tɚ maɪ naɪn ək·lɑk klæs ʃʊd wi ɔl·soʊ ɪn·tɚv·ju stud·ənts‿əb·aʊt ðə nu pɔr·ʃənz/"
+      },
+      "annotations": [
+        {
+          "title": "i'll + email",
+          "type": "辅音+元音连读",
+          "desc": "i'll 的词尾辅音接到 email 的开头元音上，两个词之间不留停顿。",
+          "sound": "i'll / email → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a0",
+          "uid": "cet4-conv-2:4:0",
+          "after": "i'll",
+          "afterIndex": 1
+        },
+        {
+          "title": "it + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-conv-2-a1",
+          "uid": "cet4-conv-2:4:1",
+          "after": "it",
+          "afterIndex": 3
+        },
+        {
+          "title": "students + about",
+          "type": "辅音+元音连读",
+          "desc": "students 的词尾辅音接到 about 的开头元音上，两个词之间不留停顿。",
+          "sound": "students / about → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a2",
+          "uid": "cet4-conv-2:4:2",
+          "after": "students",
+          "afterIndex": 15
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Sure",
+          "normalized": "sure",
+          "start": 28.1,
+          "end": 28.74,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I'll",
+          "normalized": "i'll",
+          "start": 29.8,
+          "end": 30.12,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "email",
+          "normalized": "email",
+          "start": 30.12,
+          "end": 30.3,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "it",
+          "normalized": "it",
+          "start": 30.3,
+          "end": 30.7,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 30.7,
+          "end": 30.84,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "you",
+          "normalized": "you",
+          "start": 30.84,
+          "end": 30.98,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "after",
+          "normalized": "after",
+          "start": 30.98,
+          "end": 31.3,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "my",
+          "normalized": "my",
+          "start": 31.3,
+          "end": 31.52,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "nine",
+          "normalized": "nine",
+          "start": 31.74,
+          "end": 31.92,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": false,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "o'clock",
+          "normalized": "o'clock",
+          "start": 31.92,
+          "end": 32.18,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": false,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "class",
+          "normalized": "class",
+          "start": 32.18,
+          "end": 32.84,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "Should",
+          "normalized": "should",
+          "start": 33.7,
+          "end": 34.06,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "we",
+          "normalized": "we",
+          "start": 34.06,
+          "end": 34.24,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "also",
+          "normalized": "also",
+          "start": 34.24,
+          "end": 34.52,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "interview",
+          "normalized": "interview",
+          "start": 34.52,
+          "end": 34.98,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "students",
+          "normalized": "students",
+          "start": 34.98,
+          "end": 35.4,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "about",
+          "normalized": "about",
+          "start": 35.4,
+          "end": 35.9,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 35.9,
+          "end": 36.12,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "new",
+          "normalized": "new",
+          "start": 36.12,
+          "end": 36.32,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "portions",
+          "normalized": "portions",
+          "start": 36.32,
+          "end": 36.58,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "index": 5,
+      "text": "Yes, let's prepare five questions this evening and collect answers near the dining hall tomorrow.",
+      "start": 37.94,
+      "end": 43.94,
+      "ipa": "/ˈjɛs lɛts prip·ˈɛr ˈfaɪv ˈkwɛs·tʃənz ˈðɪs ˈiv·nɪŋ ənd kəl·ˈɛkt ˈæn·sɚz ˈnɪr ðə ˈdaɪn·ɪŋ ˈhɔl təm·ˈɑr·ˌoʊ/",
+      "syllables": [
+        "ˈjɛs",
+        "lɛts",
+        "prip·ˈɛr",
+        "ˈfaɪv",
+        "ˈkwɛs·tʃənz",
+        "ˈðɪs",
+        "ˈiv·nɪŋ",
+        "ənd",
+        "kəl·ˈɛkt",
+        "ˈæn·sɚz",
+        "ˈnɪr",
+        "ðə",
+        "ˈdaɪn·ɪŋ",
+        "ˈhɔl",
+        "təm·ˈɑr·ˌoʊ"
+      ],
+      "stress": [
+        "ˈjɛs",
+        "prip·ˈɛr",
+        "ˈfaɪv",
+        "ˈkwɛs·tʃənz",
+        "ˈðɪs",
+        "ˈiv·nɪŋ",
+        "kəl·ˈɛkt",
+        "ˈæn·sɚz",
+        "ˈnɪr",
+        "ˈdaɪn·ɪŋ",
+        "ˈhɔl",
+        "təm·ˈɑr·ˌoʊ"
+      ],
+      "soundPoints": [
+        "this + evening：this 的词尾辅音接到 evening 的开头元音上，两个词之间不留停顿。 this / evening → 词尾辅音滑动到下一词",
+        "collect + answers：collect 的词尾辅音接到 answers 的开头元音上，两个词之间不留停顿。 collect / answers → 词尾辅音滑动到下一词",
+        "near + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/jɛs lɛts prip·ɛr faɪv kwɛs·tʃənz ðɪs iv·nɪŋ ənd kəl·ɛkt æn·sɚz nɪr ðə daɪn·ɪŋ hɔl təm·ɑr·oʊ/",
+        "actual": "/jɛs lɛts prip·ɛr faɪv kwɛs·tʃənz ðɪs‿iv·nɪŋ ənd kəl·ɛkt‿æn·sɚz nɪr‿ðə daɪn·ɪŋ hɔl təm·ɑr·oʊ/"
+      },
+      "annotations": [
+        {
+          "title": "this + evening",
+          "type": "辅音+元音连读",
+          "desc": "this 的词尾辅音接到 evening 的开头元音上，两个词之间不留停顿。",
+          "sound": "this / evening → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a0",
+          "uid": "cet4-conv-2:5:0",
+          "after": "this",
+          "afterIndex": 5
+        },
+        {
+          "title": "collect + answers",
+          "type": "辅音+元音连读",
+          "desc": "collect 的词尾辅音接到 answers 的开头元音上，两个词之间不留停顿。",
+          "sound": "collect / answers → 词尾辅音滑动到下一词",
+          "id": "cet4-conv-2-a1",
+          "uid": "cet4-conv-2:5:1",
+          "after": "collect",
+          "afterIndex": 8
+        },
+        {
+          "title": "near + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-conv-2-a2",
+          "uid": "cet4-conv-2:5:2",
+          "after": "near",
+          "afterIndex": 10
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Yes",
+          "normalized": "yes",
+          "start": 37.94,
+          "end": 38.58,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "let's",
+          "normalized": "let's",
+          "start": 39.08,
+          "end": 39.46,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "prepare",
+          "normalized": "prepare",
+          "start": 39.46,
+          "end": 39.7,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "five",
+          "normalized": "five",
+          "start": 39.7,
+          "end": 40.2,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "questions",
+          "normalized": "questions",
+          "start": 40.2,
+          "end": 40.6,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "this",
+          "normalized": "this",
+          "start": 40.6,
+          "end": 40.98,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "evening",
+          "normalized": "evening",
+          "start": 40.98,
+          "end": 41.3,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 41.3,
+          "end": 41.6,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "collect",
+          "normalized": "collect",
+          "start": 41.6,
+          "end": 41.9,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "answers",
+          "normalized": "answers",
+          "start": 41.9,
+          "end": 42.4,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "near",
+          "normalized": "near",
+          "start": 42.4,
+          "end": 42.72,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 42.72,
+          "end": 42.9,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "dining",
+          "normalized": "dining",
+          "start": 42.9,
+          "end": 43.12,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "hall",
+          "normalized": "hall",
+          "start": 43.12,
+          "end": 43.46,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "tomorrow",
+          "normalized": "tomorrow",
+          "start": 43.46,
+          "end": 43.94,
+          "sentence_index": 5,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q12",
+      "number": 12,
+      "type": "问题细节",
+      "question_type": "问题细节",
+      "stem": "What problem is the woman having with her report?",
+      "options": [
+        "She lost her research notes",
+        "She cannot find up-to-date figures",
+        "She missed Professor Lee's class",
+        "She forgot the interview questions"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "I'm having trouble finding up-to-date figures 直接说明她缺少最新数据。",
+      "replacements": [],
+      "signals": [
+        "having trouble",
+        "up-to-date figures"
+      ],
+      "traps": [
+        "原词陷阱",
+        "范围扩大"
+      ],
+      "option_analysis": [
+        "笔记丢失未提",
+        "正确：找不到最新数据",
+        "课程未提",
+        "问题被偷换"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q13",
+      "number": 13,
+      "type": "原因细节",
+      "question_type": "原因细节",
+      "stem": "What caused food waste to drop?",
+      "options": [
+        "Longer dining hall hours",
+        "More students cooking themselves",
+        "The new small-plate system",
+        "A change in how waste was reported"
+      ],
+      "answer": 2,
+      "evidence": 2,
+      "points": 7.1,
+      "explanation": "after the new small-plate system started 是浪费下降十五个百分点的原因。",
+      "replacements": [],
+      "signals": [
+        "after",
+        "dropped by"
+      ],
+      "traps": [
+        "因果倒置",
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "营业时间未提",
+        "学生做饭未提",
+        "正确：新的小餐盘制度",
+        "统计方式变化未提"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q14",
+      "number": 14,
+      "type": "时间细节",
+      "question_type": "时间细节",
+      "stem": "When will the man send the woman a copy?",
+      "options": [
+        "Before noon",
+        "During lunch",
+        "After his nine o'clock class",
+        "Tomorrow evening"
+      ],
+      "answer": 2,
+      "evidence": 4,
+      "points": 7.1,
+      "explanation": "男士说会在九点的课结束后发邮件。",
+      "replacements": [],
+      "signals": [
+        "after",
+        "email"
+      ],
+      "traps": [
+        "数字偷换",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "女士希望中午前，但男士实际安排不同",
+        "午餐时间未提",
+        "正确：九点课程结束后",
+        "明晚是收集问卷之后"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q15",
+      "number": 15,
+      "type": "行动计划",
+      "question_type": "行动计划",
+      "stem": "What do the speakers plan to do tomorrow?",
+      "options": [
+        "Meet Professor Lee",
+        "Interview the dining hall manager",
+        "Prepare five questions",
+        "Collect student answers near the dining hall"
+      ],
+      "answer": 3,
+      "evidence": 5,
+      "points": 7.1,
+      "explanation": "对话结尾计划今晚准备问题、明天在食堂附近收集答案。",
+      "replacements": [],
+      "signals": [
+        "let's",
+        "tomorrow"
+      ],
+      "traps": [
+        "数字偷换",
+        "行动错位"
+      ],
+      "option_analysis": [
+        "教授不在明日安排",
+        "采访经理是昨天已发生",
+        "准备问题安排在今晚",
+        "正确：明天在食堂附近收集答案"
+      ],
+      "enrichment_provider": "curated"
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "portion",
+      "word": "portion",
+      "ipa": "/ˈpɔːrʃən/",
+      "meaning": "n. 一份；份额",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "words": [
+    {
+      "word": "Have",
+      "normalized": "have",
+      "start": 0.0,
+      "end": 0.28,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "you",
+      "normalized": "you",
+      "start": 0.28,
+      "end": 0.42,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "finished",
+      "normalized": "finished",
+      "start": 0.42,
+      "end": 0.76,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 0.76,
+      "end": 1.04,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "report",
+      "normalized": "report",
+      "start": 1.04,
+      "end": 1.32,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "on",
+      "normalized": "on",
+      "start": 1.32,
+      "end": 1.66,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "campus",
+      "normalized": "campus",
+      "start": 1.66,
+      "end": 2.06,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "food",
+      "normalized": "food",
+      "start": 2.06,
+      "end": 2.4,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "waste",
+      "normalized": "waste",
+      "start": 2.4,
+      "end": 2.68,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 2.68,
+      "end": 3.0,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Professor",
+      "normalized": "professor",
+      "start": 3.0,
+      "end": 3.52,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Lee",
+      "normalized": "lee",
+      "start": 3.52,
+      "end": 3.8,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Almost",
+      "normalized": "almost",
+      "start": 4.96,
+      "end": 5.56,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I'm",
+      "normalized": "i'm",
+      "start": 6.64,
+      "end": 7.1,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "having",
+      "normalized": "having",
+      "start": 7.1,
+      "end": 7.26,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "trouble",
+      "normalized": "trouble",
+      "start": 7.26,
+      "end": 7.62,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "finding",
+      "normalized": "finding",
+      "start": 7.62,
+      "end": 8.12,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "up",
+      "normalized": "up",
+      "start": 8.12,
+      "end": 8.42,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 8.42,
+      "end": 8.58,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "date",
+      "normalized": "date",
+      "start": 8.58,
+      "end": 8.76,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "figures",
+      "normalized": "figures",
+      "start": 8.76,
+      "end": 9.18,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 9.18,
+      "end": 9.46,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "this",
+      "normalized": "this",
+      "start": 9.46,
+      "end": 9.62,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "year",
+      "normalized": "year",
+      "start": 9.62,
+      "end": 9.9,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "The",
+      "normalized": "the",
+      "start": 11.38,
+      "end": 11.46,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "dining",
+      "normalized": "dining",
+      "start": 11.46,
+      "end": 11.74,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "hall",
+      "normalized": "hall",
+      "start": 11.74,
+      "end": 12.04,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "manager",
+      "normalized": "manager",
+      "start": 12.04,
+      "end": 12.46,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "gave",
+      "normalized": "gave",
+      "start": 12.46,
+      "end": 12.84,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "me",
+      "normalized": "me",
+      "start": 12.84,
+      "end": 13.1,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "last",
+      "normalized": "last",
+      "start": 13.1,
+      "end": 13.32,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "month's",
+      "normalized": "month's",
+      "start": 13.32,
+      "end": 13.9,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "numbers",
+      "normalized": "numbers",
+      "start": 13.9,
+      "end": 14.16,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "yesterday",
+      "normalized": "yesterday",
+      "start": 14.16,
+      "end": 14.58,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "They",
+      "normalized": "they",
+      "start": 15.82,
+      "end": 16.02,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "show",
+      "normalized": "show",
+      "start": 16.02,
+      "end": 16.26,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 16.26,
+      "end": 16.48,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "food",
+      "normalized": "food",
+      "start": 16.48,
+      "end": 16.72,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "waste",
+      "normalized": "waste",
+      "start": 16.72,
+      "end": 17.1,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "dropped",
+      "normalized": "dropped",
+      "start": 17.1,
+      "end": 17.4,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "by",
+      "normalized": "by",
+      "start": 17.4,
+      "end": 17.78,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "fifteen",
+      "normalized": "fifteen",
+      "start": 17.78,
+      "end": 17.8,
+      "sentence_index": 2,
+      "source": "asr-interpolated",
+      "matched": false,
+      "exact_match": false,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "percent",
+      "normalized": "percent",
+      "start": 17.78,
+      "end": 18.2,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": false,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "after",
+      "normalized": "after",
+      "start": 18.72,
+      "end": 19.0,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 19.0,
+      "end": 19.26,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "new",
+      "normalized": "new",
+      "start": 19.26,
+      "end": 19.46,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "small",
+      "normalized": "small",
+      "start": 19.46,
+      "end": 19.74,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "plate",
+      "normalized": "plate",
+      "start": 19.74,
+      "end": 20.08,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "system",
+      "normalized": "system",
+      "start": 20.08,
+      "end": 20.5,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "started",
+      "normalized": "started",
+      "start": 20.5,
+      "end": 20.98,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "That's",
+      "normalized": "that's",
+      "start": 22.18,
+      "end": 22.78,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "exactly",
+      "normalized": "exactly",
+      "start": 22.78,
+      "end": 23.06,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "what",
+      "normalized": "what",
+      "start": 23.06,
+      "end": 23.5,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I",
+      "normalized": "i",
+      "start": 23.5,
+      "end": 23.68,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "need",
+      "normalized": "need",
+      "start": 23.68,
+      "end": 23.86,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Could",
+      "normalized": "could",
+      "start": 24.86,
+      "end": 25.12,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "you",
+      "normalized": "you",
+      "start": 25.12,
+      "end": 25.28,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "send",
+      "normalized": "send",
+      "start": 25.28,
+      "end": 25.58,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "me",
+      "normalized": "me",
+      "start": 25.58,
+      "end": 25.8,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 25.8,
+      "end": 25.92,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "copy",
+      "normalized": "copy",
+      "start": 25.92,
+      "end": 26.18,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "before",
+      "normalized": "before",
+      "start": 26.18,
+      "end": 26.64,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "noon",
+      "normalized": "noon",
+      "start": 26.64,
+      "end": 26.88,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Sure",
+      "normalized": "sure",
+      "start": 28.1,
+      "end": 28.74,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I'll",
+      "normalized": "i'll",
+      "start": 29.8,
+      "end": 30.12,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "email",
+      "normalized": "email",
+      "start": 30.12,
+      "end": 30.3,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "it",
+      "normalized": "it",
+      "start": 30.3,
+      "end": 30.7,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 30.7,
+      "end": 30.84,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "you",
+      "normalized": "you",
+      "start": 30.84,
+      "end": 30.98,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "after",
+      "normalized": "after",
+      "start": 30.98,
+      "end": 31.3,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "my",
+      "normalized": "my",
+      "start": 31.3,
+      "end": 31.52,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "nine",
+      "normalized": "nine",
+      "start": 31.74,
+      "end": 31.92,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": false,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "o'clock",
+      "normalized": "o'clock",
+      "start": 31.92,
+      "end": 32.18,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": false,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "class",
+      "normalized": "class",
+      "start": 32.18,
+      "end": 32.84,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Should",
+      "normalized": "should",
+      "start": 33.7,
+      "end": 34.06,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "we",
+      "normalized": "we",
+      "start": 34.06,
+      "end": 34.24,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "also",
+      "normalized": "also",
+      "start": 34.24,
+      "end": 34.52,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "interview",
+      "normalized": "interview",
+      "start": 34.52,
+      "end": 34.98,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "students",
+      "normalized": "students",
+      "start": 34.98,
+      "end": 35.4,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "about",
+      "normalized": "about",
+      "start": 35.4,
+      "end": 35.9,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 35.9,
+      "end": 36.12,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "new",
+      "normalized": "new",
+      "start": 36.12,
+      "end": 36.32,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "portions",
+      "normalized": "portions",
+      "start": 36.32,
+      "end": 36.58,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Yes",
+      "normalized": "yes",
+      "start": 37.94,
+      "end": 38.58,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "let's",
+      "normalized": "let's",
+      "start": 39.08,
+      "end": 39.46,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "prepare",
+      "normalized": "prepare",
+      "start": 39.46,
+      "end": 39.7,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "five",
+      "normalized": "five",
+      "start": 39.7,
+      "end": 40.2,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "questions",
+      "normalized": "questions",
+      "start": 40.2,
+      "end": 40.6,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "this",
+      "normalized": "this",
+      "start": 40.6,
+      "end": 40.98,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "evening",
+      "normalized": "evening",
+      "start": 40.98,
+      "end": 41.3,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 41.3,
+      "end": 41.6,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "collect",
+      "normalized": "collect",
+      "start": 41.6,
+      "end": 41.9,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "answers",
+      "normalized": "answers",
+      "start": 41.9,
+      "end": 42.4,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "near",
+      "normalized": "near",
+      "start": 42.4,
+      "end": 42.72,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 42.72,
+      "end": 42.9,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "dining",
+      "normalized": "dining",
+      "start": 42.9,
+      "end": 43.12,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "hall",
+      "normalized": "hall",
+      "start": 43.12,
+      "end": 43.46,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "tomorrow",
+      "normalized": "tomorrow",
+      "start": 43.46,
+      "end": 43.94,
+      "sentence_index": 5,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "status": "ready",
+    "version": 2,
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 98,
+        "anchored_count": 97,
+        "interpolated_count": 1,
+        "updated_at": "2026-12-20T10:39:24Z"
+      },
+      "phonetics": {
+        "status": "ready",
+        "provider": "cmudict+rule",
+        "coverage_percent": 100,
+        "known_words": 98,
+        "total_words": 98,
+        "updated_at": "2026-12-19T12:55:30Z"
+      },
+      "enrichment": {
+        "status": "ready",
+        "provider": "curated",
+        "question_count": 4,
+        "updated_at": "2026-12-19T12:55:30Z"
+      }
+    },
+    "warnings": [],
+    "completed_at": "2026-12-19T12:55:30Z",
+    "builder": "scripts/build_library.py"
+  }
+}

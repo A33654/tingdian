@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "description": "W3 ?????????????3 ??? ? 20 ??",
+  "annotationPolicy": "???? wav2vec2 ?????????????????????????????????????????????????",
+  "sets": [
+    {
+      "id": "alignment-manual-1",
+      "materialId": "museum-night-tour",
+      "audioUrl": "/assets/library/originals/museum-night-tour.wav",
+      "evidenceQuestionId": "museum-night-tour-q1",
+      "evidenceSentenceIndex": 1,
+      "annotationMethod": "wav2vec2 ?????????????????????????",
+      "annotatorNotes": "TTS ????20 ????? S1 ?????????????????",
+      "words": [
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 0,
+          "word": "Visitors",
+          "start": 5.68,
+          "end": 6.1
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 1,
+          "word": "will",
+          "start": 6.16,
+          "end": 6.32
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 2,
+          "word": "be",
+          "start": 6.36,
+          "end": 6.44
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 3,
+          "word": "able",
+          "start": 6.56,
+          "end": 6.74
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 4,
+          "word": "to",
+          "start": 6.82,
+          "end": 6.9
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 5,
+          "word": "see",
+          "start": 6.98,
+          "end": 7.12
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 6,
+          "word": "a",
+          "start": 7.2,
+          "end": 7.22
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 7,
+          "word": "newly",
+          "start": 7.28,
+          "end": 7.54
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 8,
+          "word": "restored",
+          "start": 7.62,
+          "end": 8.04
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 9,
+          "word": "collection",
+          "start": 8.12,
+          "end": 8.58
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 10,
+          "word": "of",
+          "start": 8.68,
+          "end": 8.72
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 11,
+          "word": "ancient",
+          "start": 8.86,
+          "end": 9.12
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 12,
+          "word": "maps",
+          "start": 9.22,
+          "end": 9.52
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 13,
+          "word": "and",
+          "start": 9.66,
+          "end": 9.74
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 14,
+          "word": "join",
+          "start": 9.8,
+          "end": 10.04
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 15,
+          "word": "short",
+          "start": 10.2,
+          "end": 10.42
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 16,
+          "word": "talks",
+          "start": 10.52,
+          "end": 10.82
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 17,
+          "word": "by",
+          "start": 10.9,
+          "end": 11.02
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 18,
+          "word": "museum",
+          "start": 11.14,
+          "end": 11.54
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 19,
+          "word": "historians",
+          "start": 11.64,
+          "end": 12.3
+        }
+      ]
+    },
+    {
+      "id": "alignment-manual-2",
+      "materialId": "campus-sustainability",
+      "audioUrl": "/assets/library/originals/campus-sustainability.wav",
+      "evidenceQuestionId": "campus-sustainability-q1",
+      "evidenceSentenceIndex": 1,
+      "annotationMethod": "wav2vec2 ?????????????????????????",
+      "annotatorNotes": "????? S1 ?? 18 ????? S2 ? 2 ??Yes/We ???????????",
+      "words": [
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 0,
+          "word": "Yes",
+          "start": 5.88,
+          "end": 6.1
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 1,
+          "word": "We",
+          "start": 7.28,
+          "end": 7.36
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 2,
+          "word": "are",
+          "start": 7.44,
+          "end": 7.54
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 3,
+          "word": "looking",
+          "start": 7.6,
+          "end": 7.88
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 4,
+          "word": "for",
+          "start": 7.96,
+          "end": 8.08
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 5,
+          "word": "volunteers",
+          "start": 8.16,
+          "end": 8.8
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 6,
+          "word": "to",
+          "start": 8.88,
+          "end": 8.98
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 7,
+          "word": "help",
+          "start": 9.06,
+          "end": 9.24
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 8,
+          "word": "students",
+          "start": 9.34,
+          "end": 9.74
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 9,
+          "word": "grow",
+          "start": 9.8,
+          "end": 10.02
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 10,
+          "word": "vegetables",
+          "start": 10.16,
+          "end": 10.68
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 11,
+          "word": "on",
+          "start": 10.82,
+          "end": 10.86
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 12,
+          "word": "the",
+          "start": 10.92,
+          "end": 11.0
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 13,
+          "word": "roof",
+          "start": 11.04,
+          "end": 11.22
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 14,
+          "word": "of",
+          "start": 11.3,
+          "end": 11.34
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 15,
+          "word": "the",
+          "start": 11.4,
+          "end": 11.48
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 16,
+          "word": "science",
+          "start": 11.54,
+          "end": 11.92
+        },
+        {
+          "sentenceIndex": 1,
+          "wordIndex": 17,
+          "word": "building",
+          "start": 12.02,
+          "end": 12.36
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 0,
+          "word": "That",
+          "start": 13.8,
+          "end": 13.96
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 1,
+          "word": "sounds",
+          "start": 14.06,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "id": "alignment-manual-3",
+      "materialId": "cet6-2022-12-set1-conv-1",
+      "audioUrl": "/assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-conv-1.m4a",
+      "evidenceQuestionId": "cet6-2022-12-set1-conv-1-q1",
+      "evidenceSentenceIndex": 2,
+      "annotationMethod": "wav2vec2 ?????? + ???????????????20 ???????? S2?",
+      "annotatorNotes": "?????????????????/???????????? Oh/I/so/I'm ????????",
+      "words": [
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 0,
+          "word": "Oh",
+          "start": 10.2,
+          "end": 10.5
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 1,
+          "word": "I",
+          "start": 10.62,
+          "end": 10.8
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 2,
+          "word": "haven't",
+          "start": 10.82,
+          "end": 11.12
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 3,
+          "word": "even",
+          "start": 11.14,
+          "end": 11.3
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 4,
+          "word": "started",
+          "start": 11.52,
+          "end": 11.8
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 5,
+          "word": "writing",
+          "start": 11.9,
+          "end": 12.3
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 6,
+          "word": "mine",
+          "start": 12.34,
+          "end": 12.56
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 7,
+          "word": "yet",
+          "start": 12.62,
+          "end": 12.8
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 8,
+          "word": "so",
+          "start": 13.74,
+          "end": 13.88
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 9,
+          "word": "I'm",
+          "start": 13.9,
+          "end": 14.22
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 10,
+          "word": "really",
+          "start": 14.24,
+          "end": 14.42
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 11,
+          "word": "worried",
+          "start": 14.44,
+          "end": 14.76
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 12,
+          "word": "about",
+          "start": 14.78,
+          "end": 15.0
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 13,
+          "word": "finishing",
+          "start": 15.14,
+          "end": 15.56
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 14,
+          "word": "by",
+          "start": 15.8,
+          "end": 15.9
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 15,
+          "word": "the",
+          "start": 15.94,
+          "end": 16.06
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 16,
+          "word": "end",
+          "start": 16.1,
+          "end": 16.26
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 17,
+          "word": "of",
+          "start": 16.28,
+          "end": 16.36
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 18,
+          "word": "next",
+          "start": 16.42,
+          "end": 16.6
+        },
+        {
+          "sentenceIndex": 2,
+          "wordIndex": 19,
+          "word": "semester",
+          "start": 16.64,
+          "end": 17.26
+        }
+      ]
+    }
+  ]
+}

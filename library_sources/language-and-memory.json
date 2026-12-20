@@ -1,0 +1,112 @@
+{
+  "id": "language-and-memory",
+  "title": "Language Learning and Memory · 科普篇章",
+  "subtitle": "每天二十分钟外语练习与老年认知",
+  "level": "CET-6",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "语言学习与记忆",
+  "scene": "认知科学科普",
+  "difficulty": "进阶",
+  "transcript": [
+    "Learning a second language as an adult can feel slow and frustrating.",
+    "However, a study of older adults found that studying a new language for just twenty minutes a day improved attention and memory after twelve weeks.",
+    "The effect was strongest among participants who practiced speaking aloud rather than only reading vocabulary lists.",
+    "Researchers believe that speaking combines attention, memory, and rapid decision-making.",
+    "They caution that language learning is not a replacement for medical treatment, but it may be a practical way to keep the mind active."
+  ],
+  "questions": [
+    {
+      "stem": "What did the study of older adults find?",
+      "options": [
+        "Reading vocabulary lists improved memory most",
+        "Language learning reduced attention",
+        "Twenty minutes a day improved attention and memory after twelve weeks",
+        "Older adults could not learn a new language"
+      ],
+      "answer": 2,
+      "evidence": 1,
+      "type": "研究结论",
+      "traps": []
+    },
+    {
+      "stem": "Which participants showed the strongest effect?",
+      "options": [
+        "Those who only read vocabulary lists",
+        "Those who practiced speaking aloud",
+        "Those who studied grammar rules only",
+        "Those who learned without speaking"
+      ],
+      "answer": 1,
+      "evidence": 2,
+      "type": "对比细节",
+      "traps": []
+    },
+    {
+      "stem": "What do the researchers caution?",
+      "options": [
+        "Language learning is too difficult for adults",
+        "It is not a replacement for medical treatment",
+        "Memory cannot improve after sixty",
+        "Speaking should be avoided"
+      ],
+      "answer": 1,
+      "evidence": 4,
+      "type": "观点态度",
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "frustrating",
+      "ipa": "/ˈfrʌstreɪtɪŋ/",
+      "meaning": "adj. 令人沮丧的",
+      "sentenceIndex": 0
+    },
+    {
+      "word": "caution",
+      "ipa": "/ˈkɔːʃən/",
+      "meaning": "v. 提醒；告诫",
+      "sentenceIndex": 4
+    },
+    {
+      "word": "active",
+      "ipa": "/ˈæktɪv/",
+      "meaning": "adj. 活跃的",
+      "sentenceIndex": 4
+    }
+  ],
+  "audio_file": "assets/library/originals/language-and-memory.wav",
+  "audio_url": "/assets/library/originals/language-and-memory.wav",
+  "accent": "美音 · 合成演示",
+  "duration": 37.645,
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 4.71
+    },
+    {
+      "start": 5.05,
+      "end": 14.57
+    },
+    {
+      "start": 14.91,
+      "end": 22.345
+    },
+    {
+      "start": 22.685,
+      "end": 28.79
+    },
+    {
+      "start": 29.13,
+      "end": 37.645
+    }
+  ],
+  "content_origin": "original",
+  "tag": "系统原创",
+  "source_type": "mock"
+}

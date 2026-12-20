@@ -1,0 +1,151 @@
+{
+  "id": "cet4-news-3",
+  "title": "News Report Three · 动物园播放鸟鸣帮助鹦鹉社交",
+  "subtitle": "2025 年 12 月四级第一套 · Section A 短篇新闻",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "A",
+  "section_label": "Section A 短篇新闻",
+  "category": "短篇新闻",
+  "group_type": "短篇新闻",
+  "topic": "动物行为研究",
+  "scene": "科研新闻",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 21.88,
+  "audio_file": "assets/papers/cet4-2025-12-set1/cet4-news-3.wav",
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-news-3.wav",
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "preserve_enrichment": true,
+  "transcript": [
+    "Researchers at Greenleaf Zoo have begun using recorded bird calls to help young parrots learn social behavior.",
+    "The birds exposed to the recordings were more likely to share food and interact with other birds, according to a six-month study.",
+    "The researchers plan to extend the project to other social animals next year."
+  ],
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 7.375
+    },
+    {
+      "start": 7.715,
+      "end": 16.08
+    },
+    {
+      "start": 16.42,
+      "end": 21.88
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q5",
+      "number": 5,
+      "type": "目的细节",
+      "stem": "What are the zoo researchers using recorded bird calls to do?",
+      "options": [
+        "Attract wild birds to the zoo",
+        "Teach young parrots social behavior",
+        "Reduce noise in the bird house",
+        "Train visitors to feed parrots"
+      ],
+      "answer": 1,
+      "evidence": 0,
+      "points": 7.1,
+      "explanation": "首句说明录下的鸟鸣用于帮助幼年鹦鹉学习社交行为。",
+      "replacements": [],
+      "signals": [
+        "using ... to",
+        "help ... learn"
+      ],
+      "traps": [
+        "原词陷阱",
+        "因果倒置"
+      ],
+      "option_analysis": [
+        "吸引野鸟原文未说",
+        "正确：教幼鹦鹉社交行为",
+        "原文未提及减噪",
+        "对象偷换为游客"
+      ]
+    },
+    {
+      "id": "cet4-q6",
+      "number": 6,
+      "type": "研究结论",
+      "stem": "What did the six-month study find?",
+      "options": [
+        "The birds ate much more food",
+        "Recorded birds shared food and interacted more",
+        "The birds slept less each night",
+        "The birds avoided contact with others"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "share food and interact with other birds 对应选项中的两个结果。",
+      "replacements": [],
+      "signals": [
+        "study",
+        "more likely to"
+      ],
+      "traps": [
+        "因果倒置",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "食量增加无依据",
+        "正确：更愿意分享食物并互动",
+        "睡眠情况未提",
+        "与原文结果相反"
+      ]
+    },
+    {
+      "id": "cet4-q7",
+      "number": 7,
+      "type": "未来行动",
+      "stem": "What will the researchers do next year?",
+      "options": [
+        "Move the parrots into the wild",
+        "Extend the project to other social animals",
+        "Stop using recorded calls",
+        "Study only adult parrots"
+      ],
+      "answer": 1,
+      "evidence": 2,
+      "points": 7.1,
+      "explanation": "结尾句中的 extend the project to other social animals 是下一步计划。",
+      "replacements": [],
+      "signals": [
+        "plan to",
+        "next year"
+      ],
+      "traps": [
+        "数字偷换",
+        "范围扩大"
+      ],
+      "option_analysis": [
+        "放归野外未提",
+        "正确：推广到其他群居动物",
+        "与原文相反",
+        "研究范围被缩小"
+      ]
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "interact",
+      "word": "interact",
+      "ipa": "/ˌɪntərˈækt/",
+      "meaning": "v. 互动",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "content_origin": "original",
+  "source_type": "mock"
+}

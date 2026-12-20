@@ -1,0 +1,155 @@
+{
+  "id": "cet4-passage-2",
+  "title": "Passage Two · 城市树木的双重作用",
+  "subtitle": "2025 年 12 月四级第一套 · Section C 听力篇章",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "C",
+  "section_label": "Section C 听力篇章",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "城市生态与公共健康",
+  "scene": "环保科普",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 28.86,
+  "audio_file": "assets/papers/cet4-2025-12-set1/cet4-passage-2.wav",
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-passage-2.wav",
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "preserve_enrichment": true,
+  "transcript": [
+    "City trees do much more than make streets look attractive.",
+    "A new report shows that trees can lower summer temperatures by several degrees and reduce the amount of rainwater that flows into city drains.",
+    "The report also notes that neighborhoods with more trees report fewer heat-related health problems.",
+    "For these reasons, several cities are now offering free trees to residents who agree to water them for the first two years."
+  ],
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 4.19
+    },
+    {
+      "start": 4.53,
+      "end": 13.575
+    },
+    {
+      "start": 13.915,
+      "end": 20.4
+    },
+    {
+      "start": 20.74,
+      "end": 28.86
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q19",
+      "number": 19,
+      "type": "报告发现",
+      "stem": "What does the new report show city trees can do?",
+      "options": [
+        "Lower temperatures and reduce rainwater in city drains",
+        "Increase traffic in summer",
+        "Attract only a small number of birds",
+        "Replace all air-conditioning systems"
+      ],
+      "answer": 0,
+      "evidence": 1,
+      "points": 14.2,
+      "explanation": "report shows that 后列出降温与减少雨水流入排水系统两项作用。",
+      "replacements": [],
+      "signals": [
+        "report shows",
+        "lower ... and reduce"
+      ],
+      "traps": [
+        "无中生有",
+        "范围扩大"
+      ],
+      "option_analysis": [
+        "正确：两个作用完整对应",
+        "交通影响未提",
+        "只字未提鸟类数量",
+        "replace all 过于绝对"
+      ]
+    },
+    {
+      "id": "cet4-q20",
+      "number": 20,
+      "type": "对比细节",
+      "stem": "What is reported about neighborhoods with more trees?",
+      "options": [
+        "They have more car accidents",
+        "They receive less rainfall",
+        "They report fewer heat-related health problems",
+        "They have more expensive homes"
+      ],
+      "answer": 2,
+      "evidence": 2,
+      "points": 14.2,
+      "explanation": "also notes 引出树木较多的社区报告更少与高温相关的健康问题。",
+      "replacements": [],
+      "signals": [
+        "also notes",
+        "fewer heat-related"
+      ],
+      "traps": [
+        "因果倒置",
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "交通事故未提",
+        "降雨量减少是全球机制，不是社区比较",
+        "正确：较少高温相关健康问题",
+        "房价原文未提"
+      ]
+    },
+    {
+      "id": "cet4-q21",
+      "number": 21,
+      "type": "条件细节",
+      "stem": "What must residents do to receive free trees?",
+      "options": [
+        "Water them for the first two years",
+        "Pay a small delivery fee",
+        "Plant them only on city streets",
+        "Attend a training class"
+      ],
+      "answer": 0,
+      "evidence": 3,
+      "points": 14.2,
+      "explanation": "agree to water them for the first two years 是领取免费树木的条件。",
+      "replacements": [],
+      "signals": [
+        "agree to",
+        "for the first two years"
+      ],
+      "traps": [
+        "数字偷换"
+      ],
+      "option_analysis": [
+        "正确：前两年负责浇水",
+        "原文说免费，不要求费用",
+        "种植地点未限制",
+        "培训课程未提"
+      ]
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "drain",
+      "word": "drain",
+      "ipa": "/dreɪn/",
+      "meaning": "n. 排水管；下水道",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "content_origin": "original",
+  "source_type": "mock"
+}

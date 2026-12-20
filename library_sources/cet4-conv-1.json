@@ -1,0 +1,196 @@
+{
+  "id": "cet4-conv-1",
+  "title": "Conversation One · 校园志愿者招募会",
+  "subtitle": "2025 年 12 月四级第一套 · Section B 长对话",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "B",
+  "section_label": "Section B 长对话",
+  "category": "长对话",
+  "group_type": "长对话",
+  "topic": "校园志愿服务",
+  "scene": "校园对话",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 40.415,
+  "audio_file": "assets/papers/cet4-2025-12-set1/cet4-conv-1.wav",
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-conv-1.wav",
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "preserve_enrichment": true,
+  "transcript": [
+    "Hi Mark, are you coming to the campus volunteer fair this afternoon?",
+    "I'd like to, but I promised to help my roommate move into his new apartment.",
+    "Could you stop by for half an hour? Several community groups are looking for students to teach children at the weekend.",
+    "Actually, teaching children sounds interesting. I used to tutor math at a community center.",
+    "Perfect. The reading club needs volunteers on Saturday mornings, and training will be provided.",
+    "Then I'll come at two o'clock and sign up at the reading club booth."
+  ],
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 5.285
+    },
+    {
+      "start": 5.625,
+      "end": 11.205
+    },
+    {
+      "start": 11.545,
+      "end": 19.715
+    },
+    {
+      "start": 20.055,
+      "end": 27.53
+    },
+    {
+      "start": 27.87,
+      "end": 35.605
+    },
+    {
+      "start": 35.945,
+      "end": 40.415
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q8",
+      "number": 8,
+      "type": "主旨话题",
+      "stem": "What are the speakers mainly talking about?",
+      "options": [
+        "A campus volunteer fair",
+        "A reading exam",
+        "A community library",
+        "A part-time job application"
+      ],
+      "answer": 0,
+      "evidence": 0,
+      "points": 7.1,
+      "explanation": "整段对话围绕下午校园志愿者招募会及报名展开。",
+      "replacements": [],
+      "signals": [
+        "volunteer fair",
+        "sign up"
+      ],
+      "traps": [
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "正确：校园志愿者招募会",
+        "考试原文未提",
+        "图书馆只是其中一个社团",
+        "兼职工作范围错误"
+      ]
+    },
+    {
+      "id": "cet4-q9",
+      "number": 9,
+      "type": "原因细节",
+      "stem": "Why can't Mark stay at the fair for long at first?",
+      "options": [
+        "He has a class in the afternoon",
+        "He must help his roommate move",
+        "He has to tutor math",
+        "He needs to prepare a speech"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "but 后说明他答应帮室友搬进新公寓。",
+      "replacements": [],
+      "signals": [
+        "but",
+        "promised to"
+      ],
+      "traps": [
+        "因果倒置",
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "课程时间偷换",
+        "正确：帮室友搬家",
+        "家教是过去经历",
+        "原文未提演讲"
+      ]
+    },
+    {
+      "id": "cet4-q10",
+      "number": 10,
+      "type": "经历细节",
+      "stem": "What experience does Mark have?",
+      "options": [
+        "Teaching math at a community center",
+        "Working in a public library",
+        "Leading a student reading club",
+        "Organizing campus fairs"
+      ],
+      "answer": 0,
+      "evidence": 3,
+      "points": 7.1,
+      "explanation": "used to tutor math at a community center 说明他以前在社区中心教数学。",
+      "replacements": [],
+      "signals": [
+        "used to",
+        "tutor math"
+      ],
+      "traps": [
+        "数字偷换",
+        "行动错位"
+      ],
+      "option_analysis": [
+        "正确：社区中心教数学",
+        "图书馆工作未提",
+        "阅读社团只是招募方",
+        "组织招募会未提"
+      ]
+    },
+    {
+      "id": "cet4-q11",
+      "number": 11,
+      "type": "行动推断",
+      "stem": "What will Mark do next?",
+      "options": [
+        "Go to his afternoon class",
+        "Meet Professor Lee",
+        "Come at two and sign up at the reading club booth",
+        "Help his roommate move on Saturday"
+      ],
+      "answer": 2,
+      "evidence": 5,
+      "points": 7.1,
+      "explanation": "对话结尾 Mark 明确说两点来并在阅读社团摊位报名。",
+      "replacements": [],
+      "signals": [
+        "Then",
+        "I'll come"
+      ],
+      "traps": [
+        "数字偷换",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "课程原文未提",
+        "Professor Lee 不属于本段",
+        "正确：两点到场并去阅读社团摊位",
+        "搬家发生在对话前，不是下一步"
+      ]
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "booth",
+      "word": "booth",
+      "ipa": "/buːθ/",
+      "meaning": "n. 展位；摊位",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "content_origin": "original",
+  "source_type": "mock"
+}

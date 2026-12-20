@@ -1,0 +1,112 @@
+{
+  "id": "campus-sustainability",
+  "title": "Campus Garden Project · 校园对话",
+  "subtitle": "学生办公室招募屋顶菜园志愿者",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "category": "长对话",
+  "group_type": "长对话",
+  "topic": "校园环保与劳动教育",
+  "scene": "校园志愿者咨询",
+  "difficulty": "基础",
+  "transcript": [
+    "Excuse me, is this the student office for the campus garden project?",
+    "Yes. We are looking for volunteers to help students grow vegetables on the roof of the science building.",
+    "That sounds useful. I have never planted anything, so I'm worried about making mistakes.",
+    "Don't worry. A short training session is offered every Friday afternoon, and experienced students work with newcomers.",
+    "Great. I'll sign up for this week and bring two friends who are interested in gardening."
+  ],
+  "questions": [
+    {
+      "stem": "What is the campus garden project looking for?",
+      "options": [
+        "Student volunteers",
+        "New science teachers",
+        "Gardening tools",
+        "Extra classrooms"
+      ],
+      "answer": 0,
+      "evidence": 1,
+      "type": "目的细节",
+      "traps": []
+    },
+    {
+      "stem": "Why is the woman worried?",
+      "options": [
+        "She has no experience planting",
+        "She is busy every Friday",
+        "She has not paid the fee",
+        "Her friends dislike the project"
+      ],
+      "answer": 0,
+      "evidence": 2,
+      "type": "原因细节",
+      "traps": []
+    },
+    {
+      "stem": "What will the woman do next?",
+      "options": [
+        "Join a training session next month",
+        "Sign up and bring two friends",
+        "Visit the science building alone",
+        "Start a new garden club"
+      ],
+      "answer": 1,
+      "evidence": 4,
+      "type": "行动推断",
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "volunteer",
+      "ipa": "/ˌvɑlənˈtɪr/",
+      "meaning": "n. 志愿者",
+      "sentenceIndex": 1
+    },
+    {
+      "word": "training",
+      "ipa": "/ˈtreɪnɪŋ/",
+      "meaning": "n. 培训",
+      "sentenceIndex": 3
+    },
+    {
+      "word": "newcomer",
+      "ipa": "/ˈnuːkʌmər/",
+      "meaning": "n. 新来者；新手",
+      "sentenceIndex": 3
+    }
+  ],
+  "audio_file": "assets/library/originals/campus-sustainability.wav",
+  "audio_url": "/assets/library/originals/campus-sustainability.wav",
+  "accent": "美音 · 双人合成演示",
+  "duration": 37.775,
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 5.38
+    },
+    {
+      "start": 5.72,
+      "end": 13.335
+    },
+    {
+      "start": 13.675,
+      "end": 21.185
+    },
+    {
+      "start": 21.525,
+      "end": 30.94
+    },
+    {
+      "start": 31.28,
+      "end": 37.775
+    }
+  ],
+  "content_origin": "original",
+  "tag": "系统原创",
+  "source_type": "mock"
+}

@@ -1,0 +1,2917 @@
+{
+  "id": "deep-sea-microplastics",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "title": "Deep-Sea Microplastics · 学术讲座",
+  "subtitle": "微塑料如何通过海洋雪进入深海",
+  "tag": "系统原创",
+  "level": "CET-6",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "category": "讲话/报道/讲座",
+  "group_type": "讲座",
+  "topic": "深海微塑料与食物链",
+  "scene": "学术讲座",
+  "accent": "美音 · 合成演示",
+  "difficulty": "进阶",
+  "duration": 40.538,
+  "audio_url": "/assets/library/originals/deep-sea-microplastics.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "Good evening. Tonight I want to discuss how tiny pieces of plastic reach the deepest parts of the ocean.",
+      "start": 0.0,
+      "end": 6.58,
+      "ipa": "/ˈɡʊd ˈiv·nɪŋ tən·ˈaɪt ˈaɪ ˈwɑnt ˈtu dɪs·ˈkʌs ˈhaʊ ˈtaɪn·i ˈpis·əz ˈʌv ˈplæs·tɪk ˈritʃ ðə ˈdip·əst ˈpɑrts ˈʌv ðə ˈoʊʃ·ən/",
+      "syllables": [
+        "ˈɡʊd",
+        "ˈiv·nɪŋ",
+        "tən·ˈaɪt",
+        "ˈaɪ",
+        "ˈwɑnt",
+        "ˈtu",
+        "dɪs·ˈkʌs",
+        "ˈhaʊ",
+        "ˈtaɪn·i",
+        "ˈpis·əz",
+        "ˈʌv",
+        "ˈplæs·tɪk",
+        "ˈritʃ",
+        "ðə",
+        "ˈdip·əst",
+        "ˈpɑrts",
+        "ˈʌv",
+        "ðə",
+        "ˈoʊʃ·ən"
+      ],
+      "stress": [
+        "ˈɡʊd",
+        "ˈiv·nɪŋ",
+        "tən·ˈaɪt",
+        "ˈaɪ",
+        "ˈwɑnt",
+        "ˈtu",
+        "dɪs·ˈkʌs",
+        "ˈhaʊ",
+        "ˈtaɪn·i",
+        "ˈpis·əz",
+        "ˈʌv",
+        "ˈplæs·tɪk",
+        "ˈritʃ",
+        "ˈdip·əst",
+        "ˈpɑrts",
+        "ˈʌv",
+        "ˈoʊʃ·ən"
+      ],
+      "soundPoints": [
+        "good + evening：good 的词尾辅音接到 evening 的开头元音上，两个词之间不留停顿。 good / evening → 词尾辅音滑动到下一词",
+        "tonight + i：tonight 的词尾辅音接到 i 的开头元音上，两个词之间不留停顿。 tonight / i → 词尾辅音滑动到下一词",
+        "want + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "pieces + of：pieces 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。 pieces / of → 词尾辅音滑动到下一词",
+        "reach + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/ɡʊd iv·nɪŋ tən·aɪt aɪ wɑnt tu dɪs·kʌs haʊ taɪn·i pis·əz ʌv plæs·tɪk ritʃ ðə dip·əst pɑrts ʌv ðə oʊʃ·ən/",
+        "actual": "/ɡʊd‿iv·nɪŋ tən·aɪt‿aɪ wɑnt‿tu dɪs·kʌs haʊ taɪn·i pis·əz‿ʌv plæs·tɪk ritʃ‿ðə dip·əst pɑrts ʌv ðə oʊʃ·ən/"
+      },
+      "annotations": [
+        {
+          "title": "good + evening",
+          "type": "辅音+元音连读",
+          "desc": "good 的词尾辅音接到 evening 的开头元音上，两个词之间不留停顿。",
+          "sound": "good / evening → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a0",
+          "uid": "deep-sea-microplastics:0:0",
+          "after": "good",
+          "afterIndex": 0
+        },
+        {
+          "title": "tonight + i",
+          "type": "辅音+元音连读",
+          "desc": "tonight 的词尾辅音接到 i 的开头元音上，两个词之间不留停顿。",
+          "sound": "tonight / i → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a1",
+          "uid": "deep-sea-microplastics:0:1",
+          "after": "tonight",
+          "afterIndex": 2
+        },
+        {
+          "title": "want + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "deep-sea-microplastics-a2",
+          "uid": "deep-sea-microplastics:0:2",
+          "after": "want",
+          "afterIndex": 4
+        },
+        {
+          "title": "pieces + of",
+          "type": "辅音+元音连读",
+          "desc": "pieces 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。",
+          "sound": "pieces / of → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a3",
+          "uid": "deep-sea-microplastics:0:3",
+          "after": "pieces",
+          "afterIndex": 9
+        },
+        {
+          "title": "reach + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "deep-sea-microplastics-a4",
+          "uid": "deep-sea-microplastics:0:4",
+          "after": "reach",
+          "afterIndex": 12
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Good",
+          "normalized": "good",
+          "start": 0.0,
+          "end": 0.26,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "evening",
+          "normalized": "evening",
+          "start": 0.26,
+          "end": 0.58,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "Tonight",
+          "normalized": "tonight",
+          "start": 1.66,
+          "end": 2.0,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "I",
+          "normalized": "i",
+          "start": 2.0,
+          "end": 2.24,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "want",
+          "normalized": "want",
+          "start": 2.24,
+          "end": 2.46,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 2.46,
+          "end": 2.62,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "discuss",
+          "normalized": "discuss",
+          "start": 2.62,
+          "end": 2.88,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "how",
+          "normalized": "how",
+          "start": 2.88,
+          "end": 3.28,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "tiny",
+          "normalized": "tiny",
+          "start": 3.28,
+          "end": 3.58,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "pieces",
+          "normalized": "pieces",
+          "start": 3.58,
+          "end": 4.0,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "of",
+          "normalized": "of",
+          "start": 4.0,
+          "end": 4.32,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "plastic",
+          "normalized": "plastic",
+          "start": 4.32,
+          "end": 4.58,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "reach",
+          "normalized": "reach",
+          "start": 4.58,
+          "end": 5.02,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 5.02,
+          "end": 5.28,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "deepest",
+          "normalized": "deepest",
+          "start": 5.28,
+          "end": 5.52,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "parts",
+          "normalized": "parts",
+          "start": 5.52,
+          "end": 5.9,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "of",
+          "normalized": "of",
+          "start": 5.9,
+          "end": 6.16,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 6.16,
+          "end": 6.28,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "ocean",
+          "normalized": "ocean",
+          "start": 6.28,
+          "end": 6.58,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "Most research has focused on floating waste near the surface, but a new study shows that small particles can sink much faster when they are carried inside marine snow.",
+      "start": 7.84,
+      "end": 17.92,
+      "ipa": "/ˈmoʊst ris·ˈɝtʃ ˈhæz ˈfoʊk·əst ˈɑn ˈfloʊt·ɪŋ ˈweɪst ˈnɪr ðə ˈsɝf·əs ˈbʌt ə ˈnu ˈstʌd·i ˈʃoʊz ˈðæt ˈsmɔl ˈpɑr·tək·əlz ˈkæn ˈsɪŋk ˈmʌtʃ ˈfæs·tɚ ˈwɛn ˈðeɪ ˈɑr ˈkær·id ˌɪn·ˈsaɪd mɚ·ˈin ˈsnoʊ/",
+      "syllables": [
+        "ˈmoʊst",
+        "ris·ˈɝtʃ",
+        "ˈhæz",
+        "ˈfoʊk·əst",
+        "ˈɑn",
+        "ˈfloʊt·ɪŋ",
+        "ˈweɪst",
+        "ˈnɪr",
+        "ðə",
+        "ˈsɝf·əs",
+        "ˈbʌt",
+        "ə",
+        "ˈnu",
+        "ˈstʌd·i",
+        "ˈʃoʊz",
+        "ˈðæt",
+        "ˈsmɔl",
+        "ˈpɑr·tək·əlz",
+        "ˈkæn",
+        "ˈsɪŋk",
+        "ˈmʌtʃ",
+        "ˈfæs·tɚ",
+        "ˈwɛn",
+        "ˈðeɪ",
+        "ˈɑr",
+        "ˈkær·id",
+        "ˌɪn·ˈsaɪd",
+        "mɚ·ˈin",
+        "ˈsnoʊ"
+      ],
+      "stress": [
+        "ˈmoʊst",
+        "ris·ˈɝtʃ",
+        "ˈhæz",
+        "ˈfoʊk·əst",
+        "ˈɑn",
+        "ˈfloʊt·ɪŋ",
+        "ˈweɪst",
+        "ˈnɪr",
+        "ˈsɝf·əs",
+        "ˈbʌt",
+        "ˈnu",
+        "ˈstʌd·i",
+        "ˈʃoʊz",
+        "ˈðæt",
+        "ˈsmɔl",
+        "ˈpɑr·tək·əlz",
+        "ˈkæn",
+        "ˈsɪŋk",
+        "ˈmʌtʃ",
+        "ˈfæs·tɚ",
+        "ˈwɛn",
+        "ˈðeɪ",
+        "ˈɑr",
+        "ˈkær·id",
+        "ˌɪn·ˈsaɪd",
+        "mɚ·ˈin",
+        "ˈsnoʊ"
+      ],
+      "soundPoints": [
+        "focused + on：focused 的词尾辅音接到 on 的开头元音上，两个词之间不留停顿。 focused / on → 词尾辅音滑动到下一词",
+        "near + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "but + a：but 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 but / a → 词尾辅音滑动到下一词",
+        "shows + that：that 是常见功能词，在自然语流里通常轻读，元音中心化。 that 弱化为 /ə/ 或 /ɪ/",
+        "particles + can：can 是常见功能词，在自然语流里通常轻读，元音中心化。 can 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/moʊst ris·ɝtʃ hæz foʊk·əst ɑn floʊt·ɪŋ weɪst nɪr ðə sɝf·əs bʌt ə nu stʌd·i ʃoʊz ðæt smɔl pɑr·tək·əlz kæn sɪŋk mʌtʃ fæs·tɚ wɛn ðeɪ ɑr kær·id ɪn·saɪd mɚ·in snoʊ/",
+        "actual": "/moʊst ris·ɝtʃ hæz foʊk·əst‿ɑn floʊt·ɪŋ weɪst nɪr‿ðə sɝf·əs bʌt‿ə nu stʌd·i ʃoʊz‿ðæt smɔl pɑr·tək·əlz‿kæn sɪŋk mʌtʃ fæs·tɚ wɛn ðeɪ ɑr kær·id ɪn·saɪd mɚ·in snoʊ/"
+      },
+      "annotations": [
+        {
+          "title": "focused + on",
+          "type": "辅音+元音连读",
+          "desc": "focused 的词尾辅音接到 on 的开头元音上，两个词之间不留停顿。",
+          "sound": "focused / on → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a0",
+          "uid": "deep-sea-microplastics:1:0",
+          "after": "focused",
+          "afterIndex": 3
+        },
+        {
+          "title": "near + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "deep-sea-microplastics-a1",
+          "uid": "deep-sea-microplastics:1:1",
+          "after": "near",
+          "afterIndex": 7
+        },
+        {
+          "title": "but + a",
+          "type": "辅音+元音连读",
+          "desc": "but 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "but / a → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a2",
+          "uid": "deep-sea-microplastics:1:2",
+          "after": "but",
+          "afterIndex": 10
+        },
+        {
+          "title": "shows + that",
+          "type": "功能词弱读",
+          "desc": "that 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "that 弱化为 /ə/ 或 /ɪ/",
+          "id": "deep-sea-microplastics-a3",
+          "uid": "deep-sea-microplastics:1:3",
+          "after": "shows",
+          "afterIndex": 14
+        },
+        {
+          "title": "particles + can",
+          "type": "功能词弱读",
+          "desc": "can 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "can 弱化为 /ə/ 或 /ɪ/",
+          "id": "deep-sea-microplastics-a4",
+          "uid": "deep-sea-microplastics:1:4",
+          "after": "particles",
+          "afterIndex": 17
+        }
+      ],
+      "vocab": [
+        {
+          "word": "particle",
+          "ipa": "/ˈpɑːrtɪkəl/",
+          "meaning": "n. 微粒"
+        },
+        {
+          "word": "marine snow",
+          "ipa": "/məˈrin snoʊ/",
+          "meaning": "n. 海洋雪"
+        }
+      ],
+      "words": [
+        {
+          "word": "Most",
+          "normalized": "most",
+          "start": 7.84,
+          "end": 8.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "research",
+          "normalized": "research",
+          "start": 8.34,
+          "end": 8.72,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "has",
+          "normalized": "has",
+          "start": 8.72,
+          "end": 9.06,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "focused",
+          "normalized": "focused",
+          "start": 9.06,
+          "end": 9.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "on",
+          "normalized": "on",
+          "start": 9.34,
+          "end": 9.74,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "floating",
+          "normalized": "floating",
+          "start": 9.74,
+          "end": 9.98,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "waste",
+          "normalized": "waste",
+          "start": 9.98,
+          "end": 10.42,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "near",
+          "normalized": "near",
+          "start": 10.42,
+          "end": 10.76,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 10.76,
+          "end": 10.96,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "surface",
+          "normalized": "surface",
+          "start": 10.96,
+          "end": 11.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "but",
+          "normalized": "but",
+          "start": 11.98,
+          "end": 12.2,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 12.2,
+          "end": 12.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "new",
+          "normalized": "new",
+          "start": 12.34,
+          "end": 12.48,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "study",
+          "normalized": "study",
+          "start": 12.48,
+          "end": 12.78,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "shows",
+          "normalized": "shows",
+          "start": 12.78,
+          "end": 13.22,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 13.22,
+          "end": 13.5,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "small",
+          "normalized": "small",
+          "start": 13.5,
+          "end": 13.78,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "particles",
+          "normalized": "particles",
+          "start": 13.78,
+          "end": 14.26,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "can",
+          "normalized": "can",
+          "start": 14.26,
+          "end": 14.72,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "sink",
+          "normalized": "sink",
+          "start": 14.72,
+          "end": 14.98,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "much",
+          "normalized": "much",
+          "start": 14.98,
+          "end": 15.3,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "faster",
+          "normalized": "faster",
+          "start": 15.3,
+          "end": 15.7,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "when",
+          "normalized": "when",
+          "start": 15.7,
+          "end": 16.06,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "they",
+          "normalized": "they",
+          "start": 16.06,
+          "end": 16.22,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "are",
+          "normalized": "are",
+          "start": 16.22,
+          "end": 16.38,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "carried",
+          "normalized": "carried",
+          "start": 16.38,
+          "end": 16.74,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "inside",
+          "normalized": "inside",
+          "start": 16.74,
+          "end": 17.08,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "marine",
+          "normalized": "marine",
+          "start": 17.08,
+          "end": 17.48,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "snow",
+          "normalized": "snow",
+          "start": 17.48,
+          "end": 17.92,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "This material looks like soft white flakes and is formed from dead plants, animals, and other organic matter.",
+      "start": 19.16,
+      "end": 25.92,
+      "ipa": "/ˈðɪs mət·ˈɪr·i·əl ˈlʊks ˈlaɪk ˈsɑft ˈwaɪt ˈfleɪks ənd ˈɪz ˈfɔrmd ˈfrʌm ˈdɛd ˈplænts ˈæn·əm·əlz ənd ˈʌð·ɚ ɔr·ˈɡæn·ɪk ˈmæt·ɚ/",
+      "syllables": [
+        "ˈðɪs",
+        "mət·ˈɪr·i·əl",
+        "ˈlʊks",
+        "ˈlaɪk",
+        "ˈsɑft",
+        "ˈwaɪt",
+        "ˈfleɪks",
+        "ənd",
+        "ˈɪz",
+        "ˈfɔrmd",
+        "ˈfrʌm",
+        "ˈdɛd",
+        "ˈplænts",
+        "ˈæn·əm·əlz",
+        "ənd",
+        "ˈʌð·ɚ",
+        "ɔr·ˈɡæn·ɪk",
+        "ˈmæt·ɚ"
+      ],
+      "stress": [
+        "ˈðɪs",
+        "mət·ˈɪr·i·əl",
+        "ˈlʊks",
+        "ˈlaɪk",
+        "ˈsɑft",
+        "ˈwaɪt",
+        "ˈfleɪks",
+        "ˈɪz",
+        "ˈfɔrmd",
+        "ˈfrʌm",
+        "ˈdɛd",
+        "ˈplænts",
+        "ˈæn·əm·əlz",
+        "ˈʌð·ɚ",
+        "ɔr·ˈɡæn·ɪk",
+        "ˈmæt·ɚ"
+      ],
+      "soundPoints": [
+        "flakes + and：flakes 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。 flakes / and → 词尾辅音滑动到下一词",
+        "formed + from：from 是常见功能词，在自然语流里通常轻读，元音中心化。 from 弱化为 /ə/ 或 /ɪ/",
+        "plants + animals：plants 的词尾辅音接到 animals 的开头元音上，两个词之间不留停顿。 plants / animals → 词尾辅音滑动到下一词",
+        "and + other：and 的词尾辅音接到 other 的开头元音上，两个词之间不留停顿。 and / other → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ðɪs mət·ɪr·i·əl lʊks laɪk sɑft waɪt fleɪks ənd ɪz fɔrmd frʌm dɛd plænts æn·əm·əlz ənd ʌð·ɚ ɔr·ɡæn·ɪk mæt·ɚ/",
+        "actual": "/ðɪs mət·ɪr·i·əl lʊks laɪk sɑft waɪt fleɪks‿ənd ɪz fɔrmd‿frʌm dɛd plænts‿æn·əm·əlz ənd‿ʌð·ɚ ɔr·ɡæn·ɪk mæt·ɚ/"
+      },
+      "annotations": [
+        {
+          "title": "flakes + and",
+          "type": "辅音+元音连读",
+          "desc": "flakes 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。",
+          "sound": "flakes / and → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a0",
+          "uid": "deep-sea-microplastics:2:0",
+          "after": "flakes",
+          "afterIndex": 6
+        },
+        {
+          "title": "formed + from",
+          "type": "功能词弱读",
+          "desc": "from 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "from 弱化为 /ə/ 或 /ɪ/",
+          "id": "deep-sea-microplastics-a1",
+          "uid": "deep-sea-microplastics:2:1",
+          "after": "formed",
+          "afterIndex": 9
+        },
+        {
+          "title": "plants + animals",
+          "type": "辅音+元音连读",
+          "desc": "plants 的词尾辅音接到 animals 的开头元音上，两个词之间不留停顿。",
+          "sound": "plants / animals → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a2",
+          "uid": "deep-sea-microplastics:2:2",
+          "after": "plants",
+          "afterIndex": 12
+        },
+        {
+          "title": "and + other",
+          "type": "辅音+元音连读",
+          "desc": "and 的词尾辅音接到 other 的开头元音上，两个词之间不留停顿。",
+          "sound": "and / other → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a3",
+          "uid": "deep-sea-microplastics:2:3",
+          "after": "and",
+          "afterIndex": 14
+        }
+      ],
+      "vocab": [
+        {
+          "word": "organic",
+          "ipa": "/ɔːrˈɡænɪk/",
+          "meaning": "adj. 有机的"
+        }
+      ],
+      "words": [
+        {
+          "word": "This",
+          "normalized": "this",
+          "start": 19.16,
+          "end": 19.54,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "material",
+          "normalized": "material",
+          "start": 19.54,
+          "end": 19.96,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "looks",
+          "normalized": "looks",
+          "start": 19.96,
+          "end": 20.44,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "like",
+          "normalized": "like",
+          "start": 20.44,
+          "end": 20.74,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "soft",
+          "normalized": "soft",
+          "start": 20.74,
+          "end": 21.1,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "white",
+          "normalized": "white",
+          "start": 21.1,
+          "end": 21.4,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "flakes",
+          "normalized": "flakes",
+          "start": 21.4,
+          "end": 21.68,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 21.68,
+          "end": 22.02,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 22.02,
+          "end": 22.18,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "formed",
+          "normalized": "formed",
+          "start": 22.18,
+          "end": 22.44,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "from",
+          "normalized": "from",
+          "start": 22.44,
+          "end": 22.78,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "dead",
+          "normalized": "dead",
+          "start": 22.78,
+          "end": 23.04,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "plants",
+          "normalized": "plants",
+          "start": 23.04,
+          "end": 23.32,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "animals",
+          "normalized": "animals",
+          "start": 23.86,
+          "end": 24.18,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 24.56,
+          "end": 24.74,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "other",
+          "normalized": "other",
+          "start": 24.74,
+          "end": 24.98,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "organic",
+          "normalized": "organic",
+          "start": 24.98,
+          "end": 25.38,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "matter",
+          "normalized": "matter",
+          "start": 25.38,
+          "end": 25.92,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "When fish feed on marine snow, they may accidentally take in the plastic attached to it.",
+      "start": 26.86,
+      "end": 32.7,
+      "ipa": "/ˈwɛn ˈfɪʃ ˈfid ˈɑn mɚ·ˈin ˈsnoʊ ˈðeɪ ˈmeɪ ˌæk·səd·ˈɛn·təl·i ˈteɪk ɪn ðə ˈplæs·tɪk ət·ˈætʃt ˈtu ˈɪt/",
+      "syllables": [
+        "ˈwɛn",
+        "ˈfɪʃ",
+        "ˈfid",
+        "ˈɑn",
+        "mɚ·ˈin",
+        "ˈsnoʊ",
+        "ˈðeɪ",
+        "ˈmeɪ",
+        "ˌæk·səd·ˈɛn·təl·i",
+        "ˈteɪk",
+        "ɪn",
+        "ðə",
+        "ˈplæs·tɪk",
+        "ət·ˈætʃt",
+        "ˈtu",
+        "ˈɪt"
+      ],
+      "stress": [
+        "ˈwɛn",
+        "ˈfɪʃ",
+        "ˈfid",
+        "ˈɑn",
+        "mɚ·ˈin",
+        "ˈsnoʊ",
+        "ˈðeɪ",
+        "ˈmeɪ",
+        "ˌæk·səd·ˈɛn·təl·i",
+        "ˈteɪk",
+        "ˈplæs·tɪk",
+        "ət·ˈætʃt",
+        "ˈtu",
+        "ˈɪt"
+      ],
+      "soundPoints": [
+        "feed + on：feed 的词尾辅音接到 on 的开头元音上，两个词之间不留停顿。 feed / on → 词尾辅音滑动到下一词",
+        "may + accidentally：may 的词尾辅音接到 accidentally 的开头元音上，两个词之间不留停顿。 may / accidentally → 词尾辅音滑动到下一词",
+        "in + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "plastic + attached：plastic 的词尾辅音接到 attached 的开头元音上，两个词之间不留停顿。 plastic / attached → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/wɛn fɪʃ fid ɑn mɚ·in snoʊ ðeɪ meɪ æk·səd·ɛn·təl·i teɪk ɪn ðə plæs·tɪk ət·ætʃt tu ɪt/",
+        "actual": "/wɛn fɪʃ fid‿ɑn mɚ·in snoʊ ðeɪ meɪ‿æk·səd·ɛn·təl·i teɪk ɪn‿ðə plæs·tɪk‿ət·ætʃt tu ɪt/"
+      },
+      "annotations": [
+        {
+          "title": "feed + on",
+          "type": "辅音+元音连读",
+          "desc": "feed 的词尾辅音接到 on 的开头元音上，两个词之间不留停顿。",
+          "sound": "feed / on → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a0",
+          "uid": "deep-sea-microplastics:3:0",
+          "after": "feed",
+          "afterIndex": 2
+        },
+        {
+          "title": "may + accidentally",
+          "type": "辅音+元音连读",
+          "desc": "may 的词尾辅音接到 accidentally 的开头元音上，两个词之间不留停顿。",
+          "sound": "may / accidentally → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a1",
+          "uid": "deep-sea-microplastics:3:1",
+          "after": "may",
+          "afterIndex": 7
+        },
+        {
+          "title": "in + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "deep-sea-microplastics-a2",
+          "uid": "deep-sea-microplastics:3:2",
+          "after": "in",
+          "afterIndex": 10
+        },
+        {
+          "title": "plastic + attached",
+          "type": "辅音+元音连读",
+          "desc": "plastic 的词尾辅音接到 attached 的开头元音上，两个词之间不留停顿。",
+          "sound": "plastic / attached → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a3",
+          "uid": "deep-sea-microplastics:3:3",
+          "after": "plastic",
+          "afterIndex": 12
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "When",
+          "normalized": "when",
+          "start": 26.86,
+          "end": 27.54,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "fish",
+          "normalized": "fish",
+          "start": 27.54,
+          "end": 27.78,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "feed",
+          "normalized": "feed",
+          "start": 27.78,
+          "end": 28.06,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "on",
+          "normalized": "on",
+          "start": 28.06,
+          "end": 28.34,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "marine",
+          "normalized": "marine",
+          "start": 28.34,
+          "end": 28.54,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "snow",
+          "normalized": "snow",
+          "start": 28.54,
+          "end": 28.92,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "they",
+          "normalized": "they",
+          "start": 29.48,
+          "end": 29.68,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "may",
+          "normalized": "may",
+          "start": 29.68,
+          "end": 29.86,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "accidentally",
+          "normalized": "accidentally",
+          "start": 29.86,
+          "end": 30.32,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "take",
+          "normalized": "take",
+          "start": 30.32,
+          "end": 31.04,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "in",
+          "normalized": "in",
+          "start": 31.04,
+          "end": 31.18,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 31.18,
+          "end": 31.3,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "plastic",
+          "normalized": "plastic",
+          "start": 31.3,
+          "end": 31.64,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "attached",
+          "normalized": "attached",
+          "start": 31.64,
+          "end": 32.02,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 32.02,
+          "end": 32.5,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "it",
+          "normalized": "it",
+          "start": 32.5,
+          "end": 32.7,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "index": 4,
+      "text": "The finding matters because it changes how scientists model pollution and food chains in the deep sea.",
+      "start": 33.76,
+      "end": 39.52,
+      "ipa": "/ðə ˈfaɪn·dɪŋ ˈmæt·ɚz bɪk·ˈɔz ˈɪt ˈtʃeɪn·dʒəz ˈhaʊ ˈsaɪ·ən·tɪsts ˈmɑd·əl pəl·ˈuʃ·ən ənd ˈfud ˈtʃeɪnz ɪn ðə ˈdip ˈsi/",
+      "syllables": [
+        "ðə",
+        "ˈfaɪn·dɪŋ",
+        "ˈmæt·ɚz",
+        "bɪk·ˈɔz",
+        "ˈɪt",
+        "ˈtʃeɪn·dʒəz",
+        "ˈhaʊ",
+        "ˈsaɪ·ən·tɪsts",
+        "ˈmɑd·əl",
+        "pəl·ˈuʃ·ən",
+        "ənd",
+        "ˈfud",
+        "ˈtʃeɪnz",
+        "ɪn",
+        "ðə",
+        "ˈdip",
+        "ˈsi"
+      ],
+      "stress": [
+        "ˈfaɪn·dɪŋ",
+        "ˈmæt·ɚz",
+        "bɪk·ˈɔz",
+        "ˈɪt",
+        "ˈtʃeɪn·dʒəz",
+        "ˈhaʊ",
+        "ˈsaɪ·ən·tɪsts",
+        "ˈmɑd·əl",
+        "pəl·ˈuʃ·ən",
+        "ˈfud",
+        "ˈtʃeɪnz",
+        "ˈdip",
+        "ˈsi"
+      ],
+      "soundPoints": [
+        "pollution + and：pollution 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。 pollution / and → 词尾辅音滑动到下一词",
+        "chains + in：chains 的词尾辅音接到 in 的开头元音上，两个词之间不留停顿。 chains / in → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ðə faɪn·dɪŋ mæt·ɚz bɪk·ɔz ɪt tʃeɪn·dʒəz haʊ saɪ·ən·tɪsts mɑd·əl pəl·uʃ·ən ənd fud tʃeɪnz ɪn ðə dip si/",
+        "actual": "/ðə faɪn·dɪŋ mæt·ɚz bɪk·ɔz ɪt tʃeɪn·dʒəz haʊ saɪ·ən·tɪsts mɑd·əl pəl·uʃ·ən‿ənd fud tʃeɪnz‿ɪn ðə dip si/"
+      },
+      "annotations": [
+        {
+          "title": "pollution + and",
+          "type": "辅音+元音连读",
+          "desc": "pollution 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。",
+          "sound": "pollution / and → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a0",
+          "uid": "deep-sea-microplastics:4:0",
+          "after": "pollution",
+          "afterIndex": 9
+        },
+        {
+          "title": "chains + in",
+          "type": "辅音+元音连读",
+          "desc": "chains 的词尾辅音接到 in 的开头元音上，两个词之间不留停顿。",
+          "sound": "chains / in → 词尾辅音滑动到下一词",
+          "id": "deep-sea-microplastics-a1",
+          "uid": "deep-sea-microplastics:4:1",
+          "after": "chains",
+          "afterIndex": 12
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "The",
+          "normalized": "the",
+          "start": 33.76,
+          "end": 34.2,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "finding",
+          "normalized": "finding",
+          "start": 34.2,
+          "end": 34.5,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "matters",
+          "normalized": "matters",
+          "start": 34.5,
+          "end": 34.94,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "because",
+          "normalized": "because",
+          "start": 34.94,
+          "end": 35.36,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "it",
+          "normalized": "it",
+          "start": 35.36,
+          "end": 35.6,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "changes",
+          "normalized": "changes",
+          "start": 35.6,
+          "end": 35.94,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "how",
+          "normalized": "how",
+          "start": 35.94,
+          "end": 36.3,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "scientists",
+          "normalized": "scientists",
+          "start": 36.3,
+          "end": 36.86,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "model",
+          "normalized": "model",
+          "start": 36.86,
+          "end": 37.22,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "pollution",
+          "normalized": "pollution",
+          "start": 37.22,
+          "end": 37.72,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 37.72,
+          "end": 38.1,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "food",
+          "normalized": "food",
+          "start": 38.1,
+          "end": 38.36,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "chains",
+          "normalized": "chains",
+          "start": 38.36,
+          "end": 38.64,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "in",
+          "normalized": "in",
+          "start": 38.64,
+          "end": 38.96,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 38.96,
+          "end": 39.1,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "deep",
+          "normalized": "deep",
+          "start": 39.1,
+          "end": 39.22,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "sea",
+          "normalized": "sea",
+          "start": 39.22,
+          "end": 39.52,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "deep-sea-microplastics-q1",
+      "number": 1,
+      "type": "演讲目的",
+      "question_type": "演讲目的",
+      "stem": "What is the speaker's main purpose?",
+      "options": [
+        "To explain how microplastics reach the deep ocean",
+        "To describe how fish reproduce",
+        "To discuss why plastic production increased",
+        "To recommend cleaning city beaches"
+      ],
+      "answer": 0,
+      "evidence": 0,
+      "points": 7.1,
+      "explanation": "依据句 S01 指出：Tonight I want to discuss how tiny pieces of plastic reach the deepest parts of the ocean。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "To explain how microplastics reach the deep ocean",
+          "to": "Tonight I want to discuss how tiny pieces of plastic reach the deepest parts of the ocean",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [],
+      "traps": [
+        "原词陷阱",
+        "无中生有",
+        "范围扩大"
+      ],
+      "option_analysis": [
+        "正确：与依据句 S01 的同义或概括表达一致。",
+        "原文出现 how 等原词，但该选项没有回答问题或偷换了逻辑。",
+        "原文出现 discus、plastic 等原词，但该选项没有回答问题或偷换了逻辑。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    },
+    {
+      "id": "deep-sea-microplastics-q2",
+      "number": 2,
+      "type": "机制细节",
+      "question_type": "机制细节",
+      "stem": "What can carry plastic particles to deeper water faster?",
+      "options": [
+        "Warm surface winds",
+        "Marine snow",
+        "Large cargo ships",
+        "Coastal fishing boats"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "依据句 S02 指出：but a new study shows that small particles can sink much faster when they are carried inside marine snow。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "Marine snow",
+          "to": "but a new study shows that small particles can sink much faster when they are carried inside marine snow",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "but",
+        "research",
+        "study",
+        "shows"
+      ],
+      "traps": [
+        "原词陷阱",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "原文出现 surface 等原词，但该选项没有回答问题或偷换了逻辑。",
+        "正确：与依据句 S02 的同义或概括表达一致。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    },
+    {
+      "id": "deep-sea-microplastics-q3",
+      "number": 3,
+      "type": "研究意义",
+      "question_type": "研究意义",
+      "stem": "Why does the finding matter?",
+      "options": [
+        "It helps recover lost ships",
+        "It changes models of deep-sea pollution and food chains",
+        "It proves fish avoid all plastic",
+        "It immediately reduces plastic production"
+      ],
+      "answer": 1,
+      "evidence": 4,
+      "points": 7.1,
+      "explanation": "依据句 S05 指出：The finding matters because it changes how scientists model pollution and food chains in the deep sea。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "It changes models of deep-sea pollution and food chains",
+          "to": "The finding matters because it changes how scientists model pollution and food chains in the deep sea",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "because"
+      ],
+      "traps": [
+        "无中生有",
+        "因果倒置"
+      ],
+      "option_analysis": [
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "正确：与依据句 S05 的同义或概括表达一致。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "particle",
+      "word": "particle",
+      "ipa": "/ˈpɑːrtɪkəl/",
+      "meaning": "n. 微粒",
+      "sentenceIndex": 1,
+      "reason": "系统原创材料 · 自动收录"
+    },
+    {
+      "id": "marine snow",
+      "word": "marine snow",
+      "ipa": "/məˈrin snoʊ/",
+      "meaning": "n. 海洋雪",
+      "sentenceIndex": 1,
+      "reason": "系统原创材料 · 自动收录"
+    },
+    {
+      "id": "organic",
+      "word": "organic",
+      "ipa": "/ɔːrˈɡænɪk/",
+      "meaning": "adj. 有机的",
+      "sentenceIndex": 2,
+      "reason": "系统原创材料 · 自动收录"
+    }
+  ],
+  "words": [
+    {
+      "word": "Good",
+      "normalized": "good",
+      "start": 0.0,
+      "end": 0.26,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "evening",
+      "normalized": "evening",
+      "start": 0.26,
+      "end": 0.58,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Tonight",
+      "normalized": "tonight",
+      "start": 1.66,
+      "end": 2.0,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "I",
+      "normalized": "i",
+      "start": 2.0,
+      "end": 2.24,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "want",
+      "normalized": "want",
+      "start": 2.24,
+      "end": 2.46,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 2.46,
+      "end": 2.62,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "discuss",
+      "normalized": "discuss",
+      "start": 2.62,
+      "end": 2.88,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "how",
+      "normalized": "how",
+      "start": 2.88,
+      "end": 3.28,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "tiny",
+      "normalized": "tiny",
+      "start": 3.28,
+      "end": 3.58,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "pieces",
+      "normalized": "pieces",
+      "start": 3.58,
+      "end": 4.0,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "of",
+      "normalized": "of",
+      "start": 4.0,
+      "end": 4.32,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "plastic",
+      "normalized": "plastic",
+      "start": 4.32,
+      "end": 4.58,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "reach",
+      "normalized": "reach",
+      "start": 4.58,
+      "end": 5.02,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 5.02,
+      "end": 5.28,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "deepest",
+      "normalized": "deepest",
+      "start": 5.28,
+      "end": 5.52,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "parts",
+      "normalized": "parts",
+      "start": 5.52,
+      "end": 5.9,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "of",
+      "normalized": "of",
+      "start": 5.9,
+      "end": 6.16,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 6.16,
+      "end": 6.28,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "ocean",
+      "normalized": "ocean",
+      "start": 6.28,
+      "end": 6.58,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Most",
+      "normalized": "most",
+      "start": 7.84,
+      "end": 8.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "research",
+      "normalized": "research",
+      "start": 8.34,
+      "end": 8.72,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "has",
+      "normalized": "has",
+      "start": 8.72,
+      "end": 9.06,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "focused",
+      "normalized": "focused",
+      "start": 9.06,
+      "end": 9.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "on",
+      "normalized": "on",
+      "start": 9.34,
+      "end": 9.74,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "floating",
+      "normalized": "floating",
+      "start": 9.74,
+      "end": 9.98,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "waste",
+      "normalized": "waste",
+      "start": 9.98,
+      "end": 10.42,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "near",
+      "normalized": "near",
+      "start": 10.42,
+      "end": 10.76,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 10.76,
+      "end": 10.96,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "surface",
+      "normalized": "surface",
+      "start": 10.96,
+      "end": 11.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "but",
+      "normalized": "but",
+      "start": 11.98,
+      "end": 12.2,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 12.2,
+      "end": 12.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "new",
+      "normalized": "new",
+      "start": 12.34,
+      "end": 12.48,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "study",
+      "normalized": "study",
+      "start": 12.48,
+      "end": 12.78,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "shows",
+      "normalized": "shows",
+      "start": 12.78,
+      "end": 13.22,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 13.22,
+      "end": 13.5,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "small",
+      "normalized": "small",
+      "start": 13.5,
+      "end": 13.78,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "particles",
+      "normalized": "particles",
+      "start": 13.78,
+      "end": 14.26,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "can",
+      "normalized": "can",
+      "start": 14.26,
+      "end": 14.72,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "sink",
+      "normalized": "sink",
+      "start": 14.72,
+      "end": 14.98,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "much",
+      "normalized": "much",
+      "start": 14.98,
+      "end": 15.3,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "faster",
+      "normalized": "faster",
+      "start": 15.3,
+      "end": 15.7,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "when",
+      "normalized": "when",
+      "start": 15.7,
+      "end": 16.06,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "they",
+      "normalized": "they",
+      "start": 16.06,
+      "end": 16.22,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "are",
+      "normalized": "are",
+      "start": 16.22,
+      "end": 16.38,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "carried",
+      "normalized": "carried",
+      "start": 16.38,
+      "end": 16.74,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "inside",
+      "normalized": "inside",
+      "start": 16.74,
+      "end": 17.08,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "marine",
+      "normalized": "marine",
+      "start": 17.08,
+      "end": 17.48,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "snow",
+      "normalized": "snow",
+      "start": 17.48,
+      "end": 17.92,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "This",
+      "normalized": "this",
+      "start": 19.16,
+      "end": 19.54,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "material",
+      "normalized": "material",
+      "start": 19.54,
+      "end": 19.96,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "looks",
+      "normalized": "looks",
+      "start": 19.96,
+      "end": 20.44,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "like",
+      "normalized": "like",
+      "start": 20.44,
+      "end": 20.74,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "soft",
+      "normalized": "soft",
+      "start": 20.74,
+      "end": 21.1,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "white",
+      "normalized": "white",
+      "start": 21.1,
+      "end": 21.4,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "flakes",
+      "normalized": "flakes",
+      "start": 21.4,
+      "end": 21.68,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 21.68,
+      "end": 22.02,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 22.02,
+      "end": 22.18,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "formed",
+      "normalized": "formed",
+      "start": 22.18,
+      "end": 22.44,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "from",
+      "normalized": "from",
+      "start": 22.44,
+      "end": 22.78,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "dead",
+      "normalized": "dead",
+      "start": 22.78,
+      "end": 23.04,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "plants",
+      "normalized": "plants",
+      "start": 23.04,
+      "end": 23.32,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "animals",
+      "normalized": "animals",
+      "start": 23.86,
+      "end": 24.18,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 24.56,
+      "end": 24.74,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "other",
+      "normalized": "other",
+      "start": 24.74,
+      "end": 24.98,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "organic",
+      "normalized": "organic",
+      "start": 24.98,
+      "end": 25.38,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "matter",
+      "normalized": "matter",
+      "start": 25.38,
+      "end": 25.92,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "When",
+      "normalized": "when",
+      "start": 26.86,
+      "end": 27.54,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "fish",
+      "normalized": "fish",
+      "start": 27.54,
+      "end": 27.78,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "feed",
+      "normalized": "feed",
+      "start": 27.78,
+      "end": 28.06,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "on",
+      "normalized": "on",
+      "start": 28.06,
+      "end": 28.34,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "marine",
+      "normalized": "marine",
+      "start": 28.34,
+      "end": 28.54,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "snow",
+      "normalized": "snow",
+      "start": 28.54,
+      "end": 28.92,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "they",
+      "normalized": "they",
+      "start": 29.48,
+      "end": 29.68,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "may",
+      "normalized": "may",
+      "start": 29.68,
+      "end": 29.86,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "accidentally",
+      "normalized": "accidentally",
+      "start": 29.86,
+      "end": 30.32,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "take",
+      "normalized": "take",
+      "start": 30.32,
+      "end": 31.04,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "in",
+      "normalized": "in",
+      "start": 31.04,
+      "end": 31.18,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 31.18,
+      "end": 31.3,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "plastic",
+      "normalized": "plastic",
+      "start": 31.3,
+      "end": 31.64,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "attached",
+      "normalized": "attached",
+      "start": 31.64,
+      "end": 32.02,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 32.02,
+      "end": 32.5,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "it",
+      "normalized": "it",
+      "start": 32.5,
+      "end": 32.7,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "The",
+      "normalized": "the",
+      "start": 33.76,
+      "end": 34.2,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "finding",
+      "normalized": "finding",
+      "start": 34.2,
+      "end": 34.5,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "matters",
+      "normalized": "matters",
+      "start": 34.5,
+      "end": 34.94,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "because",
+      "normalized": "because",
+      "start": 34.94,
+      "end": 35.36,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "it",
+      "normalized": "it",
+      "start": 35.36,
+      "end": 35.6,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "changes",
+      "normalized": "changes",
+      "start": 35.6,
+      "end": 35.94,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "how",
+      "normalized": "how",
+      "start": 35.94,
+      "end": 36.3,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "scientists",
+      "normalized": "scientists",
+      "start": 36.3,
+      "end": 36.86,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "model",
+      "normalized": "model",
+      "start": 36.86,
+      "end": 37.22,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "pollution",
+      "normalized": "pollution",
+      "start": 37.22,
+      "end": 37.72,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 37.72,
+      "end": 38.1,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "food",
+      "normalized": "food",
+      "start": 38.1,
+      "end": 38.36,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "chains",
+      "normalized": "chains",
+      "start": 38.36,
+      "end": 38.64,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "in",
+      "normalized": "in",
+      "start": 38.64,
+      "end": 38.96,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 38.96,
+      "end": 39.1,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "deep",
+      "normalized": "deep",
+      "start": 39.1,
+      "end": 39.22,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "sea",
+      "normalized": "sea",
+      "start": 39.22,
+      "end": 39.52,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "status": "ready",
+    "version": 2,
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 99,
+        "anchored_count": 99,
+        "interpolated_count": 0,
+        "updated_at": "2026-12-20T10:40:52Z"
+      },
+      "phonetics": {
+        "status": "ready",
+        "provider": "cmudict+rule",
+        "coverage_percent": 100,
+        "known_words": 99,
+        "total_words": 99,
+        "updated_at": "2026-12-19T12:55:30Z"
+      },
+      "enrichment": {
+        "status": "ready",
+        "provider": "rules",
+        "question_count": 3,
+        "updated_at": "2026-12-19T12:55:30Z"
+      }
+    },
+    "warnings": [],
+    "completed_at": "2026-12-19T12:55:30Z",
+    "builder": "scripts/build_library.py"
+  }
+}

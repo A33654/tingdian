@@ -1,0 +1,2446 @@
+{
+  "id": "cet4-passage-3",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "title": "Passage Three · 从两分钟小行动养成习惯",
+  "subtitle": "2025 年 12 月四级第一套 · Section C 听力篇章",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "C",
+  "section_label": "Section C 听力篇章",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "习惯养成与行为心理",
+  "scene": "心理学说明",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 34.37,
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-passage-3.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "Many people try to form a new habit by making a big promise to change their lives overnight.",
+      "start": 0.0,
+      "end": 5.08,
+      "ipa": "/ˈmɛn·i ˈpip·əl ˈtraɪ ˈtu ˈfɔrm ə ˈnu ˈhæb·ət ˈbaɪ ˈmeɪk·ɪŋ ə ˈbɪɡ ˈprɑm·əs ˈtu ˈtʃeɪndʒ ˈðɛr ˈlɪvz ˈoʊv·ɚn·ˈaɪt/",
+      "syllables": [
+        "ˈmɛn·i",
+        "ˈpip·əl",
+        "ˈtraɪ",
+        "ˈtu",
+        "ˈfɔrm",
+        "ə",
+        "ˈnu",
+        "ˈhæb·ət",
+        "ˈbaɪ",
+        "ˈmeɪk·ɪŋ",
+        "ə",
+        "ˈbɪɡ",
+        "ˈprɑm·əs",
+        "ˈtu",
+        "ˈtʃeɪndʒ",
+        "ˈðɛr",
+        "ˈlɪvz",
+        "ˈoʊv·ɚn·ˈaɪt"
+      ],
+      "stress": [
+        "ˈmɛn·i",
+        "ˈpip·əl",
+        "ˈtraɪ",
+        "ˈtu",
+        "ˈfɔrm",
+        "ˈnu",
+        "ˈhæb·ət",
+        "ˈbaɪ",
+        "ˈmeɪk·ɪŋ",
+        "ˈbɪɡ",
+        "ˈprɑm·əs",
+        "ˈtu",
+        "ˈtʃeɪndʒ",
+        "ˈðɛr",
+        "ˈlɪvz",
+        "ˈoʊv·ɚn·ˈaɪt"
+      ],
+      "soundPoints": [
+        "try + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "form + a：form 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 form / a → 词尾辅音滑动到下一词",
+        "making + a：making 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 making / a → 词尾辅音滑动到下一词",
+        "promise + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "lives + overnight：lives 的词尾辅音接到 overnight 的开头元音上，两个词之间不留停顿。 lives / overnight → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/mɛn·i pip·əl traɪ tu fɔrm ə nu hæb·ət baɪ meɪk·ɪŋ ə bɪɡ prɑm·əs tu tʃeɪndʒ ðɛr lɪvz oʊv·ɚn·aɪt/",
+        "actual": "/mɛn·i pip·əl traɪ‿tu fɔrm‿ə nu hæb·ət baɪ meɪk·ɪŋ‿ə bɪɡ prɑm·əs‿tu tʃeɪndʒ ðɛr lɪvz‿oʊv·ɚn·aɪt/"
+      },
+      "annotations": [
+        {
+          "title": "try + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-3-a0",
+          "uid": "cet4-passage-3:0:0",
+          "after": "try",
+          "afterIndex": 2
+        },
+        {
+          "title": "form + a",
+          "type": "辅音+元音连读",
+          "desc": "form 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "form / a → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a1",
+          "uid": "cet4-passage-3:0:1",
+          "after": "form",
+          "afterIndex": 4
+        },
+        {
+          "title": "making + a",
+          "type": "辅音+元音连读",
+          "desc": "making 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "making / a → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a2",
+          "uid": "cet4-passage-3:0:2",
+          "after": "making",
+          "afterIndex": 9
+        },
+        {
+          "title": "promise + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-3-a3",
+          "uid": "cet4-passage-3:0:3",
+          "after": "promise",
+          "afterIndex": 12
+        },
+        {
+          "title": "lives + overnight",
+          "type": "辅音+元音连读",
+          "desc": "lives 的词尾辅音接到 overnight 的开头元音上，两个词之间不留停顿。",
+          "sound": "lives / overnight → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a4",
+          "uid": "cet4-passage-3:0:4",
+          "after": "lives",
+          "afterIndex": 16
+        }
+      ],
+      "vocab": [
+        {
+          "word": "automatic",
+          "ipa": "/ˌɔːtəˈmætɪk/",
+          "meaning": "adj. 自动的；不假思索的"
+        }
+      ],
+      "words": [
+        {
+          "word": "Many",
+          "normalized": "many",
+          "start": 0.0,
+          "end": 0.24,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "people",
+          "normalized": "people",
+          "start": 0.24,
+          "end": 0.66,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "try",
+          "normalized": "try",
+          "start": 0.66,
+          "end": 0.96,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 0.96,
+          "end": 1.14,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "form",
+          "normalized": "form",
+          "start": 1.14,
+          "end": 1.42,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 1.42,
+          "end": 1.6,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "new",
+          "normalized": "new",
+          "start": 1.6,
+          "end": 1.76,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "habit",
+          "normalized": "habit",
+          "start": 1.76,
+          "end": 2.06,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "by",
+          "normalized": "by",
+          "start": 2.06,
+          "end": 2.38,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "making",
+          "normalized": "making",
+          "start": 2.38,
+          "end": 2.7,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 2.7,
+          "end": 2.88,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "big",
+          "normalized": "big",
+          "start": 2.88,
+          "end": 3.02,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "promise",
+          "normalized": "promise",
+          "start": 3.02,
+          "end": 3.48,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 3.48,
+          "end": 3.72,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "change",
+          "normalized": "change",
+          "start": 3.72,
+          "end": 4.0,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "their",
+          "normalized": "their",
+          "start": 4.0,
+          "end": 4.32,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "lives",
+          "normalized": "lives",
+          "start": 4.32,
+          "end": 4.6,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "overnight",
+          "normalized": "overnight",
+          "start": 4.6,
+          "end": 5.08,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "Psychologists say this approach often fails because the goal feels too distant and difficult.",
+      "start": 6.9,
+      "end": 12.0,
+      "ipa": "/saɪk·ˈɑl·ədʒ·əsts ˈseɪ ˈðɪs əp·ˈroʊtʃ ˈɔf·ən ˈfeɪlz bɪk·ˈɔz ðə ˈɡoʊl ˈfilz ˈtu ˈdɪs·tənt ənd ˈdɪf·ək·əlt/",
+      "syllables": [
+        "saɪk·ˈɑl·ədʒ·əsts",
+        "ˈseɪ",
+        "ˈðɪs",
+        "əp·ˈroʊtʃ",
+        "ˈɔf·ən",
+        "ˈfeɪlz",
+        "bɪk·ˈɔz",
+        "ðə",
+        "ˈɡoʊl",
+        "ˈfilz",
+        "ˈtu",
+        "ˈdɪs·tənt",
+        "ənd",
+        "ˈdɪf·ək·əlt"
+      ],
+      "stress": [
+        "saɪk·ˈɑl·ədʒ·əsts",
+        "ˈseɪ",
+        "ˈðɪs",
+        "əp·ˈroʊtʃ",
+        "ˈɔf·ən",
+        "ˈfeɪlz",
+        "bɪk·ˈɔz",
+        "ˈɡoʊl",
+        "ˈfilz",
+        "ˈtu",
+        "ˈdɪs·tənt",
+        "ˈdɪf·ək·əlt"
+      ],
+      "soundPoints": [
+        "this + approach：this 的词尾辅音接到 approach 的开头元音上，两个词之间不留停顿。 this / approach → 词尾辅音滑动到下一词",
+        "because + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "distant + and：distant 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。 distant / and → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/saɪk·ɑl·ədʒ·əsts seɪ ðɪs əp·roʊtʃ ɔf·ən feɪlz bɪk·ɔz ðə ɡoʊl filz tu dɪs·tənt ənd dɪf·ək·əlt/",
+        "actual": "/saɪk·ɑl·ədʒ·əsts seɪ ðɪs‿əp·roʊtʃ ɔf·ən feɪlz bɪk·ɔz‿ðə ɡoʊl filz tu dɪs·tənt‿ənd dɪf·ək·əlt/"
+      },
+      "annotations": [
+        {
+          "title": "this + approach",
+          "type": "辅音+元音连读",
+          "desc": "this 的词尾辅音接到 approach 的开头元音上，两个词之间不留停顿。",
+          "sound": "this / approach → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a0",
+          "uid": "cet4-passage-3:1:0",
+          "after": "this",
+          "afterIndex": 2
+        },
+        {
+          "title": "because + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-3-a1",
+          "uid": "cet4-passage-3:1:1",
+          "after": "because",
+          "afterIndex": 6
+        },
+        {
+          "title": "distant + and",
+          "type": "辅音+元音连读",
+          "desc": "distant 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。",
+          "sound": "distant / and → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a2",
+          "uid": "cet4-passage-3:1:2",
+          "after": "distant",
+          "afterIndex": 11
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Psychologists",
+          "normalized": "psychologists",
+          "start": 6.9,
+          "end": 7.5,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "say",
+          "normalized": "say",
+          "start": 7.5,
+          "end": 7.96,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "this",
+          "normalized": "this",
+          "start": 7.96,
+          "end": 8.22,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "approach",
+          "normalized": "approach",
+          "start": 8.22,
+          "end": 8.54,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "often",
+          "normalized": "often",
+          "start": 8.54,
+          "end": 9.04,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "fails",
+          "normalized": "fails",
+          "start": 9.04,
+          "end": 9.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "because",
+          "normalized": "because",
+          "start": 9.34,
+          "end": 9.8,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 9.8,
+          "end": 10.12,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "goal",
+          "normalized": "goal",
+          "start": 10.12,
+          "end": 10.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "feels",
+          "normalized": "feels",
+          "start": 10.34,
+          "end": 10.78,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "too",
+          "normalized": "too",
+          "start": 10.78,
+          "end": 11.02,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "distant",
+          "normalized": "distant",
+          "start": 11.02,
+          "end": 11.38,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 11.38,
+          "end": 11.66,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "difficult",
+          "normalized": "difficult",
+          "start": 11.66,
+          "end": 12.0,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "Instead, they recommend starting with a very small action that takes less than two minutes.",
+      "start": 13.3,
+      "end": 18.54,
+      "ipa": "/ˌɪns·ˈtɛd ˈðeɪ ˌrɛk·əm·ˈɛnd ˈstɑr·tɪŋ ˈwɪð ə ˈvɛr·i ˈsmɔl ˈæk·ʃən ˈðæt ˈteɪks ˈlɛs ˈðæn ˈtu ˈmɪn·əts/",
+      "syllables": [
+        "ˌɪns·ˈtɛd",
+        "ˈðeɪ",
+        "ˌrɛk·əm·ˈɛnd",
+        "ˈstɑr·tɪŋ",
+        "ˈwɪð",
+        "ə",
+        "ˈvɛr·i",
+        "ˈsmɔl",
+        "ˈæk·ʃən",
+        "ˈðæt",
+        "ˈteɪks",
+        "ˈlɛs",
+        "ˈðæn",
+        "ˈtu",
+        "ˈmɪn·əts"
+      ],
+      "stress": [
+        "ˌɪns·ˈtɛd",
+        "ˈðeɪ",
+        "ˌrɛk·əm·ˈɛnd",
+        "ˈstɑr·tɪŋ",
+        "ˈwɪð",
+        "ˈvɛr·i",
+        "ˈsmɔl",
+        "ˈæk·ʃən",
+        "ˈðæt",
+        "ˈteɪks",
+        "ˈlɛs",
+        "ˈðæn",
+        "ˈtu",
+        "ˈmɪn·əts"
+      ],
+      "soundPoints": [
+        "with + a：with 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 with / a → 词尾辅音滑动到下一词",
+        "small + action：small 的词尾辅音接到 action 的开头元音上，两个词之间不留停顿。 small / action → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ɪns·tɛd ðeɪ rɛk·əm·ɛnd stɑr·tɪŋ wɪð ə vɛr·i smɔl æk·ʃən ðæt teɪks lɛs ðæn tu mɪn·əts/",
+        "actual": "/ɪns·tɛd ðeɪ rɛk·əm·ɛnd stɑr·tɪŋ wɪð‿ə vɛr·i smɔl‿æk·ʃən ðæt teɪks lɛs ðæn tu mɪn·əts/"
+      },
+      "annotations": [
+        {
+          "title": "with + a",
+          "type": "辅音+元音连读",
+          "desc": "with 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "with / a → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a0",
+          "uid": "cet4-passage-3:2:0",
+          "after": "with",
+          "afterIndex": 4
+        },
+        {
+          "title": "small + action",
+          "type": "辅音+元音连读",
+          "desc": "small 的词尾辅音接到 action 的开头元音上，两个词之间不留停顿。",
+          "sound": "small / action → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a1",
+          "uid": "cet4-passage-3:2:1",
+          "after": "small",
+          "afterIndex": 7
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Instead",
+          "normalized": "instead",
+          "start": 13.3,
+          "end": 13.9,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "they",
+          "normalized": "they",
+          "start": 14.44,
+          "end": 14.64,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "recommend",
+          "normalized": "recommend",
+          "start": 14.64,
+          "end": 15.0,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "starting",
+          "normalized": "starting",
+          "start": 15.0,
+          "end": 15.5,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "with",
+          "normalized": "with",
+          "start": 15.5,
+          "end": 15.82,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 15.82,
+          "end": 15.9,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "very",
+          "normalized": "very",
+          "start": 15.9,
+          "end": 16.16,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "small",
+          "normalized": "small",
+          "start": 16.16,
+          "end": 16.46,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "action",
+          "normalized": "action",
+          "start": 16.46,
+          "end": 16.92,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 16.92,
+          "end": 17.18,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "takes",
+          "normalized": "takes",
+          "start": 17.18,
+          "end": 17.42,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "less",
+          "normalized": "less",
+          "start": 17.42,
+          "end": 17.72,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "than",
+          "normalized": "than",
+          "start": 17.72,
+          "end": 18.0,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "two",
+          "normalized": "two",
+          "start": 18.0,
+          "end": 18.22,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "minutes",
+          "normalized": "minutes",
+          "start": 18.22,
+          "end": 18.54,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "Repeating this action at the same time each day helps the brain connect the behavior with a familiar routine.",
+      "start": 20.02,
+      "end": 25.62,
+      "ipa": "/rɪp·ˈit·ɪŋ ˈðɪs ˈæk·ʃən ˈæt ðə ˈseɪm ˈtaɪm ˈitʃ ˈdeɪ ˈhɛlps ðə ˈbreɪn kən·ˈɛkt ðə bɪh·ˈeɪv·jɚ ˈwɪð ə fəm·ˈɪl·jɚ rut·ˈin/",
+      "syllables": [
+        "rɪp·ˈit·ɪŋ",
+        "ˈðɪs",
+        "ˈæk·ʃən",
+        "ˈæt",
+        "ðə",
+        "ˈseɪm",
+        "ˈtaɪm",
+        "ˈitʃ",
+        "ˈdeɪ",
+        "ˈhɛlps",
+        "ðə",
+        "ˈbreɪn",
+        "kən·ˈɛkt",
+        "ðə",
+        "bɪh·ˈeɪv·jɚ",
+        "ˈwɪð",
+        "ə",
+        "fəm·ˈɪl·jɚ",
+        "rut·ˈin"
+      ],
+      "stress": [
+        "rɪp·ˈit·ɪŋ",
+        "ˈðɪs",
+        "ˈæk·ʃən",
+        "ˈæt",
+        "ˈseɪm",
+        "ˈtaɪm",
+        "ˈitʃ",
+        "ˈdeɪ",
+        "ˈhɛlps",
+        "ˈbreɪn",
+        "kən·ˈɛkt",
+        "bɪh·ˈeɪv·jɚ",
+        "ˈwɪð",
+        "fəm·ˈɪl·jɚ",
+        "rut·ˈin"
+      ],
+      "soundPoints": [
+        "this + action：this 的词尾辅音接到 action 的开头元音上，两个词之间不留停顿。 this / action → 词尾辅音滑动到下一词",
+        "at + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "helps + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "connect + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "with + a：with 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 with / a → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/rɪp·it·ɪŋ ðɪs æk·ʃən æt ðə seɪm taɪm itʃ deɪ hɛlps ðə breɪn kən·ɛkt ðə bɪh·eɪv·jɚ wɪð ə fəm·ɪl·jɚ rut·in/",
+        "actual": "/rɪp·it·ɪŋ ðɪs‿æk·ʃən æt‿ðə seɪm taɪm itʃ deɪ hɛlps‿ðə breɪn kən·ɛkt‿ðə bɪh·eɪv·jɚ wɪð‿ə fəm·ɪl·jɚ rut·in/"
+      },
+      "annotations": [
+        {
+          "title": "this + action",
+          "type": "辅音+元音连读",
+          "desc": "this 的词尾辅音接到 action 的开头元音上，两个词之间不留停顿。",
+          "sound": "this / action → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a0",
+          "uid": "cet4-passage-3:3:0",
+          "after": "this",
+          "afterIndex": 1
+        },
+        {
+          "title": "at + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-3-a1",
+          "uid": "cet4-passage-3:3:1",
+          "after": "at",
+          "afterIndex": 3
+        },
+        {
+          "title": "helps + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-3-a2",
+          "uid": "cet4-passage-3:3:2",
+          "after": "helps",
+          "afterIndex": 9
+        },
+        {
+          "title": "connect + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-3-a3",
+          "uid": "cet4-passage-3:3:3",
+          "after": "connect",
+          "afterIndex": 12
+        },
+        {
+          "title": "with + a",
+          "type": "辅音+元音连读",
+          "desc": "with 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "with / a → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a4",
+          "uid": "cet4-passage-3:3:4",
+          "after": "with",
+          "afterIndex": 15
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Repeating",
+          "normalized": "repeating",
+          "start": 20.02,
+          "end": 20.62,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "this",
+          "normalized": "this",
+          "start": 20.62,
+          "end": 20.76,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "action",
+          "normalized": "action",
+          "start": 20.76,
+          "end": 21.1,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "at",
+          "normalized": "at",
+          "start": 21.1,
+          "end": 21.4,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 21.4,
+          "end": 21.5,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "same",
+          "normalized": "same",
+          "start": 21.5,
+          "end": 21.76,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "time",
+          "normalized": "time",
+          "start": 21.76,
+          "end": 22.06,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "each",
+          "normalized": "each",
+          "start": 22.06,
+          "end": 22.32,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "day",
+          "normalized": "day",
+          "start": 22.32,
+          "end": 22.6,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "helps",
+          "normalized": "helps",
+          "start": 22.6,
+          "end": 22.88,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 22.88,
+          "end": 23.14,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "brain",
+          "normalized": "brain",
+          "start": 23.14,
+          "end": 23.36,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "connect",
+          "normalized": "connect",
+          "start": 23.36,
+          "end": 23.82,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 23.82,
+          "end": 24.04,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "behavior",
+          "normalized": "behavior",
+          "start": 24.04,
+          "end": 24.34,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "with",
+          "normalized": "with",
+          "start": 24.34,
+          "end": 24.76,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 24.76,
+          "end": 24.88,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "familiar",
+          "normalized": "familiar",
+          "start": 24.88,
+          "end": 25.16,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "routine",
+          "normalized": "routine",
+          "start": 25.16,
+          "end": 25.62,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "index": 4,
+      "text": "Once the action becomes automatic, people can gradually increase its size without losing motivation.",
+      "start": 25.62,
+      "end": 33.24,
+      "ipa": "/ˈwʌns ðə ˈæk·ʃən bɪk·ˈʌmz ˌɔt·əm·ˈæt·ɪk ˈpip·əl ˈkæn ˈɡrædʒ·u·əl·i ˌɪnk·ˈris ˈɪts ˈsaɪz wɪθ·ˈaʊt ˈluz·ɪŋ ˌmoʊt·əv·ˈeɪʃ·ən/",
+      "syllables": [
+        "ˈwʌns",
+        "ðə",
+        "ˈæk·ʃən",
+        "bɪk·ˈʌmz",
+        "ˌɔt·əm·ˈæt·ɪk",
+        "ˈpip·əl",
+        "ˈkæn",
+        "ˈɡrædʒ·u·əl·i",
+        "ˌɪnk·ˈris",
+        "ˈɪts",
+        "ˈsaɪz",
+        "wɪθ·ˈaʊt",
+        "ˈluz·ɪŋ",
+        "ˌmoʊt·əv·ˈeɪʃ·ən"
+      ],
+      "stress": [
+        "ˈwʌns",
+        "ˈæk·ʃən",
+        "bɪk·ˈʌmz",
+        "ˌɔt·əm·ˈæt·ɪk",
+        "ˈpip·əl",
+        "ˈkæn",
+        "ˈɡrædʒ·u·əl·i",
+        "ˌɪnk·ˈris",
+        "ˈɪts",
+        "ˈsaɪz",
+        "wɪθ·ˈaʊt",
+        "ˈluz·ɪŋ",
+        "ˌmoʊt·əv·ˈeɪʃ·ən"
+      ],
+      "soundPoints": [
+        "once + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "becomes + automatic：becomes 的词尾辅音接到 automatic 的开头元音上，两个词之间不留停顿。 becomes / automatic → 词尾辅音滑动到下一词",
+        "people + can：can 是常见功能词，在自然语流里通常轻读，元音中心化。 can 弱化为 /ə/ 或 /ɪ/",
+        "gradually + increase：gradually 的词尾辅音接到 increase 的开头元音上，两个词之间不留停顿。 gradually / increase → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/wʌns ðə æk·ʃən bɪk·ʌmz ɔt·əm·æt·ɪk pip·əl kæn ɡrædʒ·u·əl·i ɪnk·ris ɪts saɪz wɪθ·aʊt luz·ɪŋ moʊt·əv·eɪʃ·ən/",
+        "actual": "/wʌns‿ðə æk·ʃən bɪk·ʌmz‿ɔt·əm·æt·ɪk pip·əl‿kæn ɡrædʒ·u·əl·i‿ɪnk·ris ɪts saɪz wɪθ·aʊt luz·ɪŋ moʊt·əv·eɪʃ·ən/"
+      },
+      "annotations": [
+        {
+          "title": "once + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-3-a0",
+          "uid": "cet4-passage-3:4:0",
+          "after": "once",
+          "afterIndex": 0
+        },
+        {
+          "title": "becomes + automatic",
+          "type": "辅音+元音连读",
+          "desc": "becomes 的词尾辅音接到 automatic 的开头元音上，两个词之间不留停顿。",
+          "sound": "becomes / automatic → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a1",
+          "uid": "cet4-passage-3:4:1",
+          "after": "becomes",
+          "afterIndex": 3
+        },
+        {
+          "title": "people + can",
+          "type": "功能词弱读",
+          "desc": "can 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "can 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-3-a2",
+          "uid": "cet4-passage-3:4:2",
+          "after": "people",
+          "afterIndex": 5
+        },
+        {
+          "title": "gradually + increase",
+          "type": "辅音+元音连读",
+          "desc": "gradually 的词尾辅音接到 increase 的开头元音上，两个词之间不留停顿。",
+          "sound": "gradually / increase → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-3-a3",
+          "uid": "cet4-passage-3:4:3",
+          "after": "gradually",
+          "afterIndex": 7
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "Once",
+          "normalized": "once",
+          "start": 25.62,
+          "end": 27.54,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 27.54,
+          "end": 27.72,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "action",
+          "normalized": "action",
+          "start": 27.72,
+          "end": 28.02,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "becomes",
+          "normalized": "becomes",
+          "start": 28.02,
+          "end": 28.5,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "automatic",
+          "normalized": "automatic",
+          "start": 28.5,
+          "end": 29.06,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "people",
+          "normalized": "people",
+          "start": 29.72,
+          "end": 30.04,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "can",
+          "normalized": "can",
+          "start": 30.04,
+          "end": 30.3,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "gradually",
+          "normalized": "gradually",
+          "start": 30.3,
+          "end": 30.78,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "increase",
+          "normalized": "increase",
+          "start": 30.78,
+          "end": 31.26,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "its",
+          "normalized": "its",
+          "start": 31.26,
+          "end": 31.56,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "size",
+          "normalized": "size",
+          "start": 31.56,
+          "end": 31.9,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "without",
+          "normalized": "without",
+          "start": 31.9,
+          "end": 32.12,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "losing",
+          "normalized": "losing",
+          "start": 32.12,
+          "end": 32.62,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "motivation",
+          "normalized": "motivation",
+          "start": 32.62,
+          "end": 33.24,
+          "sentence_index": 4,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q22",
+      "number": 22,
+      "type": "方式细节",
+      "question_type": "方式细节",
+      "stem": "How do many people try to form a new habit?",
+      "options": [
+        "Repeat a small action daily",
+        "Ask psychologists for advice",
+        "Make a big promise to change overnight",
+        "Avoid familiar routines"
+      ],
+      "answer": 2,
+      "evidence": 0,
+      "points": 14.2,
+      "explanation": "首句指出许多人试图通过一夜之间彻底改变的大承诺来养成习惯。",
+      "replacements": [],
+      "signals": [
+        "Many people try",
+        "overnight"
+      ],
+      "traps": [
+        "原词陷阱",
+        "行动错位"
+      ],
+      "option_analysis": [
+        "这是心理学家建议，不是多数人做法",
+        "咨询心理学家未提",
+        "正确：做出立即改变的大承诺",
+        "与原文相反"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q23",
+      "number": 23,
+      "type": "原因细节",
+      "question_type": "原因细节",
+      "stem": "Why does this approach often fail?",
+      "options": [
+        "The goal feels too distant and difficult",
+        "People forget their daily routine",
+        "Motivation never changes",
+        "Psychologists disagree with big goals"
+      ],
+      "answer": 0,
+      "evidence": 1,
+      "points": 14.2,
+      "explanation": "because 后的内容是目标太遥远、太困难。",
+      "replacements": [],
+      "signals": [
+        "because",
+        "too distant and difficult"
+      ],
+      "traps": [
+        "因果倒置",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "正确：目标显得遥远又困难",
+        "原文未提忘记 routine",
+        "never 过于绝对",
+        "原文未提心理学家反对大目标"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q24",
+      "number": 24,
+      "type": "建议细节",
+      "question_type": "建议细节",
+      "stem": "What do psychologists recommend as a start?",
+      "options": [
+        "Making a big promise",
+        "Giving yourself a daily reward",
+        "Taking a one-week break",
+        "A small action that takes less than two minutes"
+      ],
+      "answer": 3,
+      "evidence": 2,
+      "points": 14.2,
+      "explanation": "recommend starting with a very small action that takes less than two minutes。",
+      "replacements": [],
+      "signals": [
+        "Instead",
+        "recommend",
+        "less than two minutes"
+      ],
+      "traps": [
+        "行动错位",
+        "范围扩大"
+      ],
+      "option_analysis": [
+        "这是文章批评的做法",
+        "奖励原文未提",
+        "休息一周未提",
+        "正确：少于两分钟的微小行动"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q25",
+      "number": 25,
+      "type": "机制细节",
+      "question_type": "机制细节",
+      "stem": "What helps the brain connect behavior with a familiar routine?",
+      "options": [
+        "Repeating the action at the same time each day",
+        "Taking a longer action every morning",
+        "Changing the environment every day",
+        "Waiting until motivation returns"
+      ],
+      "answer": 0,
+      "evidence": 3,
+      "points": 14.2,
+      "explanation": "same time each day 帮助大脑把行为和熟悉的日常程序连接起来。",
+      "replacements": [],
+      "signals": [
+        "same time each day",
+        "familiar routine"
+      ],
+      "traps": [
+        "因果倒置",
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "正确：每天同一时间重复行动",
+        "文章建议先短后长，不是一开始就更长",
+        "每天换环境与此相反",
+        "等待动力与原文相反"
+      ],
+      "enrichment_provider": "curated"
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "automatic",
+      "word": "automatic",
+      "ipa": "/ˌɔːtəˈmætɪk/",
+      "meaning": "adj. 自动的；不假思索的",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "words": [
+    {
+      "word": "Many",
+      "normalized": "many",
+      "start": 0.0,
+      "end": 0.24,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "people",
+      "normalized": "people",
+      "start": 0.24,
+      "end": 0.66,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "try",
+      "normalized": "try",
+      "start": 0.66,
+      "end": 0.96,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 0.96,
+      "end": 1.14,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "form",
+      "normalized": "form",
+      "start": 1.14,
+      "end": 1.42,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 1.42,
+      "end": 1.6,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "new",
+      "normalized": "new",
+      "start": 1.6,
+      "end": 1.76,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "habit",
+      "normalized": "habit",
+      "start": 1.76,
+      "end": 2.06,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "by",
+      "normalized": "by",
+      "start": 2.06,
+      "end": 2.38,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "making",
+      "normalized": "making",
+      "start": 2.38,
+      "end": 2.7,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 2.7,
+      "end": 2.88,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "big",
+      "normalized": "big",
+      "start": 2.88,
+      "end": 3.02,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "promise",
+      "normalized": "promise",
+      "start": 3.02,
+      "end": 3.48,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 3.48,
+      "end": 3.72,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "change",
+      "normalized": "change",
+      "start": 3.72,
+      "end": 4.0,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "their",
+      "normalized": "their",
+      "start": 4.0,
+      "end": 4.32,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "lives",
+      "normalized": "lives",
+      "start": 4.32,
+      "end": 4.6,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "overnight",
+      "normalized": "overnight",
+      "start": 4.6,
+      "end": 5.08,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Psychologists",
+      "normalized": "psychologists",
+      "start": 6.9,
+      "end": 7.5,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "say",
+      "normalized": "say",
+      "start": 7.5,
+      "end": 7.96,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "this",
+      "normalized": "this",
+      "start": 7.96,
+      "end": 8.22,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "approach",
+      "normalized": "approach",
+      "start": 8.22,
+      "end": 8.54,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "often",
+      "normalized": "often",
+      "start": 8.54,
+      "end": 9.04,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "fails",
+      "normalized": "fails",
+      "start": 9.04,
+      "end": 9.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "because",
+      "normalized": "because",
+      "start": 9.34,
+      "end": 9.8,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 9.8,
+      "end": 10.12,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "goal",
+      "normalized": "goal",
+      "start": 10.12,
+      "end": 10.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "feels",
+      "normalized": "feels",
+      "start": 10.34,
+      "end": 10.78,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "too",
+      "normalized": "too",
+      "start": 10.78,
+      "end": 11.02,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "distant",
+      "normalized": "distant",
+      "start": 11.02,
+      "end": 11.38,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 11.38,
+      "end": 11.66,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "difficult",
+      "normalized": "difficult",
+      "start": 11.66,
+      "end": 12.0,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Instead",
+      "normalized": "instead",
+      "start": 13.3,
+      "end": 13.9,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "they",
+      "normalized": "they",
+      "start": 14.44,
+      "end": 14.64,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "recommend",
+      "normalized": "recommend",
+      "start": 14.64,
+      "end": 15.0,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "starting",
+      "normalized": "starting",
+      "start": 15.0,
+      "end": 15.5,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "with",
+      "normalized": "with",
+      "start": 15.5,
+      "end": 15.82,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 15.82,
+      "end": 15.9,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "very",
+      "normalized": "very",
+      "start": 15.9,
+      "end": 16.16,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "small",
+      "normalized": "small",
+      "start": 16.16,
+      "end": 16.46,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "action",
+      "normalized": "action",
+      "start": 16.46,
+      "end": 16.92,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 16.92,
+      "end": 17.18,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "takes",
+      "normalized": "takes",
+      "start": 17.18,
+      "end": 17.42,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "less",
+      "normalized": "less",
+      "start": 17.42,
+      "end": 17.72,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "than",
+      "normalized": "than",
+      "start": 17.72,
+      "end": 18.0,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "two",
+      "normalized": "two",
+      "start": 18.0,
+      "end": 18.22,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "minutes",
+      "normalized": "minutes",
+      "start": 18.22,
+      "end": 18.54,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Repeating",
+      "normalized": "repeating",
+      "start": 20.02,
+      "end": 20.62,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "this",
+      "normalized": "this",
+      "start": 20.62,
+      "end": 20.76,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "action",
+      "normalized": "action",
+      "start": 20.76,
+      "end": 21.1,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "at",
+      "normalized": "at",
+      "start": 21.1,
+      "end": 21.4,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 21.4,
+      "end": 21.5,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "same",
+      "normalized": "same",
+      "start": 21.5,
+      "end": 21.76,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "time",
+      "normalized": "time",
+      "start": 21.76,
+      "end": 22.06,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "each",
+      "normalized": "each",
+      "start": 22.06,
+      "end": 22.32,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "day",
+      "normalized": "day",
+      "start": 22.32,
+      "end": 22.6,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "helps",
+      "normalized": "helps",
+      "start": 22.6,
+      "end": 22.88,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 22.88,
+      "end": 23.14,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "brain",
+      "normalized": "brain",
+      "start": 23.14,
+      "end": 23.36,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "connect",
+      "normalized": "connect",
+      "start": 23.36,
+      "end": 23.82,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 23.82,
+      "end": 24.04,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "behavior",
+      "normalized": "behavior",
+      "start": 24.04,
+      "end": 24.34,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "with",
+      "normalized": "with",
+      "start": 24.34,
+      "end": 24.76,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 24.76,
+      "end": 24.88,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "familiar",
+      "normalized": "familiar",
+      "start": 24.88,
+      "end": 25.16,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "routine",
+      "normalized": "routine",
+      "start": 25.16,
+      "end": 25.62,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Once",
+      "normalized": "once",
+      "start": 25.62,
+      "end": 27.54,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 27.54,
+      "end": 27.72,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "action",
+      "normalized": "action",
+      "start": 27.72,
+      "end": 28.02,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "becomes",
+      "normalized": "becomes",
+      "start": 28.02,
+      "end": 28.5,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "automatic",
+      "normalized": "automatic",
+      "start": 28.5,
+      "end": 29.06,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "people",
+      "normalized": "people",
+      "start": 29.72,
+      "end": 30.04,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "can",
+      "normalized": "can",
+      "start": 30.04,
+      "end": 30.3,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "gradually",
+      "normalized": "gradually",
+      "start": 30.3,
+      "end": 30.78,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "increase",
+      "normalized": "increase",
+      "start": 30.78,
+      "end": 31.26,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "its",
+      "normalized": "its",
+      "start": 31.26,
+      "end": 31.56,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "size",
+      "normalized": "size",
+      "start": 31.56,
+      "end": 31.9,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "without",
+      "normalized": "without",
+      "start": 31.9,
+      "end": 32.12,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "losing",
+      "normalized": "losing",
+      "start": 32.12,
+      "end": 32.62,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "motivation",
+      "normalized": "motivation",
+      "start": 32.62,
+      "end": 33.24,
+      "sentence_index": 4,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "status": "ready",
+    "version": 2,
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 80,
+        "anchored_count": 80,
+        "interpolated_count": 0,
+        "updated_at": "2026-12-20T10:39:34Z"
+      },
+      "phonetics": {
+        "status": "ready",
+        "provider": "cmudict+rule",
+        "coverage_percent": 100,
+        "known_words": 80,
+        "total_words": 80,
+        "updated_at": "2026-12-19T12:55:30Z"
+      },
+      "enrichment": {
+        "status": "ready",
+        "provider": "curated",
+        "question_count": 4,
+        "updated_at": "2026-12-19T12:55:30Z"
+      }
+    },
+    "warnings": [],
+    "completed_at": "2026-12-19T12:55:30Z",
+    "builder": "scripts/build_library.py"
+  }
+}

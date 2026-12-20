@@ -1,0 +1,41 @@
+# Secrets and local deployment config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime data and generated state
+data/uploads/*
+!data/uploads/.gitkeep
+data/events.jsonl
+data/event_archive/
+data/review_cards.json
+data/recaps.json
+data/plans.json
+data/diagnosis_cache.json
+logs/
+backups/
+.server.pid
+
+# Local test and temporary artifacts
+.tmp/
+.test-*/
+.probe-*/
+
+# Model / tooling caches
+.cache/
+models/
+model-cache/
+node_modules/
+
+# Editor / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

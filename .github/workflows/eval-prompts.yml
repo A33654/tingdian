@@ -1,0 +1,60 @@
+name: Evaluate Question Prompts
+
+on:
+  pull_request:
+    paths:
+      - "backend/question_generator.py"
+      - "backend/ai_pipeline.py"
+      - "backend/materials.py"
+      - "backend/upload_builder.py"
+      - "backend/diagnosis_ai.py"
+      - "backend/adaptive_practice.py"
+      - "backend/acoustic_evidence.py"
+      - "backend/planning.py"
+      - "backend/learning_agent.py"
+      - "scripts/eval_model.py"
+      - "scripts/eval_prompt.py"
+      - "scripts/eval_diagnosis.py"
+      - "scripts/test_adaptive_planning.py"
+      - "scripts/test_acoustic_evidence.py"
+      - "scripts/test_alignment_data.py"
+      - "scripts/test_audio_supply.py"
+      - "scripts/eval_alignment.py"
+      - "data/eval/alignment_manual.json"
+      - "data/eval/gold_questions.json"
+      - "data/eval/baseline.json"
+  workflow_dispatch:
+
+jobs:
+  prompt-gate:
+    runs-on: ubuntu-latest
+    env:
+      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+      TINGDIAN_ALLOW_EXTERNAL_AI: "1"
+      TINGDIAN_LLM_PROVIDER: deepseek
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install alignment runtime dependencies
+        run: pip install -r requirements.txt
+      - name: Run unit tests
+        run: |
+          python scripts/test_question_generator.py
+          python scripts/test_learning_agent.py
+          python scripts/test_diagnosis_ai.py
+          python scripts/test_planning_agent.py
+          python scripts/test_adaptive_planning.py
+          python scripts/test_acoustic_evidence.py
+          python scripts/test_alignment_data.py
+          python scripts/test_audio_supply.py
+      - name: Run bare vs few-shot prompt gate
+        if: ${{ env.DEEPSEEK_API_KEY != '' }}
+        run: python scripts/eval_prompt.py --gate --limit 10 --baseline data/eval/baseline.json
+      - name: Run diagnosis prompt gate
+        if: ${{ env.DEEPSEEK_API_KEY != '' }}
+        run: python scripts/eval_diagnosis.py --gate --limit 30 --output data/eval/diagnosis_results.json
+      - name: Skip external prompt gate when secret is absent
+        if: ${{ env.DEEPSEEK_API_KEY == '' }}
+        run: echo "DEEPSEEK_API_KEY secret is not configured; unit tests ran, external eval gate skipped."

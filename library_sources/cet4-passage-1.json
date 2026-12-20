@@ -1,0 +1,155 @@
+{
+  "id": "cet4-passage-1",
+  "title": "Passage One · 睡眠与记忆",
+  "subtitle": "2025 年 12 月四级第一套 · Section C 听力篇章",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "C",
+  "section_label": "Section C 听力篇章",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "睡眠与学习记忆",
+  "scene": "科普说明",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 28.375,
+  "audio_file": "assets/papers/cet4-2025-12-set1/cet4-passage-1.wav",
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-passage-1.wav",
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "preserve_enrichment": true,
+  "transcript": [
+    "Many students stay up late before an exam, believing that extra study hours will improve their scores.",
+    "However, a recent study suggests that sleep is just as important as review.",
+    "Participants who slept for seven hours after learning new material remembered twenty percent more the next day than those who stayed awake.",
+    "Researchers explain that sleep helps the brain organize and store new information."
+  ],
+  "sentence_timings": [
+    {
+      "start": 0.0,
+      "end": 7.19
+    },
+    {
+      "start": 7.53,
+      "end": 13.485
+    },
+    {
+      "start": 13.825,
+      "end": 22.33
+    },
+    {
+      "start": 22.67,
+      "end": 28.375
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q16",
+      "number": 16,
+      "type": "观点细节",
+      "stem": "What do many students believe before an exam?",
+      "options": [
+        "Extra study hours will improve their scores",
+        "Sleep is more useful than review",
+        "Review should be stopped",
+        "Exams are impossible to prepare for"
+      ],
+      "answer": 0,
+      "evidence": 0,
+      "points": 14.2,
+      "explanation": "believing that 后的内容就是许多学生考前熬夜所相信的观点。",
+      "replacements": [],
+      "signals": [
+        "believing that",
+        "extra study hours"
+      ],
+      "traps": [
+        "原词陷阱",
+        "行动错位"
+      ],
+      "option_analysis": [
+        "正确：额外学习会提高成绩",
+        "把研究者观点套给学生",
+        "与文章建议相反",
+        "无中生有"
+      ]
+    },
+    {
+      "id": "cet4-q17",
+      "number": 17,
+      "type": "研究结论",
+      "stem": "What does the recent study suggest?",
+      "options": [
+        "Review is unnecessary",
+        "Sleep is just as important as review",
+        "Studying all night works better",
+        "Sleep only matters after an exam"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "points": 14.2,
+      "explanation": "However 转折后的研究结论是睡眠和复习同样重要。",
+      "replacements": [],
+      "signals": [
+        "However",
+        "just as important as"
+      ],
+      "traps": [
+        "因果倒置"
+      ],
+      "option_analysis": [
+        "与原文相反",
+        "正确：睡眠和复习同样重要",
+        "与实验结论相反",
+        "时间范围偷换"
+      ]
+    },
+    {
+      "id": "cet4-q18",
+      "number": 18,
+      "type": "机制细节",
+      "stem": "How does sleep help the brain according to researchers?",
+      "options": [
+        "It removes exam stress completely",
+        "It organizes and stores new information",
+        "It replaces the need for review",
+        "It makes students study faster"
+      ],
+      "answer": 1,
+      "evidence": 3,
+      "points": 14.2,
+      "explanation": "结尾解释睡眠帮助大脑整理并储存新信息。",
+      "replacements": [],
+      "signals": [
+        "helps the brain",
+        "organize and store"
+      ],
+      "traps": [
+        "范围扩大",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "完全消除压力过于绝对",
+        "正确：整理并储存新信息",
+        "不能替代复习",
+        "学习速度原文未提"
+      ]
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "participant",
+      "word": "participant",
+      "ipa": "/pɑːrˈtɪsɪpənt/",
+      "meaning": "n. 参与者",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "content_origin": "original",
+  "source_type": "mock"
+}

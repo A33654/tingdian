@@ -1,0 +1,226 @@
+{
+  "id": "cet6-2022-12-set1-conv-2",
+  "source_type": "real",
+  "content_origin": "real_exam",
+  "title": "Conversation Two · Science and Health Books",
+  "subtitle": "2022 年 12 月六级第一套 · Section A 长对话",
+  "tag": "真题收录",
+  "level": "CET-6",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "section": "A",
+  "section_label": "Section A 长对话",
+  "category": "长对话",
+  "group_type": "长对话",
+  "topic": "健康科普写作与个性化饮食",
+  "scene": "访谈对话",
+  "accent": "美音 · 真题原声",
+  "difficulty": "真题",
+  "duration": 205.497,
+  "audio_file": "assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-conv-2.m4a",
+  "audio_url": "/assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-conv-2.m4a",
+  "paper_id": "cet6-2022-12-set1",
+  "year": 2022,
+  "month": 12,
+  "set": 1,
+  "transcript": [
+    "Today, on Book Talk, we are lucky enough to host John Robbins and discuss his new book, Why Americans Are Fat and How We Can Lose Weight.",
+    "John isn't just a respected writer; he's also one of the rare celebrity authors writing about science today.",
+    "Thanks for having me, Rebecca, but I'm hardly a celebrity.",
+    "That's very modest of you to say, considering that your four books have sold a total of seven million copies worldwide, and they've been translated into 12 different languages.",
+    "What makes people so fascinated with your work?",
+    "Well, people read my books because more than 60% of Americans are overweight or obese.",
+    "And other countries are facing similar problems.",
+    "Basically, we all want to know how to fix things.",
+    "We certainly do.",
+    "I've read your new book and it's fabulous, especially when it comes to the way you make difficult science easy for laymen to understand.",
+    "That's no small achievement.",
+    "I'm glad to hear you find my work accessible, because I was worried when I wrote it that discussing the science might make the book more suited for a specialist audience.",
+    "My last book was written primarily for the medical community.",
+    "But this time, I want to help ordinary people take control of their weight.",
+    "And how do you suggest they do that?",
+    "Can you give us the basics of your advice for people who want to lose weight?",
+    "Briefly, I argue that every person needs to consider their metabolism and eat what suits their body's needs.",
+    "I don't advocate one single diet.",
+    "Some people should eat more carbohydrates than others.",
+    "And different people need different amounts of protein and fat.",
+    "But you do have some recommendations for everyone, including eating ten servings of vegetables and three of fruit a day.",
+    "We'll talk about those recommendations next, but now we need to take a short break for a message from our sponsor."
+  ],
+  "sentence_timings": [
+    {
+      "start": 2.7,
+      "end": 13.5
+    },
+    {
+      "start": 13.6,
+      "end": 22.09
+    },
+    {
+      "start": 22.19,
+      "end": 26.18
+    },
+    {
+      "start": 26.28,
+      "end": 37.69
+    },
+    {
+      "start": 37.79,
+      "end": 41.22
+    },
+    {
+      "start": 41.32,
+      "end": 48.64
+    },
+    {
+      "start": 48.74,
+      "end": 51.52
+    },
+    {
+      "start": 51.62,
+      "end": 55.27
+    },
+    {
+      "start": 55.37,
+      "end": 57.01
+    },
+    {
+      "start": 57.11,
+      "end": 65.44
+    },
+    {
+      "start": 65.54,
+      "end": 67.82
+    },
+    {
+      "start": 67.92,
+      "end": 78.26
+    },
+    {
+      "start": 78.36,
+      "end": 82.38
+    },
+    {
+      "start": 82.48,
+      "end": 87.73
+    },
+    {
+      "start": 87.83,
+      "end": 90.41
+    },
+    {
+      "start": 90.51,
+      "end": 94.94
+    },
+    {
+      "start": 95.04,
+      "end": 102.9
+    },
+    {
+      "start": 103.0,
+      "end": 105.89
+    },
+    {
+      "start": 105.99,
+      "end": 109.41
+    },
+    {
+      "start": 109.51,
+      "end": 112.81
+    },
+    {
+      "start": 112.91,
+      "end": 121.52
+    },
+    {
+      "start": 121.62,
+      "end": 129.07
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet6-2022-12-set1-conv-2-q5",
+      "number": 5,
+      "type": "细节理解",
+      "stem": "What does the woman say about the man in her introduction?",
+      "options": [
+        "He has translated 12 books.",
+        "He is a well-known nutritionist.",
+        "His books sell well worldwide.",
+        "His latest book sold a million copies."
+      ],
+      "answer": 2,
+      "evidence": 3,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-conv-2-q6",
+      "number": 6,
+      "type": "细节理解",
+      "stem": "What has motivated the man to write his books?",
+      "options": [
+        "The desire of Americans to try exotic cuisines.",
+        "The demand for information about food safety.",
+        "The fact that over half of Americans are overweight.",
+        "The fact that science books are difficult to read."
+      ],
+      "answer": 2,
+      "evidence": 5,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-conv-2-q7",
+      "number": 7,
+      "type": "细节理解",
+      "stem": "Who does the man say his last book was mainly written for?",
+      "options": [
+        "The general public.",
+        "Those who are overweight.",
+        "Those who want to lose weight.",
+        "The medical community."
+      ],
+      "answer": 3,
+      "evidence": 12,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-conv-2-q8",
+      "number": 8,
+      "type": "细节理解",
+      "stem": "What does the man recommend people do?",
+      "options": [
+        "Switch to a vegetarian diet.",
+        "Follow a personalized diet.",
+        "Adhere to doctors'advice.",
+        "Cut carbohydrate intake."
+      ],
+      "answer": 1,
+      "evidence": 16,
+      "points": 7.1,
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "obesity",
+      "ipa": "/oʊˈbiːsəti/",
+      "meaning": "n. 肥胖",
+      "sentenceIndex": 5
+    },
+    {
+      "word": "metabolism",
+      "ipa": "/məˈtæbəlɪzəm/",
+      "meaning": "n. 新陈代谢",
+      "sentenceIndex": 16
+    },
+    {
+      "word": "carbohydrate",
+      "ipa": "/ˌkɑːrboʊˈhaɪdreɪt/",
+      "meaning": "n. 碳水化合物",
+      "sentenceIndex": 18
+    }
+  ]
+}

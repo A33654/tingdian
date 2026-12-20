@@ -1,0 +1,2111 @@
+{
+  "id": "cet4-passage-2",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "title": "Passage Two · 城市树木的双重作用",
+  "subtitle": "2025 年 12 月四级第一套 · Section C 听力篇章",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "C",
+  "section_label": "Section C 听力篇章",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "城市生态与公共健康",
+  "scene": "环保科普",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 28.86,
+  "audio_url": "/assets/papers/cet4-2025-12-set1/cet4-passage-2.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "City trees do much more than make streets look attractive.",
+      "start": 0.0,
+      "end": 2.98,
+      "ipa": "/ˈsɪt·i ˈtriz ˈdu ˈmʌtʃ ˈmɔr ˈðæn ˈmeɪk ˈstrits ˈlʊk ət·ˈræk·tɪv/",
+      "syllables": [
+        "ˈsɪt·i",
+        "ˈtriz",
+        "ˈdu",
+        "ˈmʌtʃ",
+        "ˈmɔr",
+        "ˈðæn",
+        "ˈmeɪk",
+        "ˈstrits",
+        "ˈlʊk",
+        "ət·ˈræk·tɪv"
+      ],
+      "stress": [
+        "ˈsɪt·i",
+        "ˈtriz",
+        "ˈdu",
+        "ˈmʌtʃ",
+        "ˈmɔr",
+        "ˈðæn",
+        "ˈmeɪk",
+        "ˈstrits",
+        "ˈlʊk",
+        "ət·ˈræk·tɪv"
+      ],
+      "soundPoints": [
+        "look + attractive：look 的词尾辅音接到 attractive 的开头元音上，两个词之间不留停顿。 look / attractive → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/sɪt·i triz du mʌtʃ mɔr ðæn meɪk strits lʊk ət·ræk·tɪv/",
+        "actual": "/sɪt·i triz du mʌtʃ mɔr ðæn meɪk strits lʊk‿ət·ræk·tɪv/"
+      },
+      "annotations": [
+        {
+          "title": "look + attractive",
+          "type": "辅音+元音连读",
+          "desc": "look 的词尾辅音接到 attractive 的开头元音上，两个词之间不留停顿。",
+          "sound": "look / attractive → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-2-a0",
+          "uid": "cet4-passage-2:0:0",
+          "after": "look",
+          "afterIndex": 8
+        }
+      ],
+      "vocab": [
+        {
+          "word": "drain",
+          "ipa": "/dreɪn/",
+          "meaning": "n. 排水管；下水道"
+        }
+      ],
+      "words": [
+        {
+          "word": "City",
+          "normalized": "city",
+          "start": 0.0,
+          "end": 0.3,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "trees",
+          "normalized": "trees",
+          "start": 0.3,
+          "end": 0.7,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "do",
+          "normalized": "do",
+          "start": 0.7,
+          "end": 0.94,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "much",
+          "normalized": "much",
+          "start": 0.94,
+          "end": 1.2,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "more",
+          "normalized": "more",
+          "start": 1.2,
+          "end": 1.48,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "than",
+          "normalized": "than",
+          "start": 1.48,
+          "end": 1.7,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "make",
+          "normalized": "make",
+          "start": 1.7,
+          "end": 1.88,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "streets",
+          "normalized": "streets",
+          "start": 1.88,
+          "end": 2.18,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "look",
+          "normalized": "look",
+          "start": 2.18,
+          "end": 2.56,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "attractive",
+          "normalized": "attractive",
+          "start": 2.56,
+          "end": 2.98,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "A new report shows that trees can lower summer temperatures by several degrees and reduce the amount of rainwater that flows into city drains.",
+      "start": 4.54,
+      "end": 12.42,
+      "ipa": "/ə ˈnu rip·ˈɔrt ˈʃoʊz ˈðæt ˈtriz ˈkæn ˈloʊ·ɚ ˈsʌm·ɚ ˈtɛmp·rətʃ·ɚz ˈbaɪ ˈsɛv·rəl dɪɡ·ˈriz ənd rəd·ˈus ðə əm·ˈaʊnt ˈʌv ˈreɪn·ˌwɔt·ɚ ˈðæt ˈfloʊz ˈɪn·tu ˈsɪt·i ˈdreɪnz/",
+      "syllables": [
+        "ə",
+        "ˈnu",
+        "rip·ˈɔrt",
+        "ˈʃoʊz",
+        "ˈðæt",
+        "ˈtriz",
+        "ˈkæn",
+        "ˈloʊ·ɚ",
+        "ˈsʌm·ɚ",
+        "ˈtɛmp·rətʃ·ɚz",
+        "ˈbaɪ",
+        "ˈsɛv·rəl",
+        "dɪɡ·ˈriz",
+        "ənd",
+        "rəd·ˈus",
+        "ðə",
+        "əm·ˈaʊnt",
+        "ˈʌv",
+        "ˈreɪn·ˌwɔt·ɚ",
+        "ˈðæt",
+        "ˈfloʊz",
+        "ˈɪn·tu",
+        "ˈsɪt·i",
+        "ˈdreɪnz"
+      ],
+      "stress": [
+        "ˈnu",
+        "rip·ˈɔrt",
+        "ˈʃoʊz",
+        "ˈðæt",
+        "ˈtriz",
+        "ˈkæn",
+        "ˈloʊ·ɚ",
+        "ˈsʌm·ɚ",
+        "ˈtɛmp·rətʃ·ɚz",
+        "ˈbaɪ",
+        "ˈsɛv·rəl",
+        "dɪɡ·ˈriz",
+        "rəd·ˈus",
+        "əm·ˈaʊnt",
+        "ˈʌv",
+        "ˈreɪn·ˌwɔt·ɚ",
+        "ˈðæt",
+        "ˈfloʊz",
+        "ˈɪn·tu",
+        "ˈsɪt·i",
+        "ˈdreɪnz"
+      ],
+      "soundPoints": [
+        "shows + that：that 是常见功能词，在自然语流里通常轻读，元音中心化。 that 弱化为 /ə/ 或 /ɪ/",
+        "trees + can：can 是常见功能词，在自然语流里通常轻读，元音中心化。 can 弱化为 /ə/ 或 /ɪ/",
+        "degrees + and：degrees 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。 degrees / and → 词尾辅音滑动到下一词",
+        "reduce + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "amount + of：amount 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。 amount / of → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ə nu rip·ɔrt ʃoʊz ðæt triz kæn loʊ·ɚ sʌm·ɚ tɛmp·rətʃ·ɚz baɪ sɛv·rəl dɪɡ·riz ənd rəd·us ðə əm·aʊnt ʌv reɪn·wɔt·ɚ ðæt floʊz ɪn·tu sɪt·i dreɪnz/",
+        "actual": "/ə nu rip·ɔrt ʃoʊz‿ðæt triz‿kæn loʊ·ɚ sʌm·ɚ tɛmp·rətʃ·ɚz baɪ sɛv·rəl dɪɡ·riz‿ənd rəd·us‿ðə əm·aʊnt‿ʌv reɪn·wɔt·ɚ ðæt floʊz ɪn·tu sɪt·i dreɪnz/"
+      },
+      "annotations": [
+        {
+          "title": "shows + that",
+          "type": "功能词弱读",
+          "desc": "that 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "that 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-2-a0",
+          "uid": "cet4-passage-2:1:0",
+          "after": "shows",
+          "afterIndex": 3
+        },
+        {
+          "title": "trees + can",
+          "type": "功能词弱读",
+          "desc": "can 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "can 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-2-a1",
+          "uid": "cet4-passage-2:1:1",
+          "after": "trees",
+          "afterIndex": 5
+        },
+        {
+          "title": "degrees + and",
+          "type": "辅音+元音连读",
+          "desc": "degrees 的词尾辅音接到 and 的开头元音上，两个词之间不留停顿。",
+          "sound": "degrees / and → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-2-a2",
+          "uid": "cet4-passage-2:1:2",
+          "after": "degrees",
+          "afterIndex": 12
+        },
+        {
+          "title": "reduce + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-2-a3",
+          "uid": "cet4-passage-2:1:3",
+          "after": "reduce",
+          "afterIndex": 14
+        },
+        {
+          "title": "amount + of",
+          "type": "辅音+元音连读",
+          "desc": "amount 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。",
+          "sound": "amount / of → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-2-a4",
+          "uid": "cet4-passage-2:1:4",
+          "after": "amount",
+          "afterIndex": 16
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "A",
+          "normalized": "a",
+          "start": 4.54,
+          "end": 4.7,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "new",
+          "normalized": "new",
+          "start": 4.7,
+          "end": 4.84,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "report",
+          "normalized": "report",
+          "start": 4.84,
+          "end": 5.18,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "shows",
+          "normalized": "shows",
+          "start": 5.18,
+          "end": 5.64,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 5.64,
+          "end": 5.92,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "trees",
+          "normalized": "trees",
+          "start": 5.92,
+          "end": 6.14,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "can",
+          "normalized": "can",
+          "start": 6.14,
+          "end": 6.44,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "lower",
+          "normalized": "lower",
+          "start": 6.44,
+          "end": 6.76,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "summer",
+          "normalized": "summer",
+          "start": 6.76,
+          "end": 7.08,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "temperatures",
+          "normalized": "temperatures",
+          "start": 7.08,
+          "end": 7.74,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "by",
+          "normalized": "by",
+          "start": 7.74,
+          "end": 8.14,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "several",
+          "normalized": "several",
+          "start": 8.14,
+          "end": 8.5,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "degrees",
+          "normalized": "degrees",
+          "start": 8.5,
+          "end": 8.78,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 8.78,
+          "end": 9.18,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "reduce",
+          "normalized": "reduce",
+          "start": 9.18,
+          "end": 9.44,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 9.44,
+          "end": 9.78,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "amount",
+          "normalized": "amount",
+          "start": 9.78,
+          "end": 10.06,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "of",
+          "normalized": "of",
+          "start": 10.06,
+          "end": 10.3,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "rainwater",
+          "normalized": "rainwater",
+          "start": 10.3,
+          "end": 10.8,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 10.8,
+          "end": 11.02,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "flows",
+          "normalized": "flows",
+          "start": 11.02,
+          "end": 11.34,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "into",
+          "normalized": "into",
+          "start": 11.34,
+          "end": 11.64,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "city",
+          "normalized": "city",
+          "start": 11.64,
+          "end": 11.94,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "drains",
+          "normalized": "drains",
+          "start": 11.94,
+          "end": 12.42,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "The report also notes that neighborhoods with more trees report fewer heat-related health problems.",
+      "start": 13.8,
+      "end": 19.2,
+      "ipa": "/ðə rip·ˈɔrt ˈɔl·soʊ ˈnoʊts ˈðæt ˈneɪb·ɚh·ˌʊdz ˈwɪð ˈmɔr ˈtriz rip·ˈɔrt ˈfju·ɚ ˈhit rɪl·ˈeɪt·ɪd ˈhɛlθ ˈprɑb·ləmz/",
+      "syllables": [
+        "ðə",
+        "rip·ˈɔrt",
+        "ˈɔl·soʊ",
+        "ˈnoʊts",
+        "ˈðæt",
+        "ˈneɪb·ɚh·ˌʊdz",
+        "ˈwɪð",
+        "ˈmɔr",
+        "ˈtriz",
+        "rip·ˈɔrt",
+        "ˈfju·ɚ",
+        "ˈhit",
+        "rɪl·ˈeɪt·ɪd",
+        "ˈhɛlθ",
+        "ˈprɑb·ləmz"
+      ],
+      "stress": [
+        "rip·ˈɔrt",
+        "ˈɔl·soʊ",
+        "ˈnoʊts",
+        "ˈðæt",
+        "ˈneɪb·ɚh·ˌʊdz",
+        "ˈwɪð",
+        "ˈmɔr",
+        "ˈtriz",
+        "rip·ˈɔrt",
+        "ˈfju·ɚ",
+        "ˈhit",
+        "rɪl·ˈeɪt·ɪd",
+        "ˈhɛlθ",
+        "ˈprɑb·ləmz"
+      ],
+      "soundPoints": [
+        "report + also：report 的词尾辅音接到 also 的开头元音上，两个词之间不留停顿。 report / also → 词尾辅音滑动到下一词",
+        "notes + that：that 是常见功能词，在自然语流里通常轻读，元音中心化。 that 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/ðə rip·ɔrt ɔl·soʊ noʊts ðæt neɪb·ɚh·ʊdz wɪð mɔr triz rip·ɔrt fju·ɚ hit rɪl·eɪt·ɪd hɛlθ prɑb·ləmz/",
+        "actual": "/ðə rip·ɔrt‿ɔl·soʊ noʊts‿ðæt neɪb·ɚh·ʊdz wɪð mɔr triz rip·ɔrt fju·ɚ hit rɪl·eɪt·ɪd hɛlθ prɑb·ləmz/"
+      },
+      "annotations": [
+        {
+          "title": "report + also",
+          "type": "辅音+元音连读",
+          "desc": "report 的词尾辅音接到 also 的开头元音上，两个词之间不留停顿。",
+          "sound": "report / also → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-2-a0",
+          "uid": "cet4-passage-2:2:0",
+          "after": "report",
+          "afterIndex": 1
+        },
+        {
+          "title": "notes + that",
+          "type": "功能词弱读",
+          "desc": "that 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "that 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-2-a1",
+          "uid": "cet4-passage-2:2:1",
+          "after": "notes",
+          "afterIndex": 3
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "The",
+          "normalized": "the",
+          "start": 13.8,
+          "end": 14.08,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "report",
+          "normalized": "report",
+          "start": 14.08,
+          "end": 14.36,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "also",
+          "normalized": "also",
+          "start": 14.36,
+          "end": 14.72,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "notes",
+          "normalized": "notes",
+          "start": 14.72,
+          "end": 15.24,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 15.24,
+          "end": 15.46,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "neighborhoods",
+          "normalized": "neighborhoods",
+          "start": 15.46,
+          "end": 15.84,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "with",
+          "normalized": "with",
+          "start": 15.84,
+          "end": 16.26,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "more",
+          "normalized": "more",
+          "start": 16.26,
+          "end": 16.42,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "trees",
+          "normalized": "trees",
+          "start": 16.42,
+          "end": 16.76,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "report",
+          "normalized": "report",
+          "start": 16.76,
+          "end": 17.26,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "fewer",
+          "normalized": "fewer",
+          "start": 17.26,
+          "end": 17.5,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "heat",
+          "normalized": "heat",
+          "start": 17.5,
+          "end": 17.92,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "related",
+          "normalized": "related",
+          "start": 17.92,
+          "end": 18.3,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "health",
+          "normalized": "health",
+          "start": 18.3,
+          "end": 18.58,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "problems",
+          "normalized": "problems",
+          "start": 18.58,
+          "end": 19.2,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "For these reasons, several cities are now offering free trees to residents who agree to water them for the first two years.",
+      "start": 20.36,
+      "end": 27.7,
+      "ipa": "/ˈfɔr ˈðiz ˈriz·ənz ˈsɛv·rəl ˈsɪt·iz ˈɑr ˈnaʊ ˈɔf·ɚ·ɪŋ ˈfri ˈtriz ˈtu ˈrɛz·ɪd·ənts ˈhu əɡ·ˈri ˈtu ˈwɔt·ɚ ˈðɛm ˈfɔr ðə ˈfɝst ˈtu ˈjɪrz/",
+      "syllables": [
+        "ˈfɔr",
+        "ˈðiz",
+        "ˈriz·ənz",
+        "ˈsɛv·rəl",
+        "ˈsɪt·iz",
+        "ˈɑr",
+        "ˈnaʊ",
+        "ˈɔf·ɚ·ɪŋ",
+        "ˈfri",
+        "ˈtriz",
+        "ˈtu",
+        "ˈrɛz·ɪd·ənts",
+        "ˈhu",
+        "əɡ·ˈri",
+        "ˈtu",
+        "ˈwɔt·ɚ",
+        "ˈðɛm",
+        "ˈfɔr",
+        "ðə",
+        "ˈfɝst",
+        "ˈtu",
+        "ˈjɪrz"
+      ],
+      "stress": [
+        "ˈfɔr",
+        "ˈðiz",
+        "ˈriz·ənz",
+        "ˈsɛv·rəl",
+        "ˈsɪt·iz",
+        "ˈɑr",
+        "ˈnaʊ",
+        "ˈɔf·ɚ·ɪŋ",
+        "ˈfri",
+        "ˈtriz",
+        "ˈtu",
+        "ˈrɛz·ɪd·ənts",
+        "ˈhu",
+        "əɡ·ˈri",
+        "ˈtu",
+        "ˈwɔt·ɚ",
+        "ˈðɛm",
+        "ˈfɔr",
+        "ˈfɝst",
+        "ˈtu",
+        "ˈjɪrz"
+      ],
+      "soundPoints": [
+        "cities + are：cities 的词尾辅音接到 are 的开头元音上，两个词之间不留停顿。 cities / are → 词尾辅音滑动到下一词",
+        "now + offering：now 的词尾辅音接到 offering 的开头元音上，两个词之间不留停顿。 now / offering → 词尾辅音滑动到下一词",
+        "trees + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "agree + to：to 是常见功能词，在自然语流里通常轻读，元音中心化。 to 弱化为 /ə/ 或 /ɪ/",
+        "them + for：for 是常见功能词，在自然语流里通常轻读，元音中心化。 for 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/fɔr ðiz riz·ənz sɛv·rəl sɪt·iz ɑr naʊ ɔf·ɚ·ɪŋ fri triz tu rɛz·ɪd·ənts hu əɡ·ri tu wɔt·ɚ ðɛm fɔr ðə fɝst tu jɪrz/",
+        "actual": "/fɔr ðiz riz·ənz sɛv·rəl sɪt·iz‿ɑr naʊ‿ɔf·ɚ·ɪŋ fri triz‿tu rɛz·ɪd·ənts hu əɡ·ri‿tu wɔt·ɚ ðɛm‿fɔr ðə fɝst tu jɪrz/"
+      },
+      "annotations": [
+        {
+          "title": "cities + are",
+          "type": "辅音+元音连读",
+          "desc": "cities 的词尾辅音接到 are 的开头元音上，两个词之间不留停顿。",
+          "sound": "cities / are → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-2-a0",
+          "uid": "cet4-passage-2:3:0",
+          "after": "cities",
+          "afterIndex": 4
+        },
+        {
+          "title": "now + offering",
+          "type": "辅音+元音连读",
+          "desc": "now 的词尾辅音接到 offering 的开头元音上，两个词之间不留停顿。",
+          "sound": "now / offering → 词尾辅音滑动到下一词",
+          "id": "cet4-passage-2-a1",
+          "uid": "cet4-passage-2:3:1",
+          "after": "now",
+          "afterIndex": 6
+        },
+        {
+          "title": "trees + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-2-a2",
+          "uid": "cet4-passage-2:3:2",
+          "after": "trees",
+          "afterIndex": 9
+        },
+        {
+          "title": "agree + to",
+          "type": "功能词弱读",
+          "desc": "to 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "to 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-2-a3",
+          "uid": "cet4-passage-2:3:3",
+          "after": "agree",
+          "afterIndex": 13
+        },
+        {
+          "title": "them + for",
+          "type": "功能词弱读",
+          "desc": "for 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "for 弱化为 /ə/ 或 /ɪ/",
+          "id": "cet4-passage-2-a4",
+          "uid": "cet4-passage-2:3:4",
+          "after": "them",
+          "afterIndex": 16
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "For",
+          "normalized": "for",
+          "start": 20.36,
+          "end": 21.0,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "these",
+          "normalized": "these",
+          "start": 21.0,
+          "end": 21.2,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "reasons",
+          "normalized": "reasons",
+          "start": 21.2,
+          "end": 21.68,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "several",
+          "normalized": "several",
+          "start": 22.26,
+          "end": 22.62,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "cities",
+          "normalized": "cities",
+          "start": 22.62,
+          "end": 23.02,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "are",
+          "normalized": "are",
+          "start": 23.02,
+          "end": 23.32,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "now",
+          "normalized": "now",
+          "start": 23.32,
+          "end": 23.56,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "offering",
+          "normalized": "offering",
+          "start": 23.56,
+          "end": 23.92,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "free",
+          "normalized": "free",
+          "start": 23.92,
+          "end": 24.26,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "trees",
+          "normalized": "trees",
+          "start": 24.26,
+          "end": 24.52,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 24.52,
+          "end": 24.84,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "residents",
+          "normalized": "residents",
+          "start": 24.84,
+          "end": 25.06,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "who",
+          "normalized": "who",
+          "start": 25.06,
+          "end": 25.52,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "agree",
+          "normalized": "agree",
+          "start": 25.52,
+          "end": 25.7,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "to",
+          "normalized": "to",
+          "start": 25.7,
+          "end": 25.98,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "water",
+          "normalized": "water",
+          "start": 25.98,
+          "end": 26.22,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "them",
+          "normalized": "them",
+          "start": 26.22,
+          "end": 26.48,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "for",
+          "normalized": "for",
+          "start": 26.48,
+          "end": 26.64,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 26.64,
+          "end": 26.76,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "first",
+          "normalized": "first",
+          "start": 26.76,
+          "end": 27.02,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "two",
+          "normalized": "two",
+          "start": 27.02,
+          "end": 27.36,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "years",
+          "normalized": "years",
+          "start": 27.36,
+          "end": 27.7,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet4-q19",
+      "number": 19,
+      "type": "报告发现",
+      "question_type": "报告发现",
+      "stem": "What does the new report show city trees can do?",
+      "options": [
+        "Lower temperatures and reduce rainwater in city drains",
+        "Increase traffic in summer",
+        "Attract only a small number of birds",
+        "Replace all air-conditioning systems"
+      ],
+      "answer": 0,
+      "evidence": 1,
+      "points": 14.2,
+      "explanation": "report shows that 后列出降温与减少雨水流入排水系统两项作用。",
+      "replacements": [],
+      "signals": [
+        "report shows",
+        "lower ... and reduce"
+      ],
+      "traps": [
+        "无中生有",
+        "范围扩大"
+      ],
+      "option_analysis": [
+        "正确：两个作用完整对应",
+        "交通影响未提",
+        "只字未提鸟类数量",
+        "replace all 过于绝对"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q20",
+      "number": 20,
+      "type": "对比细节",
+      "question_type": "对比细节",
+      "stem": "What is reported about neighborhoods with more trees?",
+      "options": [
+        "They have more car accidents",
+        "They receive less rainfall",
+        "They report fewer heat-related health problems",
+        "They have more expensive homes"
+      ],
+      "answer": 2,
+      "evidence": 2,
+      "points": 14.2,
+      "explanation": "also notes 引出树木较多的社区报告更少与高温相关的健康问题。",
+      "replacements": [],
+      "signals": [
+        "also notes",
+        "fewer heat-related"
+      ],
+      "traps": [
+        "因果倒置",
+        "原词陷阱"
+      ],
+      "option_analysis": [
+        "交通事故未提",
+        "降雨量减少是全球机制，不是社区比较",
+        "正确：较少高温相关健康问题",
+        "房价原文未提"
+      ],
+      "enrichment_provider": "curated"
+    },
+    {
+      "id": "cet4-q21",
+      "number": 21,
+      "type": "条件细节",
+      "question_type": "条件细节",
+      "stem": "What must residents do to receive free trees?",
+      "options": [
+        "Water them for the first two years",
+        "Pay a small delivery fee",
+        "Plant them only on city streets",
+        "Attend a training class"
+      ],
+      "answer": 0,
+      "evidence": 3,
+      "points": 14.2,
+      "explanation": "agree to water them for the first two years 是领取免费树木的条件。",
+      "replacements": [],
+      "signals": [
+        "agree to",
+        "for the first two years"
+      ],
+      "traps": [
+        "数字偷换"
+      ],
+      "option_analysis": [
+        "正确：前两年负责浇水",
+        "原文说免费，不要求费用",
+        "种植地点未限制",
+        "培训课程未提"
+      ],
+      "enrichment_provider": "curated"
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "drain",
+      "word": "drain",
+      "ipa": "/dreɪn/",
+      "meaning": "n. 排水管；下水道",
+      "sentenceIndex": 0,
+      "reason": "本套试卷词汇 · 自动收录"
+    }
+  ],
+  "paper_id": "cet4-2025-12-set1",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "words": [
+    {
+      "word": "City",
+      "normalized": "city",
+      "start": 0.0,
+      "end": 0.3,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "trees",
+      "normalized": "trees",
+      "start": 0.3,
+      "end": 0.7,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "do",
+      "normalized": "do",
+      "start": 0.7,
+      "end": 0.94,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "much",
+      "normalized": "much",
+      "start": 0.94,
+      "end": 1.2,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "more",
+      "normalized": "more",
+      "start": 1.2,
+      "end": 1.48,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "than",
+      "normalized": "than",
+      "start": 1.48,
+      "end": 1.7,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "make",
+      "normalized": "make",
+      "start": 1.7,
+      "end": 1.88,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "streets",
+      "normalized": "streets",
+      "start": 1.88,
+      "end": 2.18,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "look",
+      "normalized": "look",
+      "start": 2.18,
+      "end": 2.56,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "attractive",
+      "normalized": "attractive",
+      "start": 2.56,
+      "end": 2.98,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "A",
+      "normalized": "a",
+      "start": 4.54,
+      "end": 4.7,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "new",
+      "normalized": "new",
+      "start": 4.7,
+      "end": 4.84,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "report",
+      "normalized": "report",
+      "start": 4.84,
+      "end": 5.18,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "shows",
+      "normalized": "shows",
+      "start": 5.18,
+      "end": 5.64,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 5.64,
+      "end": 5.92,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "trees",
+      "normalized": "trees",
+      "start": 5.92,
+      "end": 6.14,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "can",
+      "normalized": "can",
+      "start": 6.14,
+      "end": 6.44,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "lower",
+      "normalized": "lower",
+      "start": 6.44,
+      "end": 6.76,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "summer",
+      "normalized": "summer",
+      "start": 6.76,
+      "end": 7.08,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "temperatures",
+      "normalized": "temperatures",
+      "start": 7.08,
+      "end": 7.74,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "by",
+      "normalized": "by",
+      "start": 7.74,
+      "end": 8.14,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "several",
+      "normalized": "several",
+      "start": 8.14,
+      "end": 8.5,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "degrees",
+      "normalized": "degrees",
+      "start": 8.5,
+      "end": 8.78,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 8.78,
+      "end": 9.18,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "reduce",
+      "normalized": "reduce",
+      "start": 9.18,
+      "end": 9.44,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 9.44,
+      "end": 9.78,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "amount",
+      "normalized": "amount",
+      "start": 9.78,
+      "end": 10.06,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "of",
+      "normalized": "of",
+      "start": 10.06,
+      "end": 10.3,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "rainwater",
+      "normalized": "rainwater",
+      "start": 10.3,
+      "end": 10.8,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 10.8,
+      "end": 11.02,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "flows",
+      "normalized": "flows",
+      "start": 11.02,
+      "end": 11.34,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "into",
+      "normalized": "into",
+      "start": 11.34,
+      "end": 11.64,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "city",
+      "normalized": "city",
+      "start": 11.64,
+      "end": 11.94,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "drains",
+      "normalized": "drains",
+      "start": 11.94,
+      "end": 12.42,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "The",
+      "normalized": "the",
+      "start": 13.8,
+      "end": 14.08,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "report",
+      "normalized": "report",
+      "start": 14.08,
+      "end": 14.36,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "also",
+      "normalized": "also",
+      "start": 14.36,
+      "end": 14.72,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "notes",
+      "normalized": "notes",
+      "start": 14.72,
+      "end": 15.24,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 15.24,
+      "end": 15.46,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "neighborhoods",
+      "normalized": "neighborhoods",
+      "start": 15.46,
+      "end": 15.84,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "with",
+      "normalized": "with",
+      "start": 15.84,
+      "end": 16.26,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "more",
+      "normalized": "more",
+      "start": 16.26,
+      "end": 16.42,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "trees",
+      "normalized": "trees",
+      "start": 16.42,
+      "end": 16.76,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "report",
+      "normalized": "report",
+      "start": 16.76,
+      "end": 17.26,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "fewer",
+      "normalized": "fewer",
+      "start": 17.26,
+      "end": 17.5,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "heat",
+      "normalized": "heat",
+      "start": 17.5,
+      "end": 17.92,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "related",
+      "normalized": "related",
+      "start": 17.92,
+      "end": 18.3,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "health",
+      "normalized": "health",
+      "start": 18.3,
+      "end": 18.58,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "problems",
+      "normalized": "problems",
+      "start": 18.58,
+      "end": 19.2,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "For",
+      "normalized": "for",
+      "start": 20.36,
+      "end": 21.0,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "these",
+      "normalized": "these",
+      "start": 21.0,
+      "end": 21.2,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "reasons",
+      "normalized": "reasons",
+      "start": 21.2,
+      "end": 21.68,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "several",
+      "normalized": "several",
+      "start": 22.26,
+      "end": 22.62,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "cities",
+      "normalized": "cities",
+      "start": 22.62,
+      "end": 23.02,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "are",
+      "normalized": "are",
+      "start": 23.02,
+      "end": 23.32,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "now",
+      "normalized": "now",
+      "start": 23.32,
+      "end": 23.56,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "offering",
+      "normalized": "offering",
+      "start": 23.56,
+      "end": 23.92,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "free",
+      "normalized": "free",
+      "start": 23.92,
+      "end": 24.26,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "trees",
+      "normalized": "trees",
+      "start": 24.26,
+      "end": 24.52,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 24.52,
+      "end": 24.84,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "residents",
+      "normalized": "residents",
+      "start": 24.84,
+      "end": 25.06,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "who",
+      "normalized": "who",
+      "start": 25.06,
+      "end": 25.52,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "agree",
+      "normalized": "agree",
+      "start": 25.52,
+      "end": 25.7,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "to",
+      "normalized": "to",
+      "start": 25.7,
+      "end": 25.98,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "water",
+      "normalized": "water",
+      "start": 25.98,
+      "end": 26.22,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "them",
+      "normalized": "them",
+      "start": 26.22,
+      "end": 26.48,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "for",
+      "normalized": "for",
+      "start": 26.48,
+      "end": 26.64,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 26.64,
+      "end": 26.76,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "first",
+      "normalized": "first",
+      "start": 26.76,
+      "end": 27.02,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "two",
+      "normalized": "two",
+      "start": 27.02,
+      "end": 27.36,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "years",
+      "normalized": "years",
+      "start": 27.36,
+      "end": 27.7,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "status": "ready",
+    "version": 2,
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 71,
+        "anchored_count": 71,
+        "interpolated_count": 0,
+        "updated_at": "2026-12-20T10:39:32Z"
+      },
+      "phonetics": {
+        "status": "ready",
+        "provider": "cmudict+rule",
+        "coverage_percent": 100,
+        "known_words": 71,
+        "total_words": 71,
+        "updated_at": "2026-12-19T12:55:30Z"
+      },
+      "enrichment": {
+        "status": "ready",
+        "provider": "curated",
+        "question_count": 3,
+        "updated_at": "2026-12-19T12:55:30Z"
+      }
+    },
+    "warnings": [],
+    "completed_at": "2026-12-19T12:55:30Z",
+    "builder": "scripts/build_library.py"
+  }
+}

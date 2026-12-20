@@ -1,0 +1,190 @@
+{
+  "id": "cet6-2022-12-set1-passage-1",
+  "source_type": "real",
+  "content_origin": "real_exam",
+  "title": "Passage One · Stress and the Brain",
+  "subtitle": "2022 年 12 月六级第一套 · Section B 听力篇章",
+  "tag": "真题收录",
+  "level": "CET-6",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "section": "B",
+  "section_label": "Section B 听力篇章",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "短期压力与大脑免疫",
+  "scene": "科普说明",
+  "accent": "美音 · 真题原声",
+  "difficulty": "真题",
+  "duration": 186.294,
+  "audio_file": "assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-passage-1.m4a",
+  "audio_url": "/assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-passage-1.m4a",
+  "paper_id": "cet6-2022-12-set1",
+  "year": 2022,
+  "month": 12,
+  "set": 1,
+  "transcript": [
+    "Stress is often depicted as negative, but research shows that moderate amounts of it can be beneficial for your brain and your body.",
+    "First, the benefits for the brain.",
+    "Studies have shown that short periods of stress can actually bolster cognitive functioning.",
+    "Researchers discovered that placing rats in a stressful situation for just a few hours doubled the growth of new brain cells.",
+    "The rats also did better on a memory test later on.",
+    "Scientists think the same thing happens in humans.",
+    "But how does stress improve memory?",
+    "It's simple. When your brain cells multiply, your memory can improve.",
+    "Viewed from a biological perspective, this makes sense, because animals that are better at remembering dangerous situations can avoid them in the future.",
+    "If an animal encounters a predator and escapes, for example, it's important to remember where and when that encounter happened.",
+    "Experts assert that the same principle applies to humans.",
+    "Now, let's turn to how stress benefits the body.",
+    "This may come as a surprise to laymen.",
+    "But experts say that stress can keep you from getting sick.",
+    "Scientists concede that chronic stress can make you more prone to illness.",
+    "But research shows that short periods of stress can actually provide some protection against getting sick, because it increases your immune functioning.",
+    "One study shows that rats that experienced brief stress had a surge of immune cell response, which makes the immune system better prepared to fight illness.",
+    "For humans, there's even evidence that experiencing stress before getting vaccinated could help make vaccines more effective."
+  ],
+  "sentence_timings": [
+    {
+      "start": 2.08,
+      "end": 11.64
+    },
+    {
+      "start": 11.74,
+      "end": 14.96
+    },
+    {
+      "start": 15.06,
+      "end": 21.18
+    },
+    {
+      "start": 21.28,
+      "end": 30.46
+    },
+    {
+      "start": 30.56,
+      "end": 35.13
+    },
+    {
+      "start": 35.23,
+      "end": 39.17
+    },
+    {
+      "start": 39.27,
+      "end": 43.7
+    },
+    {
+      "start": 43.8,
+      "end": 49.46
+    },
+    {
+      "start": 49.56,
+      "end": 59.55
+    },
+    {
+      "start": 59.65,
+      "end": 68.88
+    },
+    {
+      "start": 68.98,
+      "end": 73.51
+    },
+    {
+      "start": 73.61,
+      "end": 78.13
+    },
+    {
+      "start": 78.23,
+      "end": 81.21
+    },
+    {
+      "start": 81.31,
+      "end": 85.83
+    },
+    {
+      "start": 85.93,
+      "end": 90.88
+    },
+    {
+      "start": 90.98,
+      "end": 101.66
+    },
+    {
+      "start": 101.76,
+      "end": 113.19
+    },
+    {
+      "start": 113.29,
+      "end": 122.69
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet6-2022-12-set1-passage-1-q9",
+      "number": 9,
+      "type": "细节理解",
+      "stem": "What did researchers discover about rats placed briefly in a stressful situation?",
+      "options": [
+        "The rate of their growth increased dramatically.",
+        "The growth of their new brain cells doubled.",
+        "They began to show signs of depression.",
+        "They began to get irritated and restless."
+      ],
+      "answer": 1,
+      "evidence": 3,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-passage-1-q10",
+      "number": 10,
+      "type": "原因细节",
+      "stem": "Why do people tend to have clear memories of dangerous situations they have encountered?",
+      "options": [
+        "To avoid them in the future.",
+        "To warn others against them.",
+        "To make good sense of them.",
+        "To reflect on their causes."
+      ],
+      "answer": 0,
+      "evidence": 8,
+      "points": 7.1,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-passage-1-q11",
+      "number": 11,
+      "type": "细节理解",
+      "stem": "What do scientists believe chronic stress can do?",
+      "options": [
+        "Produce a surprising healing effect.",
+        "Weaken one's immunity in the long run.",
+        "Make people more susceptible to illness.",
+        "Provide protection against mental illnesses"
+      ],
+      "answer": 2,
+      "evidence": 14,
+      "points": 7.1,
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "bolster",
+      "ipa": "/ˈboʊlstər/",
+      "meaning": "v. 增强；支持",
+      "sentenceIndex": 2
+    },
+    {
+      "word": "cognitive",
+      "ipa": "/ˈkɑːɡnətɪv/",
+      "meaning": "adj. 认知的",
+      "sentenceIndex": 2
+    },
+    {
+      "word": "immune",
+      "ipa": "/ɪˈmjuːn/",
+      "meaning": "adj. 免疫的",
+      "sentenceIndex": 15
+    }
+  ]
+}

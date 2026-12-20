@@ -1,0 +1,185 @@
+{
+  "id": "cet6-2022-12-set1-recording-2",
+  "source_type": "real",
+  "content_origin": "real_exam",
+  "title": "Recording Two · Green Cleaning Products",
+  "subtitle": "2022 年 12 月六级第一套 · Section C 讲话/讲座",
+  "tag": "真题收录",
+  "level": "CET-6",
+  "exam": "CET6",
+  "exam_label": "大学英语六级",
+  "section": "C",
+  "section_label": "Section C 讲话/讲座",
+  "category": "讲话/报道/讲座",
+  "group_type": "讲座",
+  "topic": "环保清洁产品与小企业增长",
+  "scene": "商业讲座",
+  "accent": "美音 · 真题原声",
+  "difficulty": "真题",
+  "duration": 219.196,
+  "audio_file": "assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-recording-2.m4a",
+  "audio_url": "/assets/library/real/cet6-2022-12-set1/cet6-2022-12-set1-recording-2.m4a",
+  "paper_id": "cet6-2022-12-set1",
+  "year": 2022,
+  "month": 12,
+  "set": 1,
+  "transcript": [
+    "The household cleaning products industry really began to take off in the 1950s.",
+    "Prior to that resourceful housewives, who had grown up in a less prosperous era, relied on substances that they used in their kitchens such as vinegar used to clean windows.",
+    "Today, the household cleaning products industry is worth billions of dollars a year and is dominated by large global companies.",
+    "In recent years, however, many countries have witnessed a surge in the number of small businesses and companies offering more environment-friendly cleaning products, and they're doing good business, too.",
+    "One reason for this is that consumers are becoming more aware of environment and sustainability issues.",
+    "They also want to make their home a safe place, free from toxic chemicals.",
+    "The third reason is people's awareness of a knowledge about technology has never been greater.",
+    "In the past, people might have been skeptical of a new product claimed to be able to achieve amazing cleaning results, but they now have faith in technology's ability to do what was once thought impossible.",
+    "There is perhaps no better example of this than a patented cloth sold by one company, which remarkably uses only water rather than traditional cleaning products.",
+    "The company claims its cloth lifts, traps and removes dirt and bacteria.",
+    "And considering that people don't see these products in shops, or advertised on TV or in the press, it has been a pretty steep rise.",
+    "Many of the people behind these companies began testing the viability of their products by selling them at local markets.",
+    "Then, in many cases, customers are doing the marketing for these products by leaving threads of comments on social media, praising their virtues.",
+    "There are also TV shows and books dedicated to maintaining home tidiness and cleanliness and the benefits of having a clean home.",
+    "Having a safe and clean home might be one thing people feel they can control in an increasingly out-of-control world.",
+    "And there are social media celebrities.",
+    "One woman in Britain has become a social media sensation with more than two million followers for her cleaning tips page."
+  ],
+  "sentence_timings": [
+    {
+      "start": 2.5,
+      "end": 9.17
+    },
+    {
+      "start": 9.27,
+      "end": 21.45
+    },
+    {
+      "start": 21.55,
+      "end": 30.67
+    },
+    {
+      "start": 30.77,
+      "end": 44.72
+    },
+    {
+      "start": 44.82,
+      "end": 52.34
+    },
+    {
+      "start": 52.44,
+      "end": 58.05
+    },
+    {
+      "start": 58.15,
+      "end": 65.58
+    },
+    {
+      "start": 65.68,
+      "end": 80.3
+    },
+    {
+      "start": 80.4,
+      "end": 92.78
+    },
+    {
+      "start": 92.88,
+      "end": 98.62
+    },
+    {
+      "start": 98.72,
+      "end": 108.95
+    },
+    {
+      "start": 109.05,
+      "end": 117.0
+    },
+    {
+      "start": 117.1,
+      "end": 127.09
+    },
+    {
+      "start": 127.19,
+      "end": 137.83
+    },
+    {
+      "start": 137.93,
+      "end": 146.29
+    },
+    {
+      "start": 146.39,
+      "end": 149.96
+    },
+    {
+      "start": 150.06,
+      "end": 158.15
+    }
+  ],
+  "questions": [
+    {
+      "id": "cet6-2022-12-set1-recording-2-q19",
+      "number": 19,
+      "type": "细节理解",
+      "stem": "What does the speaker say about the cleaning products industry in recent years?",
+      "options": [
+        "It has witnessed a spectacular surge in demand.",
+        "It has met much criticism from environmentalists.",
+        "It has seen more small businesses offering environment-friendly products",
+        "It has experienced increasingly fierce competition among global companies."
+      ],
+      "answer": 2,
+      "evidence": 3,
+      "points": 14.2,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-recording-2-q20",
+      "number": 20,
+      "type": "原因细节",
+      "stem": "Why are newly developed cleaning products selling well?",
+      "options": [
+        "Consumers now know much more about technology.",
+        "Their mass production has sharply reduced the price.",
+        "Consumers tend to favor all that is novel.",
+        "Their quality has been greatly improved."
+      ],
+      "answer": 0,
+      "evidence": 6,
+      "points": 14.2,
+      "traps": []
+    },
+    {
+      "id": "cet6-2022-12-set1-recording-2-q21",
+      "number": 21,
+      "type": "细节理解",
+      "stem": "What are some customers doing to help promote non-traditional cleaning products?",
+      "options": [
+        "Purchasing only this kind of products for home cleaning.",
+        "Writing positive comments about them on social media.",
+        "Demonstrating on TV how effective these products are.",
+        "Telling one another about their incomparable virtues."
+      ],
+      "answer": 1,
+      "evidence": 12,
+      "points": 14.2,
+      "traps": []
+    }
+  ],
+  "wordbook": [
+    {
+      "word": "sustainability",
+      "ipa": "/səˌsteɪnəˈbɪləti/",
+      "meaning": "n. 可持续性",
+      "sentenceIndex": 4
+    },
+    {
+      "word": "skeptical",
+      "ipa": "/ˈskeptɪkəl/",
+      "meaning": "adj. 怀疑的",
+      "sentenceIndex": 7
+    },
+    {
+      "word": "viability",
+      "ipa": "/ˌvaɪəˈbɪləti/",
+      "meaning": "n. 可行性",
+      "sentenceIndex": 11
+    }
+  ]
+}

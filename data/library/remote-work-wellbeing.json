@@ -1,0 +1,2462 @@
+{
+  "id": "remote-work-wellbeing",
+  "source": "library",
+  "content_origin": "original",
+  "source_type": "mock",
+  "title": "Remote Work Wellbeing · 职场健康",
+  "subtitle": "居家办公为何仍然感到疲惫",
+  "tag": "系统原创",
+  "level": "CET-4",
+  "exam": "CET4",
+  "exam_label": "大学英语四级",
+  "section": "专项",
+  "section_label": "专项训练",
+  "category": "听力篇章",
+  "group_type": "听力篇章",
+  "topic": "居家办公与工作边界",
+  "scene": "职场调查科普",
+  "accent": "美音 · 合成演示",
+  "difficulty": "标准",
+  "duration": 32.48,
+  "audio_url": "/assets/library/originals/remote-work-wellbeing.wav",
+  "sentences": [
+    {
+      "id": "S01",
+      "index": 0,
+      "text": "A recent workplace survey found that people who work from home often save time on commuting, yet many still feel tired at the end of the day.",
+      "start": 0.0,
+      "end": 8.52,
+      "ipa": "/ə ˈris·ənt ˈwɝkp·ˌleɪs sɚv·ˈeɪ ˈfaʊnd ˈðæt ˈpip·əl ˈhu ˈwɝk ˈfrʌm ˈhoʊm ˈɔf·ən ˈseɪv ˈtaɪm ˈɑn kəm·ˈjut·ɪŋ ˈjɛt ˈmɛn·i ˈstɪl ˈfil ˈtaɪ·ɚd ˈæt ðə ˈɛnd ˈʌv ðə ˈdeɪ/",
+      "syllables": [
+        "ə",
+        "ˈris·ənt",
+        "ˈwɝkp·ˌleɪs",
+        "sɚv·ˈeɪ",
+        "ˈfaʊnd",
+        "ˈðæt",
+        "ˈpip·əl",
+        "ˈhu",
+        "ˈwɝk",
+        "ˈfrʌm",
+        "ˈhoʊm",
+        "ˈɔf·ən",
+        "ˈseɪv",
+        "ˈtaɪm",
+        "ˈɑn",
+        "kəm·ˈjut·ɪŋ",
+        "ˈjɛt",
+        "ˈmɛn·i",
+        "ˈstɪl",
+        "ˈfil",
+        "ˈtaɪ·ɚd",
+        "ˈæt",
+        "ðə",
+        "ˈɛnd",
+        "ˈʌv",
+        "ðə",
+        "ˈdeɪ"
+      ],
+      "stress": [
+        "ˈris·ənt",
+        "ˈwɝkp·ˌleɪs",
+        "sɚv·ˈeɪ",
+        "ˈfaʊnd",
+        "ˈðæt",
+        "ˈpip·əl",
+        "ˈhu",
+        "ˈwɝk",
+        "ˈfrʌm",
+        "ˈhoʊm",
+        "ˈɔf·ən",
+        "ˈseɪv",
+        "ˈtaɪm",
+        "ˈɑn",
+        "kəm·ˈjut·ɪŋ",
+        "ˈjɛt",
+        "ˈmɛn·i",
+        "ˈstɪl",
+        "ˈfil",
+        "ˈtaɪ·ɚd",
+        "ˈæt",
+        "ˈɛnd",
+        "ˈʌv",
+        "ˈdeɪ"
+      ],
+      "soundPoints": [
+        "found + that：that 是常见功能词，在自然语流里通常轻读，元音中心化。 that 弱化为 /ə/ 或 /ɪ/",
+        "work + from：from 是常见功能词，在自然语流里通常轻读，元音中心化。 from 弱化为 /ə/ 或 /ɪ/",
+        "tired + at：tired 的词尾辅音接到 at 的开头元音上，两个词之间不留停顿。 tired / at → 词尾辅音滑动到下一词",
+        "end + of：end 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。 end / of → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ə ris·ənt wɝkp·leɪs sɚv·eɪ faʊnd ðæt pip·əl hu wɝk frʌm hoʊm ɔf·ən seɪv taɪm ɑn kəm·jut·ɪŋ jɛt mɛn·i stɪl fil taɪ·ɚd æt ðə ɛnd ʌv ðə deɪ/",
+        "actual": "/ə ris·ənt wɝkp·leɪs sɚv·eɪ faʊnd‿ðæt pip·əl hu wɝk‿frʌm hoʊm ɔf·ən seɪv taɪm ɑn kəm·jut·ɪŋ jɛt mɛn·i stɪl fil taɪ·ɚd‿æt ðə ɛnd‿ʌv ðə deɪ/"
+      },
+      "annotations": [
+        {
+          "title": "found + that",
+          "type": "功能词弱读",
+          "desc": "that 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "that 弱化为 /ə/ 或 /ɪ/",
+          "id": "remote-work-wellbeing-a0",
+          "uid": "remote-work-wellbeing:0:0",
+          "after": "found",
+          "afterIndex": 4
+        },
+        {
+          "title": "work + from",
+          "type": "功能词弱读",
+          "desc": "from 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "from 弱化为 /ə/ 或 /ɪ/",
+          "id": "remote-work-wellbeing-a1",
+          "uid": "remote-work-wellbeing:0:1",
+          "after": "work",
+          "afterIndex": 8
+        },
+        {
+          "title": "tired + at",
+          "type": "辅音+元音连读",
+          "desc": "tired 的词尾辅音接到 at 的开头元音上，两个词之间不留停顿。",
+          "sound": "tired / at → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a2",
+          "uid": "remote-work-wellbeing:0:2",
+          "after": "tired",
+          "afterIndex": 20
+        },
+        {
+          "title": "end + of",
+          "type": "辅音+元音连读",
+          "desc": "end 的词尾辅音接到 of 的开头元音上，两个词之间不留停顿。",
+          "sound": "end / of → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a3",
+          "uid": "remote-work-wellbeing:0:3",
+          "after": "end",
+          "afterIndex": 23
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commute",
+          "ipa": "/kəˈmjuːt/",
+          "meaning": "v./n. 通勤"
+        }
+      ],
+      "words": [
+        {
+          "word": "A",
+          "normalized": "a",
+          "start": 0.0,
+          "end": 0.16,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "recent",
+          "normalized": "recent",
+          "start": 0.16,
+          "end": 0.48,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "workplace",
+          "normalized": "workplace",
+          "start": 0.48,
+          "end": 0.8,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "survey",
+          "normalized": "survey",
+          "start": 0.8,
+          "end": 1.46,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "found",
+          "normalized": "found",
+          "start": 1.46,
+          "end": 2.04,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "that",
+          "normalized": "that",
+          "start": 2.04,
+          "end": 2.22,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "people",
+          "normalized": "people",
+          "start": 2.22,
+          "end": 2.48,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "who",
+          "normalized": "who",
+          "start": 2.48,
+          "end": 2.82,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "work",
+          "normalized": "work",
+          "start": 2.82,
+          "end": 3.04,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "from",
+          "normalized": "from",
+          "start": 3.04,
+          "end": 3.3,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "home",
+          "normalized": "home",
+          "start": 3.3,
+          "end": 3.5,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "often",
+          "normalized": "often",
+          "start": 3.5,
+          "end": 3.94,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "save",
+          "normalized": "save",
+          "start": 3.94,
+          "end": 4.22,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "time",
+          "normalized": "time",
+          "start": 4.22,
+          "end": 4.58,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "on",
+          "normalized": "on",
+          "start": 4.58,
+          "end": 4.76,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "commuting",
+          "normalized": "commuting",
+          "start": 4.76,
+          "end": 5.1,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "yet",
+          "normalized": "yet",
+          "start": 5.68,
+          "end": 6.08,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "many",
+          "normalized": "many",
+          "start": 6.08,
+          "end": 6.32,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "still",
+          "normalized": "still",
+          "start": 6.32,
+          "end": 6.68,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "feel",
+          "normalized": "feel",
+          "start": 6.68,
+          "end": 6.94,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "tired",
+          "normalized": "tired",
+          "start": 6.94,
+          "end": 7.32,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "at",
+          "normalized": "at",
+          "start": 7.32,
+          "end": 7.64,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 7.64,
+          "end": 7.76,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "end",
+          "normalized": "end",
+          "start": 7.76,
+          "end": 7.98,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "of",
+          "normalized": "of",
+          "start": 7.98,
+          "end": 8.14,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 8.14,
+          "end": 8.26,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "day",
+          "normalized": "day",
+          "start": 8.26,
+          "end": 8.52,
+          "sentence_index": 0,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "text": "Researchers say the problem is not the work itself but the lack of clear boundaries between office and private life.",
+      "start": 9.76,
+      "end": 16.24,
+      "ipa": "/ˈris·ɚtʃ·ɚz ˈseɪ ðə ˈprɑb·ləm ˈɪz ˈnɑt ðə ˈwɝk ˌɪt·ˈsɛlf ˈbʌt ðə ˈlæk ˈʌv ˈklɪr ˈbaʊn·dɚ·iz bɪt·ˈwin ˈɔf·ɪs ənd ˈpraɪv·ət ˈlaɪf/",
+      "syllables": [
+        "ˈris·ɚtʃ·ɚz",
+        "ˈseɪ",
+        "ðə",
+        "ˈprɑb·ləm",
+        "ˈɪz",
+        "ˈnɑt",
+        "ðə",
+        "ˈwɝk",
+        "ˌɪt·ˈsɛlf",
+        "ˈbʌt",
+        "ðə",
+        "ˈlæk",
+        "ˈʌv",
+        "ˈklɪr",
+        "ˈbaʊn·dɚ·iz",
+        "bɪt·ˈwin",
+        "ˈɔf·ɪs",
+        "ənd",
+        "ˈpraɪv·ət",
+        "ˈlaɪf"
+      ],
+      "stress": [
+        "ˈris·ɚtʃ·ɚz",
+        "ˈseɪ",
+        "ˈprɑb·ləm",
+        "ˈɪz",
+        "ˈnɑt",
+        "ˈwɝk",
+        "ˌɪt·ˈsɛlf",
+        "ˈbʌt",
+        "ˈlæk",
+        "ˈʌv",
+        "ˈklɪr",
+        "ˈbaʊn·dɚ·iz",
+        "bɪt·ˈwin",
+        "ˈɔf·ɪs",
+        "ˈpraɪv·ət",
+        "ˈlaɪf"
+      ],
+      "soundPoints": [
+        "say + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "problem + is：problem 的词尾辅音接到 is 的开头元音上，两个词之间不留停顿。 problem / is → 词尾辅音滑动到下一词",
+        "not + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/",
+        "work + itself：work 的词尾辅音接到 itself 的开头元音上，两个词之间不留停顿。 work / itself → 词尾辅音滑动到下一词",
+        "but + the：the 是常见功能词，在自然语流里通常轻读，元音中心化。 the 弱化为 /ə/ 或 /ɪ/"
+      ],
+      "contrast": {
+        "heard": "/ris·ɚtʃ·ɚz seɪ ðə prɑb·ləm ɪz nɑt ðə wɝk ɪt·sɛlf bʌt ðə læk ʌv klɪr baʊn·dɚ·iz bɪt·win ɔf·ɪs ənd praɪv·ət laɪf/",
+        "actual": "/ris·ɚtʃ·ɚz seɪ‿ðə prɑb·ləm‿ɪz nɑt‿ðə wɝk‿ɪt·sɛlf bʌt‿ðə læk ʌv klɪr baʊn·dɚ·iz bɪt·win ɔf·ɪs ənd praɪv·ət laɪf/"
+      },
+      "annotations": [
+        {
+          "title": "say + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "remote-work-wellbeing-a0",
+          "uid": "remote-work-wellbeing:1:0",
+          "after": "say",
+          "afterIndex": 1
+        },
+        {
+          "title": "problem + is",
+          "type": "辅音+元音连读",
+          "desc": "problem 的词尾辅音接到 is 的开头元音上，两个词之间不留停顿。",
+          "sound": "problem / is → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a1",
+          "uid": "remote-work-wellbeing:1:1",
+          "after": "problem",
+          "afterIndex": 3
+        },
+        {
+          "title": "not + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "remote-work-wellbeing-a2",
+          "uid": "remote-work-wellbeing:1:2",
+          "after": "not",
+          "afterIndex": 5
+        },
+        {
+          "title": "work + itself",
+          "type": "辅音+元音连读",
+          "desc": "work 的词尾辅音接到 itself 的开头元音上，两个词之间不留停顿。",
+          "sound": "work / itself → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a3",
+          "uid": "remote-work-wellbeing:1:3",
+          "after": "work",
+          "afterIndex": 7
+        },
+        {
+          "title": "but + the",
+          "type": "功能词弱读",
+          "desc": "the 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "the 弱化为 /ə/ 或 /ɪ/",
+          "id": "remote-work-wellbeing-a4",
+          "uid": "remote-work-wellbeing:1:4",
+          "after": "but",
+          "afterIndex": 9
+        }
+      ],
+      "vocab": [
+        {
+          "word": "boundary",
+          "ipa": "/ˈbaʊndri/",
+          "meaning": "n. 边界"
+        }
+      ],
+      "words": [
+        {
+          "word": "Researchers",
+          "normalized": "researchers",
+          "start": 9.76,
+          "end": 10.18,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "say",
+          "normalized": "say",
+          "start": 10.18,
+          "end": 10.72,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 10.72,
+          "end": 10.9,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "problem",
+          "normalized": "problem",
+          "start": 10.9,
+          "end": 11.2,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "is",
+          "normalized": "is",
+          "start": 11.2,
+          "end": 11.56,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "not",
+          "normalized": "not",
+          "start": 11.56,
+          "end": 11.78,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 11.78,
+          "end": 11.96,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "work",
+          "normalized": "work",
+          "start": 11.96,
+          "end": 12.16,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "itself",
+          "normalized": "itself",
+          "start": 12.16,
+          "end": 12.48,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "but",
+          "normalized": "but",
+          "start": 12.48,
+          "end": 12.9,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "the",
+          "normalized": "the",
+          "start": 12.9,
+          "end": 13.04,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "lack",
+          "normalized": "lack",
+          "start": 13.04,
+          "end": 13.26,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "of",
+          "normalized": "of",
+          "start": 13.26,
+          "end": 13.44,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "clear",
+          "normalized": "clear",
+          "start": 13.44,
+          "end": 13.68,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "boundaries",
+          "normalized": "boundaries",
+          "start": 13.68,
+          "end": 14.14,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "between",
+          "normalized": "between",
+          "start": 14.14,
+          "end": 14.66,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "office",
+          "normalized": "office",
+          "start": 14.66,
+          "end": 15.16,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 15.16,
+          "end": 15.44,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "private",
+          "normalized": "private",
+          "start": 15.44,
+          "end": 15.78,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "life",
+          "normalized": "life",
+          "start": 15.78,
+          "end": 16.24,
+          "sentence_index": 1,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "text": "Participants who kept a fixed start time and took a short walk at lunch reported higher energy and better concentration.",
+      "start": 17.54,
+      "end": 23.88,
+      "ipa": "/pɑr·ˈtɪs·əp·ənts ˈhu ˈkɛpt ə ˈfɪkst ˈstɑrt ˈtaɪm ənd ˈtʊk ə ˈʃɔrt ˈwɔk ˈæt ˈlʌntʃ ˌrip·ˈɔr·tɪd ˈhaɪ·ɚ ˈɛn·ɚdʒ·i ənd ˈbɛt·ɚ ˌkɑn·sənt·ˈreɪʃ·ən/",
+      "syllables": [
+        "pɑr·ˈtɪs·əp·ənts",
+        "ˈhu",
+        "ˈkɛpt",
+        "ə",
+        "ˈfɪkst",
+        "ˈstɑrt",
+        "ˈtaɪm",
+        "ənd",
+        "ˈtʊk",
+        "ə",
+        "ˈʃɔrt",
+        "ˈwɔk",
+        "ˈæt",
+        "ˈlʌntʃ",
+        "ˌrip·ˈɔr·tɪd",
+        "ˈhaɪ·ɚ",
+        "ˈɛn·ɚdʒ·i",
+        "ənd",
+        "ˈbɛt·ɚ",
+        "ˌkɑn·sənt·ˈreɪʃ·ən"
+      ],
+      "stress": [
+        "pɑr·ˈtɪs·əp·ənts",
+        "ˈhu",
+        "ˈkɛpt",
+        "ˈfɪkst",
+        "ˈstɑrt",
+        "ˈtaɪm",
+        "ˈtʊk",
+        "ˈʃɔrt",
+        "ˈwɔk",
+        "ˈæt",
+        "ˈlʌntʃ",
+        "ˌrip·ˈɔr·tɪd",
+        "ˈhaɪ·ɚ",
+        "ˈɛn·ɚdʒ·i",
+        "ˈbɛt·ɚ",
+        "ˌkɑn·sənt·ˈreɪʃ·ən"
+      ],
+      "soundPoints": [
+        "kept + a：kept 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 kept / a → 词尾辅音滑动到下一词",
+        "time + and：and 是常见功能词，在自然语流里通常轻读，元音中心化。 and 弱化为 /ə/ 或 /ɪ/",
+        "took + a：took 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 took / a → 词尾辅音滑动到下一词",
+        "walk + at：walk 的词尾辅音接到 at 的开头元音上，两个词之间不留停顿。 walk / at → 词尾辅音滑动到下一词",
+        "higher + energy：higher 的词尾辅音接到 energy 的开头元音上，两个词之间不留停顿。 higher / energy → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/pɑr·tɪs·əp·ənts hu kɛpt ə fɪkst stɑrt taɪm ənd tʊk ə ʃɔrt wɔk æt lʌntʃ rip·ɔr·tɪd haɪ·ɚ ɛn·ɚdʒ·i ənd bɛt·ɚ kɑn·sənt·reɪʃ·ən/",
+        "actual": "/pɑr·tɪs·əp·ənts hu kɛpt‿ə fɪkst stɑrt taɪm‿ənd tʊk‿ə ʃɔrt wɔk‿æt lʌntʃ rip·ɔr·tɪd haɪ·ɚ‿ɛn·ɚdʒ·i ənd bɛt·ɚ kɑn·sənt·reɪʃ·ən/"
+      },
+      "annotations": [
+        {
+          "title": "kept + a",
+          "type": "辅音+元音连读",
+          "desc": "kept 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "kept / a → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a0",
+          "uid": "remote-work-wellbeing:2:0",
+          "after": "kept",
+          "afterIndex": 2
+        },
+        {
+          "title": "time + and",
+          "type": "功能词弱读",
+          "desc": "and 是常见功能词，在自然语流里通常轻读，元音中心化。",
+          "sound": "and 弱化为 /ə/ 或 /ɪ/",
+          "id": "remote-work-wellbeing-a1",
+          "uid": "remote-work-wellbeing:2:1",
+          "after": "time",
+          "afterIndex": 6
+        },
+        {
+          "title": "took + a",
+          "type": "辅音+元音连读",
+          "desc": "took 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "took / a → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a2",
+          "uid": "remote-work-wellbeing:2:2",
+          "after": "took",
+          "afterIndex": 8
+        },
+        {
+          "title": "walk + at",
+          "type": "辅音+元音连读",
+          "desc": "walk 的词尾辅音接到 at 的开头元音上，两个词之间不留停顿。",
+          "sound": "walk / at → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a3",
+          "uid": "remote-work-wellbeing:2:3",
+          "after": "walk",
+          "afterIndex": 11
+        },
+        {
+          "title": "higher + energy",
+          "type": "辅音+元音连读",
+          "desc": "higher 的词尾辅音接到 energy 的开头元音上，两个词之间不留停顿。",
+          "sound": "higher / energy → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a4",
+          "uid": "remote-work-wellbeing:2:4",
+          "after": "higher",
+          "afterIndex": 15
+        }
+      ],
+      "vocab": [
+        {
+          "word": "concentration",
+          "ipa": "/ˌkɑːnsənˈtreɪʃən/",
+          "meaning": "n. 专注力"
+        }
+      ],
+      "words": [
+        {
+          "word": "Participants",
+          "normalized": "participants",
+          "start": 17.54,
+          "end": 18.04,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "who",
+          "normalized": "who",
+          "start": 18.04,
+          "end": 18.5,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "kept",
+          "normalized": "kept",
+          "start": 18.5,
+          "end": 18.7,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 18.7,
+          "end": 18.88,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "fixed",
+          "normalized": "fixed",
+          "start": 18.88,
+          "end": 19.18,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "start",
+          "normalized": "start",
+          "start": 19.18,
+          "end": 19.48,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "time",
+          "normalized": "time",
+          "start": 19.48,
+          "end": 19.86,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 19.86,
+          "end": 20.04,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "took",
+          "normalized": "took",
+          "start": 20.04,
+          "end": 20.24,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 20.24,
+          "end": 20.42,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "short",
+          "normalized": "short",
+          "start": 20.42,
+          "end": 20.68,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "walk",
+          "normalized": "walk",
+          "start": 20.68,
+          "end": 20.96,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "at",
+          "normalized": "at",
+          "start": 20.96,
+          "end": 21.16,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "lunch",
+          "normalized": "lunch",
+          "start": 21.16,
+          "end": 21.34,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "reported",
+          "normalized": "reported",
+          "start": 21.34,
+          "end": 21.86,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "higher",
+          "normalized": "higher",
+          "start": 21.86,
+          "end": 22.26,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "energy",
+          "normalized": "energy",
+          "start": 22.26,
+          "end": 22.82,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 22.82,
+          "end": 23.08,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "better",
+          "normalized": "better",
+          "start": 23.08,
+          "end": 23.3,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "concentration",
+          "normalized": "concentration",
+          "start": 23.3,
+          "end": 23.88,
+          "sentence_index": 2,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "text": "The researchers recommend creating a separate work area and turning off work notifications after dinner.",
+      "start": 25.04,
+      "end": 31.5,
+      "ipa": "/ðə ˈris·ɚtʃ·ɚz ˌrɛk·əm·ˈɛnd kri·ˈeɪt·ɪŋ ə ˈsɛp·ɚ·ˌeɪt ˈwɝk ˈɛr·i·ə ənd ˈtɝn·ɪŋ ˈɔf ˈwɝk ˌnoʊt·əf·ək·ˈeɪʃ·ənz ˈæf·tɚ ˈdɪn·ɚ/",
+      "syllables": [
+        "ðə",
+        "ˈris·ɚtʃ·ɚz",
+        "ˌrɛk·əm·ˈɛnd",
+        "kri·ˈeɪt·ɪŋ",
+        "ə",
+        "ˈsɛp·ɚ·ˌeɪt",
+        "ˈwɝk",
+        "ˈɛr·i·ə",
+        "ənd",
+        "ˈtɝn·ɪŋ",
+        "ˈɔf",
+        "ˈwɝk",
+        "ˌnoʊt·əf·ək·ˈeɪʃ·ənz",
+        "ˈæf·tɚ",
+        "ˈdɪn·ɚ"
+      ],
+      "stress": [
+        "ˈris·ɚtʃ·ɚz",
+        "ˌrɛk·əm·ˈɛnd",
+        "kri·ˈeɪt·ɪŋ",
+        "ˈsɛp·ɚ·ˌeɪt",
+        "ˈwɝk",
+        "ˈɛr·i·ə",
+        "ˈtɝn·ɪŋ",
+        "ˈɔf",
+        "ˈwɝk",
+        "ˌnoʊt·əf·ək·ˈeɪʃ·ənz",
+        "ˈæf·tɚ",
+        "ˈdɪn·ɚ"
+      ],
+      "soundPoints": [
+        "creating + a：creating 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。 creating / a → 词尾辅音滑动到下一词",
+        "work + area：work 的词尾辅音接到 area 的开头元音上，两个词之间不留停顿。 work / area → 词尾辅音滑动到下一词",
+        "turning + off：turning 的词尾辅音接到 off 的开头元音上，两个词之间不留停顿。 turning / off → 词尾辅音滑动到下一词",
+        "notifications + after：notifications 的词尾辅音接到 after 的开头元音上，两个词之间不留停顿。 notifications / after → 词尾辅音滑动到下一词"
+      ],
+      "contrast": {
+        "heard": "/ðə ris·ɚtʃ·ɚz rɛk·əm·ɛnd kri·eɪt·ɪŋ ə sɛp·ɚ·eɪt wɝk ɛr·i·ə ənd tɝn·ɪŋ ɔf wɝk noʊt·əf·ək·eɪʃ·ənz æf·tɚ dɪn·ɚ/",
+        "actual": "/ðə ris·ɚtʃ·ɚz rɛk·əm·ɛnd kri·eɪt·ɪŋ‿ə sɛp·ɚ·eɪt wɝk‿ɛr·i·ə ənd tɝn·ɪŋ‿ɔf wɝk noʊt·əf·ək·eɪʃ·ənz‿æf·tɚ dɪn·ɚ/"
+      },
+      "annotations": [
+        {
+          "title": "creating + a",
+          "type": "辅音+元音连读",
+          "desc": "creating 的词尾辅音接到 a 的开头元音上，两个词之间不留停顿。",
+          "sound": "creating / a → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a0",
+          "uid": "remote-work-wellbeing:3:0",
+          "after": "creating",
+          "afterIndex": 3
+        },
+        {
+          "title": "work + area",
+          "type": "辅音+元音连读",
+          "desc": "work 的词尾辅音接到 area 的开头元音上，两个词之间不留停顿。",
+          "sound": "work / area → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a1",
+          "uid": "remote-work-wellbeing:3:1",
+          "after": "work",
+          "afterIndex": 6
+        },
+        {
+          "title": "turning + off",
+          "type": "辅音+元音连读",
+          "desc": "turning 的词尾辅音接到 off 的开头元音上，两个词之间不留停顿。",
+          "sound": "turning / off → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a2",
+          "uid": "remote-work-wellbeing:3:2",
+          "after": "turning",
+          "afterIndex": 9
+        },
+        {
+          "title": "notifications + after",
+          "type": "辅音+元音连读",
+          "desc": "notifications 的词尾辅音接到 after 的开头元音上，两个词之间不留停顿。",
+          "sound": "notifications / after → 词尾辅音滑动到下一词",
+          "id": "remote-work-wellbeing-a3",
+          "uid": "remote-work-wellbeing:3:3",
+          "after": "notifications",
+          "afterIndex": 12
+        }
+      ],
+      "vocab": [],
+      "words": [
+        {
+          "word": "The",
+          "normalized": "the",
+          "start": 25.04,
+          "end": 25.8,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "researchers",
+          "normalized": "researchers",
+          "start": 25.8,
+          "end": 26.2,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "recommend",
+          "normalized": "recommend",
+          "start": 26.2,
+          "end": 26.76,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "creating",
+          "normalized": "creating",
+          "start": 26.76,
+          "end": 27.32,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "a",
+          "normalized": "a",
+          "start": 27.32,
+          "end": 27.66,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "separate",
+          "normalized": "separate",
+          "start": 27.66,
+          "end": 27.98,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "work",
+          "normalized": "work",
+          "start": 27.98,
+          "end": 28.24,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "area",
+          "normalized": "area",
+          "start": 28.24,
+          "end": 28.56,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "and",
+          "normalized": "and",
+          "start": 28.56,
+          "end": 28.92,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "turning",
+          "normalized": "turning",
+          "start": 28.92,
+          "end": 29.16,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "off",
+          "normalized": "off",
+          "start": 29.16,
+          "end": 29.5,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "work",
+          "normalized": "work",
+          "start": 29.5,
+          "end": 29.78,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "notifications",
+          "normalized": "notifications",
+          "start": 29.78,
+          "end": 30.28,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "after",
+          "normalized": "after",
+          "start": 30.64,
+          "end": 31.02,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        },
+        {
+          "word": "dinner",
+          "normalized": "dinner",
+          "start": 31.02,
+          "end": 31.5,
+          "sentence_index": 3,
+          "source": "asr-aligned",
+          "matched": true,
+          "exact_match": true,
+          "alignment_provider": "faster-whisper-word"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "remote-work-wellbeing-q1",
+      "number": 1,
+      "type": "报告发现",
+      "question_type": "报告发现",
+      "stem": "What did the workplace survey find?",
+      "options": [
+        "Remote workers save commuting time but still feel tired",
+        "Remote work reduces weekly working hours",
+        "Home workers exercise more than office workers",
+        "Offices are more productive than homes"
+      ],
+      "answer": 0,
+      "evidence": 0,
+      "points": 7.1,
+      "explanation": "依据句 S01 指出：A recent workplace survey found that people who work from home often save time on commuting。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "Remote workers save commuting time but still feel tired",
+          "to": "A recent workplace survey found that people who work from home often save time on commuting",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "found"
+      ],
+      "traps": [
+        "原词陷阱",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "正确：与依据句 S01 的同义或概括表达一致。",
+        "原文出现 work 等原词，但该选项没有回答问题或偷换了逻辑。",
+        "原文出现 home 等原词，但该选项没有回答问题或偷换了逻辑。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    },
+    {
+      "id": "remote-work-wellbeing-q2",
+      "number": 2,
+      "type": "原因细节",
+      "question_type": "原因细节",
+      "stem": "What causes tiredness according to researchers?",
+      "options": [
+        "The amount of work itself",
+        "A lack of clear boundaries between work and private life",
+        "Poor internet connection",
+        "Longer online meetings"
+      ],
+      "answer": 1,
+      "evidence": 1,
+      "points": 7.1,
+      "explanation": "依据句 S02 指出：Researchers say the problem is not the work itself but the lack of clear boundaries between office and private life。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "A lack of clear boundaries between work and private life",
+          "to": "Researchers say the problem is not the work itself but the lack of clear boundaries between office and private life",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "but",
+        "research"
+      ],
+      "traps": [
+        "原词陷阱",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "原文出现 itself、work 等原词，但该选项没有回答问题或偷换了逻辑。",
+        "正确：与依据句 S02 的同义或概括表达一致。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    },
+    {
+      "id": "remote-work-wellbeing-q3",
+      "number": 3,
+      "type": "建议细节",
+      "question_type": "建议细节",
+      "stem": "What do researchers recommend?",
+      "options": [
+        "Starting work later every morning",
+        "Taking a long vacation each month",
+        "Creating a separate work area and turning off notifications",
+        "Meeting colleagues every night"
+      ],
+      "answer": 2,
+      "evidence": 3,
+      "points": 7.1,
+      "explanation": "依据句 S04 指出：The researchers recommend creating a separate work area and turning off work notifications after dinner。正确选项对其进行了概括或同义改写；其余选项需要核对是否出现原词干扰或逻辑偷换。",
+      "replacements": [
+        {
+          "from": "Creating a separate work area and turning off notifications",
+          "to": "The researchers recommend creating a separate work area and turning off work notifications after dinner",
+          "kind": "短语替换"
+        }
+      ],
+      "signals": [
+        "research"
+      ],
+      "traps": [
+        "原词陷阱",
+        "无中生有"
+      ],
+      "option_analysis": [
+        "原文出现 work 等原词，但该选项没有回答问题或偷换了逻辑。",
+        "依据句没有支持该选项，属于无中生有或无关信息。",
+        "正确：与依据句 S04 的同义或概括表达一致。",
+        "依据句没有支持该选项，属于无中生有或无关信息。"
+      ],
+      "enrichment_provider": "rules"
+    }
+  ],
+  "wordbook": [
+    {
+      "id": "commute",
+      "word": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "meaning": "v./n. 通勤",
+      "sentenceIndex": 0,
+      "reason": "系统原创材料 · 自动收录"
+    },
+    {
+      "id": "boundary",
+      "word": "boundary",
+      "ipa": "/ˈbaʊndri/",
+      "meaning": "n. 边界",
+      "sentenceIndex": 1,
+      "reason": "系统原创材料 · 自动收录"
+    },
+    {
+      "id": "concentration",
+      "word": "concentration",
+      "ipa": "/ˌkɑːnsənˈtreɪʃən/",
+      "meaning": "n. 专注力",
+      "sentenceIndex": 2,
+      "reason": "系统原创材料 · 自动收录"
+    }
+  ],
+  "words": [
+    {
+      "word": "A",
+      "normalized": "a",
+      "start": 0.0,
+      "end": 0.16,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "recent",
+      "normalized": "recent",
+      "start": 0.16,
+      "end": 0.48,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "workplace",
+      "normalized": "workplace",
+      "start": 0.48,
+      "end": 0.8,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "survey",
+      "normalized": "survey",
+      "start": 0.8,
+      "end": 1.46,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "found",
+      "normalized": "found",
+      "start": 1.46,
+      "end": 2.04,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "that",
+      "normalized": "that",
+      "start": 2.04,
+      "end": 2.22,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "people",
+      "normalized": "people",
+      "start": 2.22,
+      "end": 2.48,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "who",
+      "normalized": "who",
+      "start": 2.48,
+      "end": 2.82,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "work",
+      "normalized": "work",
+      "start": 2.82,
+      "end": 3.04,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "from",
+      "normalized": "from",
+      "start": 3.04,
+      "end": 3.3,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "home",
+      "normalized": "home",
+      "start": 3.3,
+      "end": 3.5,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "often",
+      "normalized": "often",
+      "start": 3.5,
+      "end": 3.94,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "save",
+      "normalized": "save",
+      "start": 3.94,
+      "end": 4.22,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "time",
+      "normalized": "time",
+      "start": 4.22,
+      "end": 4.58,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "on",
+      "normalized": "on",
+      "start": 4.58,
+      "end": 4.76,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "commuting",
+      "normalized": "commuting",
+      "start": 4.76,
+      "end": 5.1,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "yet",
+      "normalized": "yet",
+      "start": 5.68,
+      "end": 6.08,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "many",
+      "normalized": "many",
+      "start": 6.08,
+      "end": 6.32,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "still",
+      "normalized": "still",
+      "start": 6.32,
+      "end": 6.68,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "feel",
+      "normalized": "feel",
+      "start": 6.68,
+      "end": 6.94,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "tired",
+      "normalized": "tired",
+      "start": 6.94,
+      "end": 7.32,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "at",
+      "normalized": "at",
+      "start": 7.32,
+      "end": 7.64,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 7.64,
+      "end": 7.76,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "end",
+      "normalized": "end",
+      "start": 7.76,
+      "end": 7.98,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "of",
+      "normalized": "of",
+      "start": 7.98,
+      "end": 8.14,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 8.14,
+      "end": 8.26,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "day",
+      "normalized": "day",
+      "start": 8.26,
+      "end": 8.52,
+      "sentence_index": 0,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Researchers",
+      "normalized": "researchers",
+      "start": 9.76,
+      "end": 10.18,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "say",
+      "normalized": "say",
+      "start": 10.18,
+      "end": 10.72,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 10.72,
+      "end": 10.9,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "problem",
+      "normalized": "problem",
+      "start": 10.9,
+      "end": 11.2,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "is",
+      "normalized": "is",
+      "start": 11.2,
+      "end": 11.56,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "not",
+      "normalized": "not",
+      "start": 11.56,
+      "end": 11.78,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 11.78,
+      "end": 11.96,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "work",
+      "normalized": "work",
+      "start": 11.96,
+      "end": 12.16,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "itself",
+      "normalized": "itself",
+      "start": 12.16,
+      "end": 12.48,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "but",
+      "normalized": "but",
+      "start": 12.48,
+      "end": 12.9,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "the",
+      "normalized": "the",
+      "start": 12.9,
+      "end": 13.04,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "lack",
+      "normalized": "lack",
+      "start": 13.04,
+      "end": 13.26,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "of",
+      "normalized": "of",
+      "start": 13.26,
+      "end": 13.44,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "clear",
+      "normalized": "clear",
+      "start": 13.44,
+      "end": 13.68,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "boundaries",
+      "normalized": "boundaries",
+      "start": 13.68,
+      "end": 14.14,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "between",
+      "normalized": "between",
+      "start": 14.14,
+      "end": 14.66,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "office",
+      "normalized": "office",
+      "start": 14.66,
+      "end": 15.16,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 15.16,
+      "end": 15.44,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "private",
+      "normalized": "private",
+      "start": 15.44,
+      "end": 15.78,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "life",
+      "normalized": "life",
+      "start": 15.78,
+      "end": 16.24,
+      "sentence_index": 1,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "Participants",
+      "normalized": "participants",
+      "start": 17.54,
+      "end": 18.04,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "who",
+      "normalized": "who",
+      "start": 18.04,
+      "end": 18.5,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "kept",
+      "normalized": "kept",
+      "start": 18.5,
+      "end": 18.7,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 18.7,
+      "end": 18.88,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "fixed",
+      "normalized": "fixed",
+      "start": 18.88,
+      "end": 19.18,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "start",
+      "normalized": "start",
+      "start": 19.18,
+      "end": 19.48,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "time",
+      "normalized": "time",
+      "start": 19.48,
+      "end": 19.86,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 19.86,
+      "end": 20.04,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "took",
+      "normalized": "took",
+      "start": 20.04,
+      "end": 20.24,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 20.24,
+      "end": 20.42,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "short",
+      "normalized": "short",
+      "start": 20.42,
+      "end": 20.68,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "walk",
+      "normalized": "walk",
+      "start": 20.68,
+      "end": 20.96,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "at",
+      "normalized": "at",
+      "start": 20.96,
+      "end": 21.16,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "lunch",
+      "normalized": "lunch",
+      "start": 21.16,
+      "end": 21.34,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "reported",
+      "normalized": "reported",
+      "start": 21.34,
+      "end": 21.86,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "higher",
+      "normalized": "higher",
+      "start": 21.86,
+      "end": 22.26,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "energy",
+      "normalized": "energy",
+      "start": 22.26,
+      "end": 22.82,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 22.82,
+      "end": 23.08,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "better",
+      "normalized": "better",
+      "start": 23.08,
+      "end": 23.3,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "concentration",
+      "normalized": "concentration",
+      "start": 23.3,
+      "end": 23.88,
+      "sentence_index": 2,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "The",
+      "normalized": "the",
+      "start": 25.04,
+      "end": 25.8,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "researchers",
+      "normalized": "researchers",
+      "start": 25.8,
+      "end": 26.2,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "recommend",
+      "normalized": "recommend",
+      "start": 26.2,
+      "end": 26.76,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "creating",
+      "normalized": "creating",
+      "start": 26.76,
+      "end": 27.32,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "a",
+      "normalized": "a",
+      "start": 27.32,
+      "end": 27.66,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "separate",
+      "normalized": "separate",
+      "start": 27.66,
+      "end": 27.98,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "work",
+      "normalized": "work",
+      "start": 27.98,
+      "end": 28.24,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "area",
+      "normalized": "area",
+      "start": 28.24,
+      "end": 28.56,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "and",
+      "normalized": "and",
+      "start": 28.56,
+      "end": 28.92,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "turning",
+      "normalized": "turning",
+      "start": 28.92,
+      "end": 29.16,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "off",
+      "normalized": "off",
+      "start": 29.16,
+      "end": 29.5,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "work",
+      "normalized": "work",
+      "start": 29.5,
+      "end": 29.78,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "notifications",
+      "normalized": "notifications",
+      "start": 29.78,
+      "end": 30.28,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "after",
+      "normalized": "after",
+      "start": 30.64,
+      "end": 31.02,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    },
+    {
+      "word": "dinner",
+      "normalized": "dinner",
+      "start": 31.02,
+      "end": 31.5,
+      "sentence_index": 3,
+      "source": "asr-aligned",
+      "matched": true,
+      "exact_match": true,
+      "alignment_provider": "faster-whisper-word"
+    }
+  ],
+  "processing": {
+    "status": "ready",
+    "version": 2,
+    "stages": {
+      "alignment": {
+        "status": "ready",
+        "provider": "faster-whisper-word",
+        "word_count": 82,
+        "anchored_count": 82,
+        "interpolated_count": 0,
+        "updated_at": "2026-12-20T10:41:00Z"
+      },
+      "phonetics": {
+        "status": "ready",
+        "provider": "cmudict+rule",
+        "coverage_percent": 100,
+        "known_words": 82,
+        "total_words": 82,
+        "updated_at": "2026-12-19T12:55:30Z"
+      },
+      "enrichment": {
+        "status": "ready",
+        "provider": "rules",
+        "question_count": 3,
+        "updated_at": "2026-12-19T12:55:30Z"
+      }
+    },
+    "warnings": [],
+    "completed_at": "2026-12-19T12:55:30Z",
+    "builder": "scripts/build_library.py"
+  }
+}
